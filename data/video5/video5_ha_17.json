@@ -1,0 +1,480 @@
+[{
+  "_id": {
+    "$oid": "697d264f4dc9576e8cf4e70b"
+  },
+  "audio_description": {
+    "$oid": "697d264f4dc9576e8cf4e707"
+  },
+  "created_at": 20260130214447,
+  "description_type": "Visual",
+  "description_text": "\"Flynn Rider stands in a lush forest clearing, looking up at a tall, isolated tower surrounded by cliffs in the distance. He glances around cautiously.\"",
+  "duration": 7.54,
+  "end_time": 8.54,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-4a67e636-2587-4baf-adaa-e9ff62cbc313.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d264f4dc9576e8cf4e707",
+  "file_size_bytes": 60288,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "inline",
+  "start_time": 1,
+  "transcript": [],
+  "updated_at": 20260130214447,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d264f4dc9576e8cf4e70c"
+  },
+  "audio_description": {
+    "$oid": "697d264f4dc9576e8cf4e707"
+  },
+  "created_at": 20260130214447,
+  "description_type": "Visual",
+  "description_text": "\"He begins to climb the tower using arrows as makeshift climbing tools.",
+  "duration": 3.46,
+  "end_time": 10.46,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-914c7ad6-e448-44a3-a73c-3c3ea38132e6.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d264f4dc9576e8cf4e707",
+  "file_size_bytes": 27648,
+  "is_recorded": false,
+  "label": "scene 2",
+  "playback_type": "inline",
+  "start_time": 7,
+  "transcript": [],
+  "updated_at": 20260130214447,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d264f4dc9576e8cf4e70d"
+  },
+  "audio_description": {
+    "$oid": "697d264f4dc9576e8cf4e707"
+  },
+  "created_at": 20260130214447,
+  "description_type": "Visual",
+  "description_text": "\"Flynn enters through the window into a dim tower. He closes the window shutters, looking relieved. He leans against the wall, holding a satchel. He smiles and opens the satchel\"",
+  "duration": 8.23,
+  "end_time": 19.11,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3325b9bd-e0ad-44fb-a73a-865570c57079.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d264f4dc9576e8cf4e707",
+  "file_size_bytes": 65856,
+  "is_recorded": false,
+  "label": "scene 2",
+  "playback_type": "inline",
+  "start_time": 10.88,
+  "transcript": [],
+  "updated_at": 20260130214447,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d264f4dc9576e8cf4e70e"
+  },
+  "audio_description": {
+    "$oid": "697d264f4dc9576e8cf4e707"
+  },
+  "created_at": 20260130214447,
+  "description_type": "Visual",
+  "description_text": "\"Flynn falls down, behind him Rapunzel appears, gripping a frying pan in a defensive stance. Rapnuzel moves quickly behing a dress mmanequin.\"",
+  "duration": 6.96,
+  "end_time": 27.36,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e5e327bf-f4cf-48dd-bb8c-c2b26a53b33d.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d264f4dc9576e8cf4e707",
+  "file_size_bytes": 55680,
+  "is_recorded": false,
+  "label": "scene 2",
+  "playback_type": "inline",
+  "start_time": 20.4,
+  "transcript": [],
+  "updated_at": 20260130214447,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d264f4dc9576e8cf4e70f"
+  },
+  "audio_description": {
+    "$oid": "697d264f4dc9576e8cf4e707"
+  },
+  "created_at": 20260130214447,
+  "description_type": "Visual",
+  "description_text": "Flynn falls on the floor, face down. Rapunzel approaches cautiously still behind the mannequin, her long hair trailing. Rapunzel peeks her head behind the mannequin, examining him with concern.",
+  "duration": 8.98,
+  "end_time": 37.86,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-08fce77d-09ba-4c95-96e2-fefb32ac0dbf.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d264f4dc9576e8cf4e707",
+  "file_size_bytes": 71808,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 28.88,
+  "transcript": [],
+  "updated_at": 20260130214447,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d264f4dc9576e8cf4e710"
+  },
+  "audio_description": {
+    "$oid": "697d264f4dc9576e8cf4e707"
+  },
+  "created_at": 20260130214447,
+  "description_type": "Visual",
+  "description_text": "Rapunzel pokes at Flynn's head with the pan to see if Flynn is conscious. She turns her head and exchanges glances with Pascal, a green chameleon. Then she turns Flynn's head to the side using the holder of the pan, still guarding against him waking up.",
+  "duration": 11.59,
+  "end_time": 51.63,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d0d294b1-6d36-4b6a-bba8-7f3a147cda85.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d264f4dc9576e8cf4e707",
+  "file_size_bytes": 92736,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 40.04,
+  "transcript": [],
+  "updated_at": 20260130214447,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d264f4dc9576e8cf4e711"
+  },
+  "audio_description": {
+    "$oid": "697d264f4dc9576e8cf4e707"
+  },
+  "created_at": 20260130214447,
+  "description_type": "Visual",
+  "description_text": "Pascal changes from green to red, matching the fierce face of a drawing on a floor carpet. Rapunzel lifts Flynn’s lips with the frying pan, exposing his teeth.",
+  "duration": 7.22,
+  "end_time": 59.23,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-5b1ec08f-8753-4590-a6aa-e0d5bdee1b82.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d264f4dc9576e8cf4e707",
+  "file_size_bytes": 57792,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "inline",
+  "start_time": 52.009,
+  "transcript": [],
+  "updated_at": 20260130214447,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d264f4dc9576e8cf4e712"
+  },
+  "audio_description": {
+    "$oid": "697d264f4dc9576e8cf4e707"
+  },
+  "created_at": 20260130214447,
+  "description_type": "Visual",
+  "description_text": "Holding the pan, Rapunzel lifts the hair from Flynn’s forehead, revealing his profile. Her eyes widen as she looks at him",
+  "duration": 5.52,
+  "end_time": 65.57,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a526ce84-7dab-4ded-b27c-f873ade4940c.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d264f4dc9576e8cf4e707",
+  "file_size_bytes": 44160,
+  "is_recorded": false,
+  "label": "scene 6",
+  "playback_type": "inline",
+  "start_time": 60.052,
+  "transcript": [],
+  "updated_at": 20260130214447,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d264f4dc9576e8cf4e714"
+  },
+  "audio_description": {
+    "$oid": "697d264f4dc9576e8cf4e707"
+  },
+  "created_at": 20260130214447,
+  "description_type": "Visual",
+  "description_text": "Flynn suddenly opens his eyes. ",
+  "duration": 1.7,
+  "end_time": 79.73,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-c17a4ba5-7193-4338-b102-4fcfb6deeef6.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d264f4dc9576e8cf4e707",
+  "file_size_bytes": 13632,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 78.03,
+  "transcript": [],
+  "updated_at": 20260130214447,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d264f4dc9576e8cf4e715"
+  },
+  "audio_description": {
+    "$oid": "697d264f4dc9576e8cf4e707"
+  },
+  "created_at": 20260130214447,
+  "description_type": "Visual",
+  "description_text": "She tries again, wrapping her hair around Flynn’s chest and dragging him toward a large wardrobe. She braces against his legs, trying to lift him, but slips and falls. Using her hair, she swings Flynn into the wardrobe to shut him inside, but her hair is caught by the wardrobe door.",
+  "duration": 12.22,
+  "end_time": 96.42,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-33bb21d5-7990-4e73-b18d-a3aaa499f02a.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d264f4dc9576e8cf4e707",
+  "file_size_bytes": 97728,
+  "is_recorded": false,
+  "label": "scene 8",
+  "playback_type": "extended",
+  "start_time": 84.2,
+  "transcript": [],
+  "updated_at": 20260130214447,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d264f4dc9576e8cf4e716"
+  },
+  "audio_description": {
+    "$oid": "697d264f4dc9576e8cf4e707"
+  },
+  "created_at": 20260130214447,
+  "description_type": "Visual",
+  "description_text": "\"Rapunzel with her arms crossed, facing Flynn, who hangs upside down, partly inside a wardrobe. She pushes him fully inside and closes the door, but he falls back out onto her. Using a broom, she pushes him inside again and shuts the door. His fingers stick out, and she presses each one back inside.\"",
+  "duration": 13.58,
+  "end_time": 109.86,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-27b12ed1-88da-4016-9982-b0959eec88f4.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d264f4dc9576e8cf4e707",
+  "file_size_bytes": 108672,
+  "is_recorded": false,
+  "label": "scene 9",
+  "playback_type": "inline",
+  "start_time": 96.28,
+  "transcript": [],
+  "updated_at": 20260130214447,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d264f4dc9576e8cf4e717"
+  },
+  "audio_description": {
+    "$oid": "697d264f4dc9576e8cf4e707"
+  },
+  "created_at": 20260130214447,
+  "description_type": "Visual",
+  "description_text": "Rapunzel wedges a green chair against the door handle",
+  "duration": 2.64,
+  "end_time": 112.78,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8c565750-cdfd-48ca-8f03-56c49bfd0806.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d264f4dc9576e8cf4e707",
+  "file_size_bytes": 21120,
+  "is_recorded": false,
+  "label": "scene 10",
+  "playback_type": "inline",
+  "start_time": 110.14,
+  "transcript": [],
+  "updated_at": 20260130214447,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d264f4dc9576e8cf4e718"
+  },
+  "audio_description": {
+    "$oid": "697d264f4dc9576e8cf4e707"
+  },
+  "created_at": 20260130214447,
+  "description_type": "Visual",
+  "description_text": "Rapunzel confidently twirls the frying pan, but it strikes her on the head.",
+  "duration": 3.46,
+  "end_time": 134.9,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-bef5fda5-71bc-4048-a937-03f28811dad6.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d264f4dc9576e8cf4e707",
+  "file_size_bytes": 27648,
+  "is_recorded": false,
+  "label": "scene 10",
+  "playback_type": "inline",
+  "start_time": 131.44,
+  "transcript": [],
+  "updated_at": 20260130214447,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d264f4dc9576e8cf4e719"
+  },
+  "audio_description": {
+    "$oid": "697d264f4dc9576e8cf4e707"
+  },
+  "created_at": 20260130214447,
+  "description_type": "Text on Screen",
+  "description_text": "Available on Disney+. Disney KIDS",
+  "duration": 2.28,
+  "end_time": 137.72,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-a92b0d55-8296-4bf1-ab53-ac7e8224b886.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d264f4dc9576e8cf4e707",
+  "file_size_bytes": 18240,
+  "is_recorded": false,
+  "label": "scene 11",
+  "playback_type": "inline",
+  "start_time": 135.44,
+  "transcript": [],
+  "updated_at": 20260130214447,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d2c214dc9576e8cf50f9c"
+  },
+  "audio_description": {
+    "$oid": "697d264f4dc9576e8cf4e707"
+  },
+  "created_at": 20260130220937,
+  "description_type": "Visual",
+  "description_text": "Rapunzel moves slightly closer to Flynn to see his face clearer, her eyes widening",
+  "duration": 3.91,
+  "end_time": 71.92,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-87c4121a-8441-4a2d-82bc-3c065bb78d1a.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d264f4dc9576e8cf4e707",
+  "file_size_bytes": 31296,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 68.006,
+  "transcript": [],
+  "updated_at": 20260130220937,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d2e9c4dc9576e8cf516de"
+  },
+  "audio_description": {
+    "$oid": "697d264f4dc9576e8cf4e707"
+  },
+  "created_at": 20260130222012,
+  "description_type": "Visual",
+  "description_text": "Rapunzel wings the frying pan with her eyes closed. She then opens one eye to check on him.",
+  "duration": 4.1,
+  "end_time": 86.1,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-c06182d5-e7c5-4cf7-b9f5-68b0691bcf19.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d264f4dc9576e8cf4e707",
+  "file_size_bytes": 32832,
+  "is_recorded": false,
+  "label": "scene 8",
+  "playback_type": "extended",
+  "start_time": 82,
+  "transcript": [],
+  "updated_at": 20260130222012,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,390 @@
+[{
+  "_id": {
+    "$oid": "697d1a1c4dc9576e8cf3f81d"
+  },
+  "audio_description": {
+    "$oid": "697d1a1c4dc9576e8cf3f818"
+  },
+  "created_at": 20260130205244,
+  "description_type": "Text on Screen",
+  "description_text": "A text appears that says “2-minute neuroscience.” ",
+  "duration": 2.59,
+  "end_time": 7.75,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-6ec8ffa3-3eda-426a-9236-cedee7916e75.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d1a1c4dc9576e8cf3f818",
+  "file_size_bytes": 20736,
+  "is_recorded": false,
+  "label": "scene 2",
+  "playback_type": "extended",
+  "start_time": 5.16,
+  "transcript": [],
+  "updated_at": 20260130205244,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1a1c4dc9576e8cf3f81e"
+  },
+  "audio_description": {
+    "$oid": "697d1a1c4dc9576e8cf3f818"
+  },
+  "created_at": 20260130205244,
+  "description_type": "Text on Screen",
+  "description_text": "Emphasizes the topic of this video, “neuron.”",
+  "duration": 2.64,
+  "end_time": 10.85,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-28ffcb11-2c8a-41e6-a090-4732a773627c.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d1a1c4dc9576e8cf3f818",
+  "file_size_bytes": 21120,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "extended",
+  "start_time": 8.21,
+  "transcript": [],
+  "updated_at": 20260130205244,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1a1c4dc9576e8cf3f820"
+  },
+  "audio_description": {
+    "$oid": "697d1a1c4dc9576e8cf3f818"
+  },
+  "created_at": 20260130205244,
+  "description_type": "Visual",
+  "description_text": "Sketches a detailed picture of the brain with neurons.",
+  "duration": 2.54,
+  "end_time": 11.22,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-dab678f5-6d0a-450e-885d-b1421eefa803.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d1a1c4dc9576e8cf3f818",
+  "file_size_bytes": 20352,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "extended",
+  "start_time": 8.68,
+  "transcript": [],
+  "updated_at": 20260130205244,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1a1c4dc9576e8cf3f824"
+  },
+  "audio_description": {
+    "$oid": "697d1a1c4dc9576e8cf3f818"
+  },
+  "created_at": 20260130205244,
+  "description_type": "Visual",
+  "description_text": "Draws a colorful image of a neuron using a marker, carefully highlighting its details.",
+  "duration": 4.68,
+  "end_time": 25.45,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-10d6c6e9-8385-4b5d-89be-9657a7cc9a2a.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d1a1c4dc9576e8cf3f818",
+  "file_size_bytes": 37440,
+  "is_recorded": false,
+  "label": "scene 8",
+  "playback_type": "extended",
+  "start_time": 20.77,
+  "transcript": [],
+  "updated_at": 20260130205244,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d22634dc9576e8cf4b03b"
+  },
+  "audio_description": {
+    "$oid": "697d1a1c4dc9576e8cf3f818"
+  },
+  "created_at": 20260130212803,
+  "description_type": "Text on Screen",
+  "description_text": "Highlights multiple dendrites in the neurons head.",
+  "duration": 2.3,
+  "end_time": 31.56,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-8ef8e37d-1104-4cc6-80fb-b6565cadc86f.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d1a1c4dc9576e8cf3f818",
+  "file_size_bytes": 18432,
+  "is_recorded": false,
+  "label": "Dentrites",
+  "playback_type": "extended",
+  "start_time": 29.26,
+  "transcript": [],
+  "updated_at": 20260130212803,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d22fa4dc9576e8cf4b80d"
+  },
+  "audio_description": {
+    "$oid": "697d1a1c4dc9576e8cf3f818"
+  },
+  "created_at": 20260130213034,
+  "description_type": "Text on Screen",
+  "description_text": "Highlights the Soma(Cell body), In the center of the neuron's head",
+  "duration": 3.19,
+  "end_time": 51.5,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-cfb43486-b933-4964-bdfe-5eebd2881688.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d1a1c4dc9576e8cf3f818",
+  "file_size_bytes": 25536,
+  "is_recorded": false,
+  "label": "Soma",
+  "playback_type": "extended",
+  "start_time": 48.31,
+  "transcript": [],
+  "updated_at": 20260130213034,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d23804dc9576e8cf4be73"
+  },
+  "audio_description": {
+    "$oid": "697d1a1c4dc9576e8cf3f818"
+  },
+  "created_at": 20260130213248,
+  "description_type": "Text on Screen",
+  "description_text": "Highlights the nucleus in the middle of the soma",
+  "duration": 2.59,
+  "end_time": 54.61,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-d5e75365-3e39-4913-a417-2bb46f77e8fb.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d1a1c4dc9576e8cf3f818",
+  "file_size_bytes": 20736,
+  "is_recorded": false,
+  "label": "Nucleus",
+  "playback_type": "extended",
+  "start_time": 52.02,
+  "transcript": [],
+  "updated_at": 20260130213248,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d23e04dc9576e8cf4c34a"
+  },
+  "audio_description": {
+    "$oid": "697d1a1c4dc9576e8cf3f818"
+  },
+  "created_at": 20260130213424,
+  "description_type": "Text on Screen",
+  "description_text": "Highlights the axon hillock extending from neuron's head",
+  "duration": 2.78,
+  "end_time": 60.78,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-b2b8f7d8-c269-4f7a-9966-ffb3efd75efc.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d1a1c4dc9576e8cf3f818",
+  "file_size_bytes": 22272,
+  "is_recorded": false,
+  "label": "Axon hillock",
+  "playback_type": "extended",
+  "start_time": 58,
+  "transcript": [],
+  "updated_at": 20260130213424,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d24414dc9576e8cf4ca2c"
+  },
+  "audio_description": {
+    "$oid": "697d1a1c4dc9576e8cf3f818"
+  },
+  "created_at": 20260130213601,
+  "description_type": "Text on Screen",
+  "description_text": "Highlights The axon, which extends from the neuron’s head like a tail, passes through the axon hill.",
+  "duration": 4.42,
+  "end_time": 75,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-878a9ef1-3166-428d-b763-28950c13ee0f.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d1a1c4dc9576e8cf3f818",
+  "file_size_bytes": 35328,
+  "is_recorded": false,
+  "label": "Axon",
+  "playback_type": "extended",
+  "start_time": 70.58,
+  "transcript": [],
+  "updated_at": 20260130213601,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d24764dc9576e8cf4ce95"
+  },
+  "audio_description": {
+    "$oid": "697d1a1c4dc9576e8cf3f818"
+  },
+  "created_at": 20260130213654,
+  "description_type": "Visual",
+  "description_text": "Highlights myelin in the axon",
+  "duration": 1.8,
+  "end_time": 76.34,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-5ac53677-2af9-4d29-a040-582257506fe8.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d1a1c4dc9576e8cf3f818",
+  "file_size_bytes": 14400,
+  "is_recorded": false,
+  "label": "Myelin",
+  "playback_type": "extended",
+  "start_time": 74.54,
+  "transcript": [],
+  "updated_at": 20260130213654,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d24fc4dc9576e8cf4d5ca"
+  },
+  "audio_description": {
+    "$oid": "697d1a1c4dc9576e8cf3f818"
+  },
+  "created_at": 20260130213908,
+  "description_type": "Text on Screen",
+  "description_text": "Highlights the Axon terminals at the end of the extending tail (the axon)",
+  "duration": 3.86,
+  "end_time": 86.87,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-6d7ce30d-3321-42cd-b4e0-bdf6606bc59a.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d1a1c4dc9576e8cf3f818",
+  "file_size_bytes": 30912,
+  "is_recorded": false,
+  "label": "Terminals",
+  "playback_type": "extended",
+  "start_time": 83.01,
+  "transcript": [],
+  "updated_at": 20260130213908,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d25564dc9576e8cf4da0b"
+  },
+  "audio_description": {
+    "$oid": "697d1a1c4dc9576e8cf3f818"
+  },
+  "created_at": 20260130214038,
+  "description_type": "Visual",
+  "description_text": "Circling the tip of axon terminals, states that it is the dendrites of other neurons.",
+  "duration": 4.2,
+  "end_time": 100.26,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-1c8baa36-4b93-4131-bd7f-d8fd573d8df6.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d1a1c4dc9576e8cf3f818",
+  "file_size_bytes": 33600,
+  "is_recorded": false,
+  "label": "Dendrites",
+  "playback_type": "extended",
+  "start_time": 96.06,
+  "transcript": [],
+  "updated_at": 20260130214038,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d25714dc9576e8cf4dafe"
+  },
+  "audio_description": {
+    "$oid": "697d1a1c4dc9576e8cf3f818"
+  },
+  "created_at": 20260130214105,
+  "description_type": "Visual",
+  "description_text": "Zooms out to show the brain and neuron side by side",
+  "duration": 2.38,
+  "end_time": 106.45,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-87af4c4e-7742-48c9-85c6-53417df89b15.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d1a1c4dc9576e8cf3f818",
+  "file_size_bytes": 19008,
+  "is_recorded": false,
+  "label": "end",
+  "playback_type": "extended",
+  "start_time": 104.07,
+  "transcript": [],
+  "updated_at": 20260130214105,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+}]

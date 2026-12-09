@@ -1,0 +1,240 @@
+[{
+  "_id": {
+    "$oid": "697d18ed4dc9576e8cf3e327"
+  },
+  "audio_description": {
+    "$oid": "697d18964dc9576e8cf3d818"
+  },
+  "created_at": 20260130204741,
+  "description_type": "Visual",
+  "description_text": "Golden cabbage fritters are plated with Ketchup",
+  "duration": 2.33,
+  "end_time": 5.33,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b4895d97-4b05-4698-8cef-0e700b268699.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18964dc9576e8cf3d818",
+  "file_size_bytes": 18624,
+  "is_recorded": false,
+  "label": "Scene 1",
+  "playback_type": "inline",
+  "start_time": 3,
+  "transcript": [],
+  "updated_at": 20260130204741,
+  "user": {
+    "$oid": "697cfbe64dc9576e8cf10860"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d19484dc9576e8cf3eaf0"
+  },
+  "audio_description": {
+    "$oid": "697d18964dc9576e8cf3d818"
+  },
+  "created_at": 20260130204912,
+  "description_type": "Visual",
+  "description_text": "Quarter of a Carrot is peeled and chopped into slices and then strips on a cutting board, then put in an empty bowl",
+  "duration": 5.45,
+  "end_time": 12.52,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-df87ac19-e444-403e-a80e-e23954733172.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18964dc9576e8cf3d818",
+  "file_size_bytes": 43584,
+  "is_recorded": false,
+  "label": "Scene 2",
+  "playback_type": "inline",
+  "start_time": 7.067,
+  "transcript": [],
+  "updated_at": 20260130204912,
+  "user": {
+    "$oid": "697cfbe64dc9576e8cf10860"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d19c14dc9576e8cf3f155"
+  },
+  "audio_description": {
+    "$oid": "697d18964dc9576e8cf3d818"
+  },
+  "created_at": 20260130205113,
+  "description_type": "Visual",
+  "description_text": "A cabbage is taken, Quarter of it is cut from whole and chopped finely and added to an empty bowl",
+  "duration": 5.02,
+  "end_time": 23.02,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-36a4d5bc-b340-49f9-8828-1d5a1c2119aa.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18964dc9576e8cf3d818",
+  "file_size_bytes": 40128,
+  "is_recorded": false,
+  "label": "Scene 3",
+  "playback_type": "inline",
+  "start_time": 18,
+  "transcript": [],
+  "updated_at": 20260130205113,
+  "user": {
+    "$oid": "697cfbe64dc9576e8cf10860"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1a924dc9576e8cf40609"
+  },
+  "audio_description": {
+    "$oid": "697d18964dc9576e8cf3d818"
+  },
+  "created_at": 20260130205442,
+  "description_type": "Visual",
+  "description_text": "Into an empty bowl, add 3/4 cup flour, 1/2 Teaspoon baking powder, 1 teaspoon salt, 1 whole egg after mixing slightly, gradually add water until a runny paste like batter is created, Now add the 3/4 cup chopped cabbage and 1/4 cup carrot, mix thoroughly",
+  "duration": 14.09,
+  "end_time": 57.12,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-90c339ee-220c-44c7-a973-4d7f539b8fed.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18964dc9576e8cf3d818",
+  "file_size_bytes": 112704,
+  "is_recorded": false,
+  "label": "Scene 4",
+  "playback_type": "inline",
+  "start_time": 43.026,
+  "transcript": [],
+  "updated_at": 20260130205442,
+  "user": {
+    "$oid": "697cfbe64dc9576e8cf10860"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1ccb4dc9576e8cf43d84"
+  },
+  "audio_description": {
+    "$oid": "697d18964dc9576e8cf3d818"
+  },
+  "created_at": 20260130210411,
+  "description_type": "Visual",
+  "description_text": "Add 1/2 Tablespoons oil after everything is mixed thoroughly",
+  "duration": 3.34,
+  "end_time": 81.39,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3aafc752-51ee-4957-8914-95ca8f15421f.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18964dc9576e8cf3d818",
+  "file_size_bytes": 26688,
+  "is_recorded": false,
+  "label": "Scene 5",
+  "playback_type": "inline",
+  "start_time": 78.05,
+  "transcript": [],
+  "updated_at": 20260130210411,
+  "user": {
+    "$oid": "697cfbe64dc9576e8cf10860"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d4f4dc9576e8cf449fa"
+  },
+  "audio_description": {
+    "$oid": "697d18964dc9576e8cf3d818"
+  },
+  "created_at": 20260130210623,
+  "description_type": "Visual",
+  "description_text": "Drop a small scoop of batter in a pan filled with hot oil, use chopsticks to push it into oil slowly. Slowly fry both sides until golden brown. ",
+  "duration": 6.82,
+  "end_time": 95.85,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8b2c15f8-79a9-427e-a60e-fa98f70a319e.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18964dc9576e8cf3d818",
+  "file_size_bytes": 54528,
+  "is_recorded": false,
+  "label": "Scene 5",
+  "playback_type": "inline",
+  "start_time": 89.03,
+  "transcript": [],
+  "updated_at": 20260130210623,
+  "user": {
+    "$oid": "697cfbe64dc9576e8cf10860"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d844dc9576e8cf44e7f"
+  },
+  "audio_description": {
+    "$oid": "697d18964dc9576e8cf3d818"
+  },
+  "created_at": 20260130210716,
+  "description_type": "Visual",
+  "description_text": "Remove the fried fritters into a plate with a paper towel",
+  "duration": 2.86,
+  "end_time": 107.96,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-ba791d18-9f74-45dc-88c9-cbb9d4a2ec59.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18964dc9576e8cf3d818",
+  "file_size_bytes": 22848,
+  "is_recorded": false,
+  "label": "Scene 6",
+  "playback_type": "inline",
+  "start_time": 105.1,
+  "transcript": [],
+  "updated_at": 20260130210716,
+  "user": {
+    "$oid": "697cfbe64dc9576e8cf10860"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1dc04dc9576e8cf45336"
+  },
+  "audio_description": {
+    "$oid": "697d18964dc9576e8cf3d818"
+  },
+  "created_at": 20260130210816,
+  "description_type": "Visual",
+  "description_text": "Finally, serve it on a plate with ketchup on the side",
+  "duration": 2.66,
+  "end_time": 115.72,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-45d45ded-c037-42d0-bba1-86822b7cf73e.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18964dc9576e8cf3d818",
+  "file_size_bytes": 21312,
+  "is_recorded": false,
+  "label": "Scene 6",
+  "playback_type": "inline",
+  "start_time": 113.06,
+  "transcript": [],
+  "updated_at": 20260130210816,
+  "user": {
+    "$oid": "697cfbe64dc9576e8cf10860"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+}]

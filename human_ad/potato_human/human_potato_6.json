@@ -1,0 +1,510 @@
+[{
+  "_id": {
+    "$oid": "697d1ce14dc9576e8cf4403e"
+  },
+  "audio_description": {
+    "$oid": "697d1bfd4dc9576e8cf42dc3"
+  },
+  "created_at": 20260130210433,
+  "description_type": "Visual",
+  "description_text": "A group of fried potato balls shown on screen",
+  "duration": 2.33,
+  "end_time": 2.65,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-81314161-9173-44b0-a464-2d6d46e616e5.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1bfd4dc9576e8cf42dc3",
+  "file_size_bytes": 18624,
+  "is_recorded": false,
+  "label": "Scene 1",
+  "playback_type": "inline",
+  "start_time": 0.32,
+  "transcript": [],
+  "updated_at": 20260130210433,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d044dc9576e8cf442f6"
+  },
+  "audio_description": {
+    "$oid": "697d1bfd4dc9576e8cf42dc3"
+  },
+  "created_at": 20260130210508,
+  "description_type": "Text on Screen",
+  "description_text": "Potato Balls",
+  "duration": 1.01,
+  "end_time": 1.78,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-3ddb8419-23ba-43d6-a5e4-fa609291d434.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1bfd4dc9576e8cf42dc3",
+  "file_size_bytes": 8064,
+  "is_recorded": false,
+  "label": "Text 1",
+  "playback_type": "extended",
+  "start_time": 0.77,
+  "transcript": [],
+  "updated_at": 20260130210508,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d644dc9576e8cf44bf5"
+  },
+  "audio_description": {
+    "$oid": "697d1bfd4dc9576e8cf42dc3"
+  },
+  "created_at": 20260130210644,
+  "description_type": "Visual",
+  "description_text": "Put potatoes in hot water in a pan and boil them for 30 minutes ",
+  "duration": 3.53,
+  "end_time": 10.58,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-84c5c48f-ba2c-4673-9faf-7565088ff00a.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1bfd4dc9576e8cf42dc3",
+  "file_size_bytes": 28224,
+  "is_recorded": false,
+  "label": "Text 2",
+  "playback_type": "inline",
+  "start_time": 7.05,
+  "transcript": [],
+  "updated_at": 20260130210644,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1dd04dc9576e8cf4549d"
+  },
+  "audio_description": {
+    "$oid": "697d1bfd4dc9576e8cf42dc3"
+  },
+  "created_at": 20260130210832,
+  "description_type": "Visual",
+  "description_text": "Poke with a knife to ensure its cooked well ",
+  "duration": 1.99,
+  "end_time": 19.06,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e3c10cbc-23f0-4d62-9d48-79f4c339769a.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1bfd4dc9576e8cf42dc3",
+  "file_size_bytes": 15936,
+  "is_recorded": false,
+  "label": "Scenen3",
+  "playback_type": "inline",
+  "start_time": 17.07,
+  "transcript": [],
+  "updated_at": 20260130210832,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1dea4dc9576e8cf456c8"
+  },
+  "audio_description": {
+    "$oid": "697d1bfd4dc9576e8cf42dc3"
+  },
+  "created_at": 20260130210858,
+  "description_type": "Visual",
+  "description_text": "Drain them from the water and let them cool",
+  "duration": 2.02,
+  "end_time": 22.11,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d50bf61d-aa0e-4e6d-b416-c17c6bdcdbc0.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1bfd4dc9576e8cf42dc3",
+  "file_size_bytes": 16128,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 20.09,
+  "transcript": [],
+  "updated_at": 20260130210858,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1e2d4dc9576e8cf45c29"
+  },
+  "audio_description": {
+    "$oid": "697d1bfd4dc9576e8cf42dc3"
+  },
+  "created_at": 20260130211005,
+  "description_type": "Visual",
+  "description_text": "Put them in a bowl after peeling and chopping them into big pieces, and add softened butter and a pinch of salt. The best spicing!",
+  "duration": 6.19,
+  "end_time": 35.25,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-fd4994c1-f548-4d7a-8bf2-5db226d091ba.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1bfd4dc9576e8cf42dc3",
+  "file_size_bytes": 49536,
+  "is_recorded": false,
+  "label": "Scene 4",
+  "playback_type": "inline",
+  "start_time": 29.06,
+  "transcript": [],
+  "updated_at": 20260130211005,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1ea44dc9576e8cf465ce"
+  },
+  "audio_description": {
+    "$oid": "697d1bfd4dc9576e8cf42dc3"
+  },
+  "created_at": 20260130211204,
+  "description_type": "Visual",
+  "description_text": "Crush and mix with a fork ",
+  "duration": 1.34,
+  "end_time": 45.34,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b7c03a26-af80-49a4-8ced-061b9c2f57dd.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1bfd4dc9576e8cf42dc3",
+  "file_size_bytes": 10752,
+  "is_recorded": false,
+  "label": "Scene 5",
+  "playback_type": "inline",
+  "start_time": 44,
+  "transcript": [],
+  "updated_at": 20260130211204,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1ebc4dc9576e8cf467b9"
+  },
+  "audio_description": {
+    "$oid": "697d1bfd4dc9576e8cf42dc3"
+  },
+  "created_at": 20260130211228,
+  "description_type": "Visual",
+  "description_text": "Add and 2 egg yolks to the mix",
+  "duration": 1.8,
+  "end_time": 53.82,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-2013a5d7-5344-416b-a0b1-d5d1b489b381.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1bfd4dc9576e8cf42dc3",
+  "file_size_bytes": 14400,
+  "is_recorded": false,
+  "label": "Scenen 6",
+  "playback_type": "inline",
+  "start_time": 52.02,
+  "transcript": [],
+  "updated_at": 20260130211228,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1ef44dc9576e8cf46cb3"
+  },
+  "audio_description": {
+    "$oid": "697d1bfd4dc9576e8cf42dc3"
+  },
+  "created_at": 20260130211324,
+  "description_type": "Visual",
+  "description_text": "Cover the mix and let it cool for 2 hours in the fridge at least",
+  "duration": 3.29,
+  "end_time": 67.37,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-911869e5-22bc-48c0-a366-a598c3e6d4ee.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1bfd4dc9576e8cf42dc3",
+  "file_size_bytes": 26304,
+  "is_recorded": false,
+  "label": "scenen 6",
+  "playback_type": "inline",
+  "start_time": 64.08,
+  "transcript": [],
+  "updated_at": 20260130211324,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1f1b4dc9576e8cf47104"
+  },
+  "audio_description": {
+    "$oid": "697d1bfd4dc9576e8cf42dc3"
+  },
+  "created_at": 20260130211403,
+  "description_type": "Visual",
+  "description_text": "bring out of the fridge and take a teaspoon of the dough ",
+  "duration": 2.45,
+  "end_time": 71.5,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e5c27df9-c440-4f76-8178-0b625cce1dff.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1bfd4dc9576e8cf42dc3",
+  "file_size_bytes": 19584,
+  "is_recorded": false,
+  "label": "scenen 7",
+  "playback_type": "inline",
+  "start_time": 69.05,
+  "transcript": [],
+  "updated_at": 20260130211403,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1f524dc9576e8cf47681"
+  },
+  "audio_description": {
+    "$oid": "697d1bfd4dc9576e8cf42dc3"
+  },
+  "created_at": 20260130211458,
+  "description_type": "Visual",
+  "description_text": "rub it with your hand till it becaomes a round ball and rub it around with flour and eggs which are mixed with a pinch of salt",
+  "duration": 5.64,
+  "end_time": 85.64,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-319260ae-19e4-4dfa-a7b8-7afb1c4c91a7.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1bfd4dc9576e8cf42dc3",
+  "file_size_bytes": 45120,
+  "is_recorded": false,
+  "label": "scene 8",
+  "playback_type": "inline",
+  "start_time": 80,
+  "transcript": [],
+  "updated_at": 20260130211458,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1f954dc9576e8cf47b77"
+  },
+  "audio_description": {
+    "$oid": "697d1bfd4dc9576e8cf42dc3"
+  },
+  "created_at": 20260130211605,
+  "description_type": "Visual",
+  "description_text": "Then finally rub it with bread crumbs on top ",
+  "duration": 2.14,
+  "end_time": 98.23,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-87ae6ac4-1aa4-4c2d-969d-d78d54005e94.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1bfd4dc9576e8cf42dc3",
+  "file_size_bytes": 17088,
+  "is_recorded": false,
+  "label": "scenen 9",
+  "playback_type": "inline",
+  "start_time": 96.09,
+  "transcript": [],
+  "updated_at": 20260130211605,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1fca4dc9576e8cf4800f"
+  },
+  "audio_description": {
+    "$oid": "697d1bfd4dc9576e8cf42dc3"
+  },
+  "created_at": 20260130211658,
+  "description_type": "Visual",
+  "description_text": "once done rubbing put in an empty plate and repeat with the rest of the dough",
+  "duration": 3.48,
+  "end_time": 106.57,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6528db7d-d6d3-4c75-976c-05ddf6ec41f3.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1bfd4dc9576e8cf42dc3",
+  "file_size_bytes": 27840,
+  "is_recorded": false,
+  "label": "scene 10",
+  "playback_type": "inline",
+  "start_time": 103.09,
+  "transcript": [],
+  "updated_at": 20260130211658,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1ffa4dc9576e8cf48216"
+  },
+  "audio_description": {
+    "$oid": "697d1bfd4dc9576e8cf42dc3"
+  },
+  "created_at": 20260130211746,
+  "description_type": "Visual",
+  "description_text": "Heat some oil in pan and when its hot but not very hot so they dont burst start inserting the balls into the pan to fry them ",
+  "duration": 5.81,
+  "end_time": 115.85,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3478866b-01b7-4eb3-ae40-51743082134c.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1bfd4dc9576e8cf42dc3",
+  "file_size_bytes": 46464,
+  "is_recorded": false,
+  "label": "scene 11",
+  "playback_type": "inline",
+  "start_time": 110.04,
+  "transcript": [],
+  "updated_at": 20260130211746,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d20a34dc9576e8cf48f86"
+  },
+  "audio_description": {
+    "$oid": "697d1bfd4dc9576e8cf42dc3"
+  },
+  "created_at": 20260130212035,
+  "description_type": "Visual",
+  "description_text": "when they are brown pick them out of the pan and put them into a plate with a kitcchen town in the bottom to absorb the oil ",
+  "duration": 5.76,
+  "end_time": 127.78,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-ce7473f4-47c9-479f-8514-db27badc132e.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1bfd4dc9576e8cf42dc3",
+  "file_size_bytes": 46080,
+  "is_recorded": false,
+  "label": "scene  12",
+  "playback_type": "inline",
+  "start_time": 122.02,
+  "transcript": [],
+  "updated_at": 20260130212035,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d20ff4dc9576e8cf49597"
+  },
+  "audio_description": {
+    "$oid": "697d1bfd4dc9576e8cf42dc3"
+  },
+  "created_at": 20260130212207,
+  "description_type": "Visual",
+  "description_text": "after letting them rest, you have the balls ready and done with a golden brown layer on the outside and light colour on the inside ",
+  "duration": 6,
+  "end_time": 136.08,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-2348ddda-98d6-484d-a9b9-3e0cad7fd3c4.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1bfd4dc9576e8cf42dc3",
+  "file_size_bytes": 48000,
+  "is_recorded": false,
+  "label": "scene 13",
+  "playback_type": "inline",
+  "start_time": 130.08,
+  "transcript": [],
+  "updated_at": 20260130212207,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d21254dc9576e8cf49a31"
+  },
+  "audio_description": {
+    "$oid": "697d1bfd4dc9576e8cf42dc3"
+  },
+  "created_at": 20260130212245,
+  "description_type": "Visual",
+  "description_text": "Click the like button if you liked it and the ingredients are shown on the screen ",
+  "duration": 3.74,
+  "end_time": 139.78,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a416ef4c-765e-41fa-8150-b70222a4bdef.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1bfd4dc9576e8cf42dc3",
+  "file_size_bytes": 29952,
+  "is_recorded": false,
+  "label": "scene 14",
+  "playback_type": "extended",
+  "start_time": 136.04,
+  "transcript": [],
+  "updated_at": 20260130212245,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+}]

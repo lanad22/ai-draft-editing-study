@@ -1,0 +1,480 @@
+[{
+  "_id": {
+    "$oid": "697d119c4dc9576e8cf32c01"
+  },
+  "audio_description": {
+    "$oid": "697d11244dc9576e8cf3251c"
+  },
+  "created_at": 20260130201628,
+  "description_type": "Visual",
+  "description_text": "In this video, we’ll walk you through how to make these golden, crispy potato balls you see on the screen.\nLet’s get started.",
+  "duration": 5.66,
+  "end_time": 5.66,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a4a69b7f-2266-40a1-9e10-a986f2ca20ad.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d11244dc9576e8cf3251c",
+  "file_size_bytes": 45312,
+  "is_recorded": false,
+  "label": "scene title",
+  "playback_type": "inline",
+  "start_time": 0,
+  "transcript": [],
+  "updated_at": 20260130201628,
+  "user": {
+    "$oid": "697d00944dc9576e8cf15ca1"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d11f64dc9576e8cf3339e"
+  },
+  "audio_description": {
+    "$oid": "697d11244dc9576e8cf3251c"
+  },
+  "created_at": 20260130201758,
+  "description_type": "Visual",
+  "description_text": "First, the potatoes are washed and placed into a pot of water.\r\nThey’re boiled until fully cooked — about thirty minutes.\r\nYou can tell they’re ready when a knife slides in easily.",
+  "duration": 8.02,
+  "end_time": 13.08,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a4709358-0f8a-4a14-baaa-eb4d6b1d8812.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d11244dc9576e8cf3251c",
+  "file_size_bytes": 64128,
+  "is_recorded": false,
+  "label": "scene boil potato",
+  "playback_type": "inline",
+  "start_time": 5.059,
+  "transcript": [],
+  "updated_at": 20260130201758,
+  "user": {
+    "$oid": "697d00944dc9576e8cf15ca1"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d12b94dc9576e8cf347c5"
+  },
+  "audio_description": {
+    "$oid": "697d11244dc9576e8cf3251c"
+  },
+  "created_at": 20260130202113,
+  "description_type": "Visual",
+  "description_text": "Once cooked, the water is drained and the potatoes are left to cool slightly.\r\nThen, they’re peeled, chopped, and placed into a large bowl.",
+  "duration": 5.4,
+  "end_time": 27.43,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-fdec9880-81db-4459-9642-24093e97e58b.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d11244dc9576e8cf3251c",
+  "file_size_bytes": 43200,
+  "is_recorded": false,
+  "label": "scene drain",
+  "playback_type": "inline",
+  "start_time": 22.03,
+  "transcript": [],
+  "updated_at": 20260130202113,
+  "user": {
+    "$oid": "697d00944dc9576e8cf15ca1"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d13004dc9576e8cf34d92"
+  },
+  "audio_description": {
+    "$oid": "697d11244dc9576e8cf3251c"
+  },
+  "created_at": 20260130202224,
+  "description_type": "Visual",
+  "description_text": "Now we start building flavor.\r\nSoftened butter is added, followed by a pinch of salt and some black pepper —\r\nthe best spice in the world.",
+  "duration": 6.02,
+  "end_time": 37.08,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-945f50cb-f729-4f0d-8cac-636bb3198747.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d11244dc9576e8cf3251c",
+  "file_size_bytes": 48192,
+  "is_recorded": false,
+  "label": "scene flavor",
+  "playback_type": "inline",
+  "start_time": 31.06,
+  "transcript": [],
+  "updated_at": 20260130202224,
+  "user": {
+    "$oid": "697d00944dc9576e8cf15ca1"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d13364dc9576e8cf3516b"
+  },
+  "audio_description": {
+    "$oid": "697d11244dc9576e8cf3251c"
+  },
+  "created_at": 20260130202318,
+  "description_type": "Visual",
+  "description_text": "Using a fork, everything is crushed and mixed together until smooth.",
+  "duration": 3.24,
+  "end_time": 45.31,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d5bbe7f7-76c5-432b-8141-c89b97f15a5a.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d11244dc9576e8cf3251c",
+  "file_size_bytes": 25920,
+  "is_recorded": false,
+  "label": "scene crush",
+  "playback_type": "inline",
+  "start_time": 42.07,
+  "transcript": [],
+  "updated_at": 20260130202318,
+  "user": {
+    "$oid": "697d00944dc9576e8cf15ca1"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d13b04dc9576e8cf35a00"
+  },
+  "audio_description": {
+    "$oid": "697d11244dc9576e8cf3251c"
+  },
+  "created_at": 20260130202520,
+  "description_type": "Visual",
+  "description_text": "Next, two egg yolks are added, and the mixture is combined once again.",
+  "duration": 3.22,
+  "end_time": 54.23,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-ec04e022-d7b2-42ac-bec2-566fe403c7ea.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d11244dc9576e8cf3251c",
+  "file_size_bytes": 25728,
+  "is_recorded": false,
+  "label": "scene adding eggs",
+  "playback_type": "inline",
+  "start_time": 51.01,
+  "transcript": [],
+  "updated_at": 20260130202520,
+  "user": {
+    "$oid": "697d00944dc9576e8cf15ca1"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d14054dc9576e8cf3603d"
+  },
+  "audio_description": {
+    "$oid": "697d11244dc9576e8cf3251c"
+  },
+  "created_at": 20260130202645,
+  "description_type": "Visual",
+  "description_text": "At this point, the bowl is covered and placed in the refrigerator.\r\nThe dough rests and cools for at least two hours, becoming easier to shape.",
+  "duration": 6.72,
+  "end_time": 66.73,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-5a574b99-6585-4c42-9ddc-23d45c2dae8f.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d11244dc9576e8cf3251c",
+  "file_size_bytes": 53760,
+  "is_recorded": false,
+  "label": "scene cool",
+  "playback_type": "inline",
+  "start_time": 60.006,
+  "transcript": [],
+  "updated_at": 20260130202645,
+  "user": {
+    "$oid": "697d00944dc9576e8cf15ca1"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d149b4dc9576e8cf36f75"
+  },
+  "audio_description": {
+    "$oid": "697d11244dc9576e8cf3251c"
+  },
+  "created_at": 20260130202915,
+  "description_type": "Visual",
+  "description_text": "After chilling, the dough is ready.\nUsing a teaspoon, small portions are taken and gently rolled into balls.",
+  "duration": 5.11,
+  "end_time": 72.11,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f92b9b9c-5503-4c2b-8f79-1a11ac2eb6b4.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d11244dc9576e8cf3251c",
+  "file_size_bytes": 40896,
+  "is_recorded": false,
+  "label": "scene roll",
+  "playback_type": "inline",
+  "start_time": 67,
+  "transcript": [],
+  "updated_at": 20260130202915,
+  "user": {
+    "$oid": "697d00944dc9576e8cf15ca1"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d182c4dc9576e8cf3d178"
+  },
+  "audio_description": {
+    "$oid": "697d11244dc9576e8cf3251c"
+  },
+  "created_at": 20260130204428,
+  "description_type": "Visual",
+  "description_text": "After resting, a teaspoon is used to scoop a small portion from the bowl.\r\nYou see the dough being gently rolled between the hands,\r\nforming a smooth, round ball.",
+  "duration": 7.01,
+  "end_time": 79.02,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-4e46c09a-a4ad-4622-90a6-671b145e956c.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d11244dc9576e8cf3251c",
+  "file_size_bytes": 56064,
+  "is_recorded": false,
+  "label": "scene shape ball",
+  "playback_type": "inline",
+  "start_time": 72.007,
+  "transcript": [],
+  "updated_at": 20260130204428,
+  "user": {
+    "$oid": "697d00944dc9576e8cf15ca1"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18d44dc9576e8cf3e06f"
+  },
+  "audio_description": {
+    "$oid": "697d11244dc9576e8cf3251c"
+  },
+  "created_at": 20260130204716,
+  "description_type": "Visual",
+  "description_text": "Once the shape is ready, the coating begins - step by step.\nFirst, the ball is placed into flour.\nIt is lightly rolled, just enough to cover the surface evenly.\nNext, it moves into beaten egg.\nA small pinch of salt has been added to the egg,\nand the ball is turned slowly,\nshiny and fully coated.",
+  "duration": 13.99,
+  "end_time": 93.05,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-231e2674-9a99-4eb7-9535-cb4d23a7c438.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d11244dc9576e8cf3251c",
+  "file_size_bytes": 111936,
+  "is_recorded": false,
+  "label": "scene transition",
+  "playback_type": "inline",
+  "start_time": 79.06,
+  "transcript": [],
+  "updated_at": 20260130204716,
+  "user": {
+    "$oid": "697d00944dc9576e8cf15ca1"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d19c14dc9576e8cf3f157"
+  },
+  "audio_description": {
+    "$oid": "697d11244dc9576e8cf3251c"
+  },
+  "created_at": 20260130205113,
+  "description_type": "Visual",
+  "description_text": "Then comes the final layer.\r\nThe ball is placed into breadcrumbs\r\nand rolled again until the outside is completely covered.\r\nThe texture looks dry and grainy,\r\nready for frying.",
+  "duration": 8.11,
+  "end_time": 102.15,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-ae6a3585-68a9-46f1-9b27-2f2997983d7f.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d11244dc9576e8cf3251c",
+  "file_size_bytes": 64896,
+  "is_recorded": false,
+  "label": "scene breadcrumb",
+  "playback_type": "inline",
+  "start_time": 94.04,
+  "transcript": [],
+  "updated_at": 20260130205113,
+  "user": {
+    "$oid": "697d00944dc9576e8cf15ca1"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d19f44dc9576e8cf3f565"
+  },
+  "audio_description": {
+    "$oid": "697d11244dc9576e8cf3251c"
+  },
+  "created_at": 20260130205204,
+  "description_type": "Visual",
+  "description_text": "The shaping is finished.\r\nThe coated potato ball is carefully placed onto a plate.",
+  "duration": 4.13,
+  "end_time": 109.22,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-bb7119a1-bb34-4899-8729-de245d956cc5.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d11244dc9576e8cf3251c",
+  "file_size_bytes": 33024,
+  "is_recorded": false,
+  "label": "scene place into plate",
+  "playback_type": "inline",
+  "start_time": 105.09,
+  "transcript": [],
+  "updated_at": 20260130205204,
+  "user": {
+    "$oid": "697d00944dc9576e8cf15ca1"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1a344dc9576e8cf3fde8"
+  },
+  "audio_description": {
+    "$oid": "697d11244dc9576e8cf3251c"
+  },
+  "created_at": 20260130205308,
+  "description_type": "Visual",
+  "description_text": "Now it’s time to fry.\r\nThe potato balls are added one by one into plenty of olive oil.\r\nThe oil should be hot, but not too hot — otherwise, the balls may burst.",
+  "duration": 7.49,
+  "end_time": 116.58,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-63bc1136-062b-4143-9caa-eb6a9403ffff.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d11244dc9576e8cf3251c",
+  "file_size_bytes": 59904,
+  "is_recorded": false,
+  "label": "scene fry",
+  "playback_type": "inline",
+  "start_time": 109.09,
+  "transcript": [],
+  "updated_at": 20260130205308,
+  "user": {
+    "$oid": "697d00944dc9576e8cf15ca1"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1afc4dc9576e8cf411f6"
+  },
+  "audio_description": {
+    "$oid": "697d11244dc9576e8cf3251c"
+  },
+  "created_at": 20260130205628,
+  "description_type": "Visual",
+  "description_text": "As they fry, the outside turns beautifully golden brown.\r\nOnce ready, they’re removed from the oil and placed on paper towels to absorb any excess.",
+  "duration": 6.65,
+  "end_time": 125.67,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6296c99b-e53b-47e4-9ed3-dc064c94cedb.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d11244dc9576e8cf3251c",
+  "file_size_bytes": 53184,
+  "is_recorded": false,
+  "label": "scene golden brown",
+  "playback_type": "inline",
+  "start_time": 119.02,
+  "transcript": [],
+  "updated_at": 20260130205628,
+  "user": {
+    "$oid": "697d00944dc9576e8cf15ca1"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1b3a4dc9576e8cf41820"
+  },
+  "audio_description": {
+    "$oid": "697d11244dc9576e8cf3251c"
+  },
+  "created_at": 20260130205730,
+  "description_type": "Visual",
+  "description_text": "And that’s it — crispy on the outside, soft on the inside.\r\nIf you enjoyed this recipe, please like the video.",
+  "duration": 5.28,
+  "end_time": 132.28,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8e01931a-fc1e-4bcb-b837-1aedd547da02.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d11244dc9576e8cf3251c",
+  "file_size_bytes": 42240,
+  "is_recorded": false,
+  "label": "scene LIKE",
+  "playback_type": "inline",
+  "start_time": 127,
+  "transcript": [],
+  "updated_at": 20260130205730,
+  "user": {
+    "$oid": "697d00944dc9576e8cf15ca1"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1b5f4dc9576e8cf41b26"
+  },
+  "audio_description": {
+    "$oid": "697d11244dc9576e8cf3251c"
+  },
+  "created_at": 20260130205807,
+  "description_type": "Visual",
+  "description_text": "The ingredients for about twenty potato balls:\nTwo medium potatoes,\nsoftened butter,\ntwo egg yolks,\nflour, egg, and breadcrumbs,\nand olive oil.",
+  "duration": 7.13,
+  "end_time": 140.13,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b560f9b7-8399-4d23-bcd5-3c1ae325c62b.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d11244dc9576e8cf3251c",
+  "file_size_bytes": 57024,
+  "is_recorded": false,
+  "label": "scene ingredients",
+  "playback_type": "inline",
+  "start_time": 133,
+  "transcript": [],
+  "updated_at": 20260130205807,
+  "user": {
+    "$oid": "697d00944dc9576e8cf15ca1"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,270 @@
+[{
+  "_id": {
+    "$oid": "698517a24dc9576e8cf6497e"
+  },
+  "audio_description": {
+    "$oid": "698517a14dc9576e8cf6497a"
+  },
+  "created_at": 20260205222018,
+  "description_type": "Visual",
+  "description_text": "A pink sheet of paper on a white surface is folded corner to corner into a triangle. ",
+  "duration": 4.58,
+  "end_time": 5.58,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-06a35cd6-5a75-4a2d-b7cb-9f8b59e0caf7.mp3",
+  "file_path": "./audio/djPgd1m6IMY/698517a14dc9576e8cf6497a",
+  "file_size_bytes": 36672,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "inline",
+  "start_time": 1,
+  "transcript": [],
+  "updated_at": 20260205222018,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698517a24dc9576e8cf64980"
+  },
+  "audio_description": {
+    "$oid": "698517a14dc9576e8cf6497a"
+  },
+  "created_at": 20260205222018,
+  "description_type": "Visual",
+  "description_text": "The hands then fold the paper horizontally. ",
+  "duration": 2.18,
+  "end_time": 27.48,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-62112f76-51da-400b-8292-b81ca79180b4.mp3",
+  "file_path": "./audio/djPgd1m6IMY/698517a14dc9576e8cf6497a",
+  "file_size_bytes": 17472,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 25.3,
+  "transcript": [],
+  "updated_at": 20260205222018,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698517a24dc9576e8cf64981"
+  },
+  "audio_description": {
+    "$oid": "698517a14dc9576e8cf6497a"
+  },
+  "created_at": 20260205222018,
+  "description_type": "Visual",
+  "description_text": "Unfolding, the paper is rotated, and similarly folded horizontally again.",
+  "duration": 4.32,
+  "end_time": 38.82,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b11720ac-e8e5-4712-b99d-b16906971acb.mp3",
+  "file_path": "./audio/djPgd1m6IMY/698517a14dc9576e8cf6497a",
+  "file_size_bytes": 34560,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 34.5,
+  "transcript": [],
+  "updated_at": 20260205222018,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698517a24dc9576e8cf64984"
+  },
+  "audio_description": {
+    "$oid": "698517a14dc9576e8cf6497a"
+  },
+  "created_at": 20260205222018,
+  "description_type": "Visual",
+  "description_text": "The paper is unfolded again, displaying intersecting creases forming a cross.",
+  "duration": 4.18,
+  "end_time": 46.68,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-afd5906f-6e25-40f7-ab87-c735659eea92.mp3",
+  "file_path": "./audio/djPgd1m6IMY/698517a14dc9576e8cf6497a",
+  "file_size_bytes": 33408,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 42.5,
+  "transcript": [],
+  "updated_at": 20260205222018,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698517a24dc9576e8cf64988"
+  },
+  "audio_description": {
+    "$oid": "698517a14dc9576e8cf6497a"
+  },
+  "created_at": 20260205222018,
+  "description_type": "Visual",
+  "description_text": "The paper is unfolded. Then the right side of the paper is diagonally folded down, and the top part of it is folded onto itself, creating a flap. The same is done with the left side of the paper. ",
+  "duration": 9.82,
+  "end_time": 63.52,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-4d451e9d-6dfb-4d1e-affe-f3437933f04f.mp3",
+  "file_path": "./audio/djPgd1m6IMY/698517a14dc9576e8cf6497a",
+  "file_size_bytes": 78528,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "inline",
+  "start_time": 53.7,
+  "transcript": [],
+  "updated_at": 20260205222018,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698517a24dc9576e8cf6498b"
+  },
+  "audio_description": {
+    "$oid": "698517a14dc9576e8cf6497a"
+  },
+  "created_at": 20260205222018,
+  "description_type": "Visual",
+  "description_text": "The two new flaps are folded so that the edges are slightly past vertical. The second flap crosses over the first one. ",
+  "duration": 5.54,
+  "end_time": 76.64,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f7844f4f-26e6-4582-895d-6fed1f380340.mp3",
+  "file_path": "./audio/djPgd1m6IMY/698517a14dc9576e8cf6497a",
+  "file_size_bytes": 44352,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 71.1,
+  "transcript": [],
+  "updated_at": 20260205222018,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698517a24dc9576e8cf6498d"
+  },
+  "audio_description": {
+    "$oid": "698517a14dc9576e8cf6497a"
+  },
+  "created_at": 20260205222018,
+  "description_type": "Visual",
+  "description_text": "The paper is flipped over. It is held steady by one hand as the other draws and fills in a small circle for an eye. The paper now resembles a pink fish with a drawn eye and triangular fins on a white background.",
+  "duration": 10.2,
+  "end_time": 104.7,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-1e371cff-4f39-4dd5-8e1f-7a25a7b72a82.mp3",
+  "file_path": "./audio/djPgd1m6IMY/698517a14dc9576e8cf6497a",
+  "file_size_bytes": 81600,
+  "is_recorded": false,
+  "label": "scene 9",
+  "playback_type": "inline",
+  "start_time": 94.5,
+  "transcript": [],
+  "updated_at": 20260205222018,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69851a5d4dc9576e8cf64bde"
+  },
+  "audio_description": {
+    "$oid": "698517a14dc9576e8cf6497a"
+  },
+  "created_at": 20260205223157,
+  "description_type": "Visual",
+  "description_text": "Then it is unfolded, rotated and similarly folded from the other 2 remaining corners into a triangle. ",
+  "duration": 5.83,
+  "end_time": 14.89,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-7468ca35-d4d9-45e9-ac0c-7ae6634fdcd7.mp3",
+  "file_path": "./audio/djPgd1m6IMY/698517a14dc9576e8cf6497a",
+  "file_size_bytes": 46656,
+  "is_recorded": false,
+  "label": "second fold",
+  "playback_type": "inline",
+  "start_time": 9.06,
+  "transcript": [],
+  "updated_at": 20260205223157,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69851a8f4dc9576e8cf64bff"
+  },
+  "audio_description": {
+    "$oid": "698517a14dc9576e8cf6497a"
+  },
+  "created_at": 20260205223247,
+  "description_type": "Visual",
+  "description_text": "The edges are creased sharply. Unfolding, we see the square paper with an X with the folds.",
+  "duration": 4.25,
+  "end_time": 24.25,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-be58369d-b6d3-4e86-a9c2-4aa337e3e7a5.mp3",
+  "file_path": "./audio/djPgd1m6IMY/698517a14dc9576e8cf6497a",
+  "file_size_bytes": 33984,
+  "is_recorded": false,
+  "label": "unfolded",
+  "playback_type": "inline",
+  "start_time": 20.005,
+  "transcript": [],
+  "updated_at": 20260205223247,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+}]

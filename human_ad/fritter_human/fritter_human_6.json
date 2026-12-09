@@ -1,0 +1,330 @@
+[{
+  "_id": {
+    "$oid": "697d022b4dc9576e8cf18b5c"
+  },
+  "audio_description": {
+    "$oid": "697cfd8c4dc9576e8cf11b76"
+  },
+  "created_at": 20260130191035,
+  "description_type": "Visual",
+  "description_text": "peel one carrot",
+  "duration": 0.96,
+  "end_time": 9.02,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a9364b7a-d69c-49ef-bb49-9909e12bc1ec.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd8c4dc9576e8cf11b76",
+  "file_size_bytes": 7680,
+  "is_recorded": false,
+  "label": "123",
+  "playback_type": "inline",
+  "start_time": 8.056,
+  "transcript": [],
+  "updated_at": 20260130191035,
+  "user": {
+    "$oid": "697cfd824dc9576e8cf118fe"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d025c4dc9576e8cf1936f"
+  },
+  "audio_description": {
+    "$oid": "697cfd8c4dc9576e8cf11b76"
+  },
+  "created_at": 20260130191124,
+  "description_type": "Visual",
+  "description_text": "Shred the carrots into thin strips",
+  "duration": 1.8,
+  "end_time": 19.81,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6eddc1e6-c832-491d-92b7-08496fb8740d.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd8c4dc9576e8cf11b76",
+  "file_size_bytes": 14400,
+  "is_recorded": false,
+  "label": "123",
+  "playback_type": "inline",
+  "start_time": 18.006,
+  "transcript": [],
+  "updated_at": 20260130191124,
+  "user": {
+    "$oid": "697cfd824dc9576e8cf118fe"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d029a4dc9576e8cf19cb0"
+  },
+  "audio_description": {
+    "$oid": "697cfd8c4dc9576e8cf11b76"
+  },
+  "created_at": 20260130191226,
+  "description_type": "Visual",
+  "description_text": "Shred one cabbage into thin strips.",
+  "duration": 1.87,
+  "end_time": 36.89,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6a6f6596-e0d5-4c50-86aa-3ac62067fdf4.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd8c4dc9576e8cf11b76",
+  "file_size_bytes": 14976,
+  "is_recorded": false,
+  "label": "123",
+  "playback_type": "inline",
+  "start_time": 35.02,
+  "transcript": [],
+  "updated_at": 20260130191226,
+  "user": {
+    "$oid": "697cfd824dc9576e8cf118fe"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d02ba4dc9576e8cf1a275"
+  },
+  "audio_description": {
+    "$oid": "697cfd8c4dc9576e8cf11b76"
+  },
+  "created_at": 20260130191258,
+  "description_type": "Visual",
+  "description_text": "Add flour into an empty bowl ",
+  "duration": 1.87,
+  "end_time": 46.89,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-1e1ac32d-b47c-4941-91e1-299c5057f6be.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd8c4dc9576e8cf11b76",
+  "file_size_bytes": 14976,
+  "is_recorded": false,
+  "label": "123",
+  "playback_type": "inline",
+  "start_time": 45.02,
+  "transcript": [],
+  "updated_at": 20260130191258,
+  "user": {
+    "$oid": "697cfd824dc9576e8cf118fe"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d02f94dc9576e8cf1aabb"
+  },
+  "audio_description": {
+    "$oid": "697cfd8c4dc9576e8cf11b76"
+  },
+  "created_at": 20260130191401,
+  "description_type": "Visual",
+  "description_text": "Add1 tsp salt and stir evenly",
+  "duration": 2.02,
+  "end_time": 49.09,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-225e9bcc-af11-4c78-838e-8692986f0c29.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd8c4dc9576e8cf11b76",
+  "file_size_bytes": 16128,
+  "is_recorded": false,
+  "label": "123",
+  "playback_type": "inline",
+  "start_time": 47.07,
+  "transcript": [],
+  "updated_at": 20260130191401,
+  "user": {
+    "$oid": "697cfd824dc9576e8cf118fe"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d03104dc9576e8cf1ae1e"
+  },
+  "audio_description": {
+    "$oid": "697cfd8c4dc9576e8cf11b76"
+  },
+  "created_at": 20260130191424,
+  "description_type": "Visual",
+  "description_text": "Add one egg and stir evenly",
+  "duration": 1.75,
+  "end_time": 53.76,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-bea0bc89-c0b7-4fe9-91d0-919f080f0d23.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd8c4dc9576e8cf11b76",
+  "file_size_bytes": 14016,
+  "is_recorded": false,
+  "label": "123",
+  "playback_type": "inline",
+  "start_time": 52.01,
+  "transcript": [],
+  "updated_at": 20260130191424,
+  "user": {
+    "$oid": "697cfd824dc9576e8cf118fe"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d03594dc9576e8cf1b495"
+  },
+  "audio_description": {
+    "$oid": "697cfd8c4dc9576e8cf11b76"
+  },
+  "created_at": 20260130191537,
+  "description_type": "Visual",
+  "description_text": "Add 3/4 cup water gradually and stir evenly",
+  "duration": 3,
+  "end_time": 58.05,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d91f1e3e-694e-4056-81f2-2689a4f230f6.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd8c4dc9576e8cf11b76",
+  "file_size_bytes": 24000,
+  "is_recorded": false,
+  "label": "123",
+  "playback_type": "inline",
+  "start_time": 55.05,
+  "transcript": [],
+  "updated_at": 20260130191537,
+  "user": {
+    "$oid": "697cfd824dc9576e8cf118fe"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d03704dc9576e8cf1b77a"
+  },
+  "audio_description": {
+    "$oid": "697cfd8c4dc9576e8cf11b76"
+  },
+  "created_at": 20260130191600,
+  "description_type": "Visual",
+  "description_text": "Add 3/4 cup cabbage and stir evenly",
+  "duration": 2.42,
+  "end_time": 74.49,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f171a35e-dde2-4c51-baf5-d7c3cbd140bd.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd8c4dc9576e8cf11b76",
+  "file_size_bytes": 19392,
+  "is_recorded": false,
+  "label": "123",
+  "playback_type": "inline",
+  "start_time": 72.07,
+  "transcript": [],
+  "updated_at": 20260130191600,
+  "user": {
+    "$oid": "697cfd824dc9576e8cf118fe"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d038e4dc9576e8cf1baf5"
+  },
+  "audio_description": {
+    "$oid": "697cfd8c4dc9576e8cf11b76"
+  },
+  "created_at": 20260130191630,
+  "description_type": "Visual",
+  "description_text": "Add 1/2 cup carrot and stir evenly",
+  "duration": 2.14,
+  "end_time": 77.19,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-ff7948f5-f521-49f6-af26-ad3a63b035f4.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd8c4dc9576e8cf11b76",
+  "file_size_bytes": 17088,
+  "is_recorded": false,
+  "label": "123",
+  "playback_type": "inline",
+  "start_time": 75.05,
+  "transcript": [],
+  "updated_at": 20260130191630,
+  "user": {
+    "$oid": "697cfd824dc9576e8cf118fe"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d03b34dc9576e8cf1bec2"
+  },
+  "audio_description": {
+    "$oid": "697cfd8c4dc9576e8cf11b76"
+  },
+  "created_at": 20260130191707,
+  "description_type": "Visual",
+  "description_text": "Add 1/2 tbs oil and stir evenly",
+  "duration": 2.33,
+  "end_time": 77.38,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-556b704d-3fdf-48df-9a83-867f4f45a460.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd8c4dc9576e8cf11b76",
+  "file_size_bytes": 18624,
+  "is_recorded": false,
+  "label": "123",
+  "playback_type": "extended",
+  "start_time": 75.05,
+  "transcript": [],
+  "updated_at": 20260130191707,
+  "user": {
+    "$oid": "697cfd824dc9576e8cf118fe"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d03cf4dc9576e8cf1c179"
+  },
+  "audio_description": {
+    "$oid": "697cfd8c4dc9576e8cf11b76"
+  },
+  "created_at": 20260130191735,
+  "description_type": "Visual",
+  "description_text": "Take out a small piece, put into hot oil and fry both side till golden brown",
+  "duration": 3.58,
+  "end_time": 92.67,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a42d3ed6-ce2f-448b-86c0-2a6e2b493900.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd8c4dc9576e8cf11b76",
+  "file_size_bytes": 28608,
+  "is_recorded": false,
+  "label": "123",
+  "playback_type": "inline",
+  "start_time": 89.09,
+  "transcript": [],
+  "updated_at": 20260130191735,
+  "user": {
+    "$oid": "697cfd824dc9576e8cf118fe"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+}]

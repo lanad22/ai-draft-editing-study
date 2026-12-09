@@ -1,0 +1,570 @@
+[{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e34"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Visual",
+  "description_text": "In a forest, a man with a satchel eyes is looking at a vine-clad tower between cliffs, then he turns around cautiously.",
+  "duration": 5.81,
+  "end_time": 7.56,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-74bff582-bbf1-40ed-9fe8-29d249c34627.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 46464,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "inline",
+  "start_time": 1.75,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e35"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Visual",
+  "description_text": "Using arrows as hooks, he climbs the tower all the way up until reaching a window on top of the tower and jumps in and shuts it",
+  "duration": 6.29,
+  "end_time": 15.79,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-70ce4faf-09dc-4e76-97f6-c2ad067ef6dd.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 50304,
+  "is_recorded": false,
+  "label": "scene 2",
+  "playback_type": "inline",
+  "start_time": 9.5,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e37"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Visual",
+  "description_text": "Face down, bag nearby. Man get a pan from behind thrown at him and faints",
+  "duration": 3.46,
+  "end_time": 23.69,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-009d3e23-3c9f-414e-9599-1569502ef07f.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 27648,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 20.23,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e38"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Visual",
+  "description_text": "\"A blonde woman character cautiously peeks over a purple object near a person on the floor, showing concern about the man she struck.\"",
+  "duration": 6.53,
+  "end_time": 34.2,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-ce4af63d-8605-4a94-a6fb-f5a5ce1d9c09.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 52224,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "inline",
+  "start_time": 27.67,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e39"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Visual",
+  "description_text": "She gets closer trying to poke him with the pan",
+  "duration": 2.3,
+  "end_time": 42.34,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-109aeb89-6135-42db-9d98-f1753f09a3c6.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 18432,
+  "is_recorded": false,
+  "label": "scene 6",
+  "playback_type": "inline",
+  "start_time": 40.04,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e3a"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Visual",
+  "description_text": "A green frog looks at her and makes a curious sound",
+  "duration": 2.52,
+  "end_time": 45.04,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d8e63f2c-c216-4c40-833e-3eb7696764cc.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 20160,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 42.52,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e3b"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Visual",
+  "description_text": "Worried woman pokes him with the pan again uncovering his head",
+  "duration": 3.07,
+  "end_time": 47.67,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-1d4d6a90-87ff-42e3-9ff9-856f2f71462c.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 24576,
+  "is_recorded": false,
+  "label": "scene 8",
+  "playback_type": "inline",
+  "start_time": 44.6,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e3d"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Visual",
+  "description_text": "\"Blonde woman stands in shock",
+  "duration": 1.49,
+  "end_time": 54.66,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-81c84131-25ca-4ddc-b240-0d4c6f816fee.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 11904,
+  "is_recorded": false,
+  "label": "scene 10",
+  "playback_type": "inline",
+  "start_time": 53.17,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e3e"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Visual",
+  "description_text": "Chameleon turns red and makes a teasing face",
+  "duration": 2.47,
+  "end_time": 57.39,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-50a59520-c44d-4cce-bad1-75380a3ff3a3.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 19776,
+  "is_recorded": false,
+  "label": "scene 11",
+  "playback_type": "inline",
+  "start_time": 54.92,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e3f"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Visual",
+  "description_text": "The blonde uses the pan to uncover the faint man's teeth",
+  "duration": 2.69,
+  "end_time": 65.11,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-939f28c1-5d15-4565-9bda-fcda13a521b4.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 21504,
+  "is_recorded": false,
+  "label": "scene 11",
+  "playback_type": "inline",
+  "start_time": 62.42,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e42"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Visual",
+  "description_text": "she then uncovers his hair covering his face with the pan",
+  "duration": 2.86,
+  "end_time": 70.27,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-813c2484-04a4-4a0a-bbe6-122133d90b4e.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 22848,
+  "is_recorded": false,
+  "label": "scene 14",
+  "playback_type": "inline",
+  "start_time": 67.41,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e43"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Visual",
+  "description_text": "\"Surprised blonde in purple.\"",
+  "duration": 1.34,
+  "end_time": 72.47,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e768230c-5a3e-49e3-85a6-844460a1d676.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 10752,
+  "is_recorded": false,
+  "label": "scene 16",
+  "playback_type": "inline",
+  "start_time": 71.13,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e44"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Visual",
+  "description_text": "A surprised woman with brown hair opens his eyes. looking at man with amusement",
+  "duration": 3.86,
+  "end_time": 79.35,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3261e646-b179-411b-bb49-5498f4e3477b.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 30912,
+  "is_recorded": false,
+  "label": "scene 17",
+  "playback_type": "inline",
+  "start_time": 75.49,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e45"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Visual",
+  "description_text": "\"Blonde, lifts pan when she hears the man's voice and strikes him again.\"",
+  "duration": 2.83,
+  "end_time": 83.67,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f420ba35-62a5-48a8-b8b5-a2453b0d0bdc.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 22656,
+  "is_recorded": false,
+  "label": "scene 18",
+  "playback_type": "inline",
+  "start_time": 80.84,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e46"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Visual",
+  "description_text": "A lavish room features a wardrobe. The blonde in a purple dress drags the unconscious person with her very long hair tied around him and pulling himto put him inside the closet. After struggling to fit him inside the closet multiple times she finally does it. ",
+  "duration": 12.53,
+  "end_time": 96.73,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-30e207d4-4428-487e-ab56-d31572b694f5.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 100224,
+  "is_recorded": false,
+  "label": "scene 19",
+  "playback_type": "inline",
+  "start_time": 84.2,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e47"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Visual",
+  "description_text": "The man keeps falling out of the closet.",
+  "duration": 1.87,
+  "end_time": 105.06,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-7554c542-0a99-4e84-b566-871d2f1d316f.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 14976,
+  "is_recorded": false,
+  "label": "scene 20",
+  "playback_type": "inline",
+  "start_time": 103.19,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e48"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Text on Screen",
+  "description_text": "women uses a chair to to lock the closet more",
+  "duration": 2.52,
+  "end_time": 114.71,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-0523d7fc-fb35-473d-b0fc-6b6f70f49b13.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 20160,
+  "is_recorded": false,
+  "label": "scene 21",
+  "playback_type": "inline",
+  "start_time": 112.19,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e49"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Visual",
+  "description_text": "hits herself with the pan",
+  "duration": 1.37,
+  "end_time": 134.06,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-9384be6c-cddc-4664-bae0-4d7d20bd3ea0.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 10944,
+  "is_recorded": false,
+  "label": "scene 21",
+  "playback_type": "inline",
+  "start_time": 132.69,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfea14dc9576e8cf12e4a"
+  },
+  "audio_description": {
+    "$oid": "697cfea14dc9576e8cf12e2a"
+  },
+  "created_at": 20260130185529,
+  "description_type": "Text on Screen",
+  "description_text": "Disney ad containing all shows availble",
+  "duration": 2.23,
+  "end_time": 136.67,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-8924c8bd-0487-4a47-a278-9a235631968d.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfea14dc9576e8cf12e2a",
+  "file_size_bytes": 17856,
+  "is_recorded": false,
+  "label": "scene 21",
+  "playback_type": "inline",
+  "start_time": 134.44,
+  "transcript": [],
+  "updated_at": 20260130185529,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+}]

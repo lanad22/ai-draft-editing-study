@@ -1,0 +1,330 @@
+[{
+  "_id": {
+    "$oid": "697d1a224dc9576e8cf3f9b5"
+  },
+  "audio_description": {
+    "$oid": "697d15fd4dc9576e8cf394c9"
+  },
+  "created_at": 20260130205250,
+  "description_type": "Visual",
+  "description_text": "In a forest near a waterfall, a man named Flynn Rider eyes a tower at the foot of the waterfall. He has a satchel on him.",
+  "duration": 6.19,
+  "end_time": 7.22,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-18bf54b2-691b-4263-a79a-0a9c2d5e056e.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d15fd4dc9576e8cf394c9",
+  "file_size_bytes": 49536,
+  "is_recorded": false,
+  "label": "Flynn Intro",
+  "playback_type": "inline",
+  "start_time": 1.03,
+  "transcript": [],
+  "updated_at": 20260130205250,
+  "user": {
+    "$oid": "697d024c4dc9576e8cf1918d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1a354dc9576e8cf3fe47"
+  },
+  "audio_description": {
+    "$oid": "697d15fd4dc9576e8cf394c9"
+  },
+  "created_at": 20260130205309,
+  "description_type": "Visual",
+  "description_text": "Using arrows by piercing them on the tower's structure for grip, he climbs the tower.",
+  "duration": 3.86,
+  "end_time": 11.93,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-637486fe-d75d-42b0-b2c3-ff4b7f3883c6.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d15fd4dc9576e8cf394c9",
+  "file_size_bytes": 30912,
+  "is_recorded": false,
+  "label": "Climbing the Tower",
+  "playback_type": "inline",
+  "start_time": 8.07,
+  "transcript": [],
+  "updated_at": 20260130205309,
+  "user": {
+    "$oid": "697d024c4dc9576e8cf1918d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1a614dc9576e8cf401dd"
+  },
+  "audio_description": {
+    "$oid": "697d15fd4dc9576e8cf394c9"
+  },
+  "created_at": 20260130205353,
+  "description_type": "Visual",
+  "description_text": "He climbs into the top of the tower through a window, and closes the window. He looks pleased, and opens his satchel, looks and speaks to it.",
+  "duration": 6.24,
+  "end_time": 18.55,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d719ac55-a993-4b68-b19a-5a1d3fe8a02a.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d15fd4dc9576e8cf394c9",
+  "file_size_bytes": 49920,
+  "is_recorded": false,
+  "label": "Getting into the Tower",
+  "playback_type": "inline",
+  "start_time": 12.31,
+  "transcript": [],
+  "updated_at": 20260130205353,
+  "user": {
+    "$oid": "697d024c4dc9576e8cf1918d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1b214dc9576e8cf4158b"
+  },
+  "audio_description": {
+    "$oid": "697d15fd4dc9576e8cf394c9"
+  },
+  "created_at": 20260130205705,
+  "description_type": "Visual",
+  "description_text": "He is struck on his head with a cast-iron pan by a woman with long blonde hair named Rapunzel. Flynn falls onto the floor face down unconscious.",
+  "duration": 6.67,
+  "end_time": 28.46,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8ffb2044-a114-4ab0-9b37-f750217a4e32.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d15fd4dc9576e8cf394c9",
+  "file_size_bytes": 53376,
+  "is_recorded": false,
+  "label": "Rapunzel Intro",
+  "playback_type": "inline",
+  "start_time": 21.79,
+  "transcript": [],
+  "updated_at": 20260130205705,
+  "user": {
+    "$oid": "697d024c4dc9576e8cf1918d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1bc74dc9576e8cf426b1"
+  },
+  "audio_description": {
+    "$oid": "697d15fd4dc9576e8cf394c9"
+  },
+  "created_at": 20260130205951,
+  "description_type": "Visual",
+  "description_text": "Hiding behind a mannequin, Rapunzel moves closer to Flynn to check on him. She uses the pan to poke up on his face and nudge him. Her pet chameleon watches on from the side.",
+  "duration": 8.62,
+  "end_time": 44.65,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-c49c7f74-e5f4-4203-8334-66a2eaed0386.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d15fd4dc9576e8cf394c9",
+  "file_size_bytes": 68928,
+  "is_recorded": false,
+  "label": "Checking up on Flynn",
+  "playback_type": "inline",
+  "start_time": 36.03,
+  "transcript": [],
+  "updated_at": 20260130205951,
+  "user": {
+    "$oid": "697d024c4dc9576e8cf1918d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1c514dc9576e8cf43682"
+  },
+  "audio_description": {
+    "$oid": "697d15fd4dc9576e8cf394c9"
+  },
+  "created_at": 20260130210209,
+  "description_type": "Visual",
+  "description_text": "Rapunzel glances at her chameleon again, which walks to a nearby red drawing on the floor of the head of an angry person with sharp teeth. The chameleon mimics the person in the drawing while changing to red color signaling danger. Rapunzel uses the pan's handle to check on Flynn teeth to see if they are sharp like in the drawing. She looks relieved as it isn't sharp.",
+  "duration": 17.38,
+  "end_time": 64.42,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-08639801-32c0-46d2-a367-6cf9db27b0fd.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d15fd4dc9576e8cf394c9",
+  "file_size_bytes": 139008,
+  "is_recorded": false,
+  "label": "Chameleon signals danger",
+  "playback_type": "inline",
+  "start_time": 47.04,
+  "transcript": [],
+  "updated_at": 20260130210209,
+  "user": {
+    "$oid": "697d024c4dc9576e8cf1918d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d094dc9576e8cf4433f"
+  },
+  "audio_description": {
+    "$oid": "697d15fd4dc9576e8cf394c9"
+  },
+  "created_at": 20260130210513,
+  "description_type": "Visual",
+  "description_text": "Rapunzel feels relaxed now. She looks closely at Flynn's face who is still on the floor.",
+  "duration": 3.91,
+  "end_time": 72.91,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a0695c78-8544-4266-9212-699766b2e1df.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d15fd4dc9576e8cf394c9",
+  "file_size_bytes": 31296,
+  "is_recorded": false,
+  "label": "Rapunzel relaxes",
+  "playback_type": "inline",
+  "start_time": 69,
+  "transcript": [],
+  "updated_at": 20260130210513,
+  "user": {
+    "$oid": "697d024c4dc9576e8cf1918d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1dc84dc9576e8cf45435"
+  },
+  "audio_description": {
+    "$oid": "697d15fd4dc9576e8cf394c9"
+  },
+  "created_at": 20260130210824,
+  "description_type": "Visual",
+  "description_text": "Flynn regains consciousness and opens his eyes. Rapunzel quickly knocks him out again with the pan.",
+  "duration": 4.7,
+  "end_time": 85.71,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-cb2ce4a6-cced-4abc-b65a-6c9bf8ffea99.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d15fd4dc9576e8cf394c9",
+  "file_size_bytes": 37632,
+  "is_recorded": false,
+  "label": "Rapunzel knocks out Flynn again",
+  "playback_type": "inline",
+  "start_time": 81.01,
+  "transcript": [],
+  "updated_at": 20260130210824,
+  "user": {
+    "$oid": "697d024c4dc9576e8cf1918d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1dee4dc9576e8cf4575a"
+  },
+  "audio_description": {
+    "$oid": "697d15fd4dc9576e8cf394c9"
+  },
+  "created_at": 20260130210902,
+  "description_type": "Visual",
+  "description_text": "Rapunzel tries to put unconscious Flynn in a closet and makes multiple attempts at it until she finally succeeds.",
+  "duration": 5.86,
+  "end_time": 94.96,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-2162e578-1282-4270-8bb3-9115fb457256.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d15fd4dc9576e8cf394c9",
+  "file_size_bytes": 46848,
+  "is_recorded": false,
+  "label": "Locking Flynn up",
+  "playback_type": "inline",
+  "start_time": 89.1,
+  "transcript": [],
+  "updated_at": 20260130210902,
+  "user": {
+    "$oid": "697d024c4dc9576e8cf1918d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1e4f4dc9576e8cf45e2c"
+  },
+  "audio_description": {
+    "$oid": "697d15fd4dc9576e8cf394c9"
+  },
+  "created_at": 20260130211039,
+  "description_type": "Visual",
+  "description_text": "Once done, she props up the closet with a chair. She steps back, and looks at herself in the nearby mirror.",
+  "duration": 4.66,
+  "end_time": 111.67,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a1a9f692-b1a1-42b9-b762-6c0145d82709.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d15fd4dc9576e8cf394c9",
+  "file_size_bytes": 37248,
+  "is_recorded": false,
+  "label": "Locking the Closet",
+  "playback_type": "inline",
+  "start_time": 107.01,
+  "transcript": [],
+  "updated_at": 20260130211039,
+  "user": {
+    "$oid": "697d024c4dc9576e8cf1918d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1ebc4dc9576e8cf46798"
+  },
+  "audio_description": {
+    "$oid": "697d15fd4dc9576e8cf394c9"
+  },
+  "created_at": 20260130211228,
+  "description_type": "Visual",
+  "description_text": "She plays around with the pan in her hands, and hits herself on the head lightly.",
+  "duration": 3.6,
+  "end_time": 135.61,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b900ad5f-1a31-48f1-918e-6136cc12869a.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d15fd4dc9576e8cf394c9",
+  "file_size_bytes": 28800,
+  "is_recorded": false,
+  "label": "Pan to the Head",
+  "playback_type": "inline",
+  "start_time": 132.01,
+  "transcript": [],
+  "updated_at": 20260130211228,
+  "user": {
+    "$oid": "697d024c4dc9576e8cf1918d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+}]

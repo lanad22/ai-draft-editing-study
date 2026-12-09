@@ -1,0 +1,330 @@
+[{
+  "_id": {
+    "$oid": "697cf8ff4dc9576e8cf0f7be"
+  },
+  "audio_description": {
+    "$oid": "697cf8ff4dc9576e8cf0f7ba"
+  },
+  "created_at": 20260130183127,
+  "description_type": "Visual",
+  "description_text": "A plate of golden, crispy cabbage and carrot fritters with ketchup aside are on the table",
+  "duration": 4.49,
+  "end_time": 5.49,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-329fd950-8fb2-4218-b304-9dfb5d95a081.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cf8ff4dc9576e8cf0f7ba",
+  "file_size_bytes": 35904,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "inline",
+  "start_time": 1,
+  "transcript": [],
+  "updated_at": 20260130183127,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cf8ff4dc9576e8cf0f7bf"
+  },
+  "audio_description": {
+    "$oid": "697cf8ff4dc9576e8cf0f7ba"
+  },
+  "created_at": 20260130183127,
+  "description_type": "Visual",
+  "description_text": "First we use a peeler to knife to peel the carrot first, then use a knife to slice it, then cut the it into shreds and put them into a glass bowl.",
+  "duration": 6.65,
+  "end_time": 18.66,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-7053d263-da28-4a45-9d46-beeefe330bee.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cf8ff4dc9576e8cf0f7ba",
+  "file_size_bytes": 53184,
+  "is_recorded": false,
+  "label": "scene 2",
+  "playback_type": "inline",
+  "start_time": 12.006,
+  "transcript": [],
+  "updated_at": 20260130183127,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cf8ff4dc9576e8cf0f7c0"
+  },
+  "audio_description": {
+    "$oid": "697cf8ff4dc9576e8cf0f7ba"
+  },
+  "created_at": 20260130183127,
+  "description_type": "Visual",
+  "description_text": "Next, we work on the cabbage. Use a knife to cut it in half, slice one half into thin strips, and put the cabbage shreds into another glass bowl then do the same operation to the other half. ",
+  "duration": 8.86,
+  "end_time": 34.87,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-92e9187a-1cbb-4ded-81d1-38d3434d3853.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cf8ff4dc9576e8cf0f7ba",
+  "file_size_bytes": 70848,
+  "is_recorded": false,
+  "label": "scene 2",
+  "playback_type": "inline",
+  "start_time": 26.006,
+  "transcript": [],
+  "updated_at": 20260130183127,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cf8ff4dc9576e8cf0f7c1"
+  },
+  "audio_description": {
+    "$oid": "697cf8ff4dc9576e8cf0f7ba"
+  },
+  "created_at": 20260130183127,
+  "description_type": "Visual",
+  "description_text": "Ingredients are now all on the table: flour, chopped cabbage, chopped carrots, water, an egg, and a small dish of salt. First we add 3/4 cup of flour into an empty large bowl, then add 1/2 tsp baking powder with 1 tsp salt into this bowl. Then crack the egg and add it into the glass bowl. After that, slowly add 3/4 cup water  while stirring until a smooth dough forms.",
+  "duration": 18.58,
+  "end_time": 58.58,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f0ca84e1-f0ce-45f7-a490-35a7411fb6ce.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cf8ff4dc9576e8cf0f7ba",
+  "file_size_bytes": 148608,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 40,
+  "transcript": [],
+  "updated_at": 20260130183127,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cf8ff4dc9576e8cf0f7ca"
+  },
+  "audio_description": {
+    "$oid": "697cf8ff4dc9576e8cf0f7ba"
+  },
+  "created_at": 20260130183127,
+  "description_type": "Visual",
+  "description_text": "Then we add cabbage as well as carrot into the dough and mix them up.",
+  "duration": 3.43,
+  "end_time": 73.43,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3fc8ca87-55f6-4e3f-86f9-79d046bc1547.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cf8ff4dc9576e8cf0f7ba",
+  "file_size_bytes": 27456,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 70,
+  "transcript": [],
+  "updated_at": 20260130183127,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cf8ff4dc9576e8cf0f7cd"
+  },
+  "audio_description": {
+    "$oid": "697cf8ff4dc9576e8cf0f7ba"
+  },
+  "created_at": 20260130183127,
+  "description_type": "Text on Screen",
+  "description_text": "Then we add 1/2 tbs oil to the dough and continue to mix them up",
+  "duration": 3.79,
+  "end_time": 84.26,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-04f3d149-1f40-46aa-977b-8f8664fae9b1.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cf8ff4dc9576e8cf0f7ba",
+  "file_size_bytes": 30336,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 80.47,
+  "transcript": [],
+  "updated_at": 20260130183127,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cf8ff4dc9576e8cf0f7cf"
+  },
+  "audio_description": {
+    "$oid": "697cf8ff4dc9576e8cf0f7ba"
+  },
+  "created_at": 20260130183127,
+  "description_type": "Text on Screen",
+  "description_text": "We heat a pan filled with oil. Scoop a spoonful of dough and drop it into the hot oil to get it fried",
+  "duration": 4.82,
+  "end_time": 92.79,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-ede6e486-d744-41f1-9f5e-38e7007376e0.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cf8ff4dc9576e8cf0f7ba",
+  "file_size_bytes": 38592,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 87.97,
+  "transcript": [],
+  "updated_at": 20260130183127,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cf8ff4dc9576e8cf0f7d1"
+  },
+  "audio_description": {
+    "$oid": "697cf8ff4dc9576e8cf0f7ba"
+  },
+  "created_at": 20260130183127,
+  "description_type": "Visual",
+  "description_text": "Use chopsticks to flip the fritter to get the both sides fully fried.",
+  "duration": 3.07,
+  "end_time": 97.04,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-29f666fc-3814-4a22-a526-9b2908449afc.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cf8ff4dc9576e8cf0f7ba",
+  "file_size_bytes": 24576,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 93.97,
+  "transcript": [],
+  "updated_at": 20260130183127,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cf8ff4dc9576e8cf0f7d2"
+  },
+  "audio_description": {
+    "$oid": "697cf8ff4dc9576e8cf0f7ba"
+  },
+  "created_at": 20260130183127,
+  "description_type": "Visual",
+  "description_text": "The fritters are lifted out until both sides are golden brown, then we put them on a plate covered with a napkin.",
+  "duration": 5.26,
+  "end_time": 104.66,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-0afd3769-7275-44b9-a96c-6d825d093f8c.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cf8ff4dc9576e8cf0f7ba",
+  "file_size_bytes": 42048,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "inline",
+  "start_time": 99.4,
+  "transcript": [],
+  "updated_at": 20260130183127,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cf8ff4dc9576e8cf0f7d3"
+  },
+  "audio_description": {
+    "$oid": "697cf8ff4dc9576e8cf0f7ba"
+  },
+  "created_at": 20260130183127,
+  "description_type": "Visual",
+  "description_text": "In the end we have these golden crispy fritters which can be served with ketchup.",
+  "duration": 3.53,
+  "end_time": 113.43,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-372fae7b-f579-4377-be9d-3a124d70a0e4.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cf8ff4dc9576e8cf0f7ba",
+  "file_size_bytes": 28224,
+  "is_recorded": false,
+  "label": "scene 6",
+  "playback_type": "inline",
+  "start_time": 109.9,
+  "transcript": [],
+  "updated_at": 20260130183127,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cf8ff4dc9576e8cf0f7d5"
+  },
+  "audio_description": {
+    "$oid": "697cf8ff4dc9576e8cf0f7ba"
+  },
+  "created_at": 20260130183127,
+  "description_type": "Visual",
+  "description_text": "A close-up of golden brown cabbage and carrot fritters on a white plate, accompanied by a small square dish of red chili sauce.",
+  "duration": 6.02,
+  "end_time": 121.64999999999999,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a3965c01-76c7-44f1-988f-ff94d2a26192.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cf8ff4dc9576e8cf0f7ba",
+  "file_size_bytes": 48192,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 115.63,
+  "transcript": [],
+  "updated_at": 20260130183127,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,180 @@
+[{
+  "_id": {
+    "$oid": "697d02b14dc9576e8cf19f5e"
+  },
+  "audio_description": {
+    "$oid": "697d02b14dc9576e8cf19f44"
+  },
+  "created_at": 20260130191249,
+  "description_type": "Text on Screen",
+  "description_text": "The star-shaped orange circle in the center of the screen, which represents the cell body known as soma and the nucleus resides inside that and down the line we can see AXON HILLOCK.",
+  "duration": 8.95,
+  "end_time": 60.65,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-be40f62e-050c-4ecd-a1d3-e839a13dfa0e.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d02b14dc9576e8cf19f44",
+  "file_size_bytes": 71616,
+  "is_recorded": false,
+  "label": "scene 13",
+  "playback_type": "extended",
+  "start_time": 51.7,
+  "transcript": [],
+  "updated_at": 20260130191249,
+  "user": {
+    "$oid": "697cfcfe4dc9576e8cf1120c"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d02b14dc9576e8cf19f5f"
+  },
+  "audio_description": {
+    "$oid": "697d02b14dc9576e8cf19f44"
+  },
+  "created_at": 20260130191249,
+  "description_type": "Visual",
+  "description_text": "The several yellow, branch-like lines that grow outward ont he right hand end called dendrites of other neurons.",
+  "duration": 4.85,
+  "end_time": 98.88,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-aed55403-86ea-46ac-b6e8-a7e41be7ebe4.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d02b14dc9576e8cf19f44",
+  "file_size_bytes": 38784,
+  "is_recorded": false,
+  "label": "scene 13",
+  "playback_type": "extended",
+  "start_time": 94.02799999999999,
+  "transcript": [],
+  "updated_at": 20260130191249,
+  "user": {
+    "$oid": "697cfcfe4dc9576e8cf1120c"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d02b14dc9576e8cf19f64"
+  },
+  "audio_description": {
+    "$oid": "697d02b14dc9576e8cf19f44"
+  },
+  "created_at": 20260130191249,
+  "description_type": "Visual",
+  "description_text": "A hand with a marker sketches intricate brain structures inside a head outline on a white surface and descirbes there are almost 85 billion neurons in the brain .",
+  "duration": 7.66,
+  "end_time": 17.26,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-babd3706-b4c4-49eb-b027-d5ce0a4ecdaa.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d02b14dc9576e8cf19f44",
+  "file_size_bytes": 61248,
+  "is_recorded": false,
+  "label": "scene 14",
+  "playback_type": "extended",
+  "start_time": 9.6,
+  "transcript": [],
+  "updated_at": 20260130191249,
+  "user": {
+    "$oid": "697cfcfe4dc9576e8cf1120c"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d02b14dc9576e8cf19f6e"
+  },
+  "audio_description": {
+    "$oid": "697d02b14dc9576e8cf19f44"
+  },
+  "created_at": 20260130191249,
+  "description_type": "Visual",
+  "description_text": "hand uses a marker to draw a star-shaped orange circle in the center of the screen, which represents the cell body known as SOMA.",
+  "duration": 6.29,
+  "end_time": 9.29,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-42d0e4dd-f523-4ac9-80c8-f7cdf6ceeb8d.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d02b14dc9576e8cf19f44",
+  "file_size_bytes": 50304,
+  "is_recorded": false,
+  "label": "scene 16",
+  "playback_type": "extended",
+  "start_time": 3,
+  "transcript": [],
+  "updated_at": 20260130191249,
+  "user": {
+    "$oid": "697cfcfe4dc9576e8cf1120c"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d02b14dc9576e8cf19f76"
+  },
+  "audio_description": {
+    "$oid": "697d02b14dc9576e8cf19f44"
+  },
+  "created_at": 20260130191249,
+  "description_type": "Visual",
+  "description_text": "The thin tube stretching to the right from the star-shaped center, which is the axon that carries signals away.A hand draws myelin over an axon with a marker.",
+  "duration": 7.68,
+  "end_time": 82.92,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-ed7681c9-37eb-41fb-8c3a-78271b8874a1.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d02b14dc9576e8cf19f44",
+  "file_size_bytes": 61440,
+  "is_recorded": false,
+  "label": "scene 17",
+  "playback_type": "extended",
+  "start_time": 75.24,
+  "transcript": [],
+  "updated_at": 20260130191249,
+  "user": {
+    "$oid": "697cfcfe4dc9576e8cf1120c"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d02b14dc9576e8cf19f86"
+  },
+  "audio_description": {
+    "$oid": "697d02b14dc9576e8cf19f44"
+  },
+  "created_at": 20260130191249,
+  "description_type": "Visual",
+  "description_text": "A neuron diagram shows dendrites, soma, axon, myelin, and terminals, with a brain illustration on the left.",
+  "duration": 5.38,
+  "end_time": 109.3,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e0580815-f627-4f62-9009-2ad599ead301.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d02b14dc9576e8cf19f44",
+  "file_size_bytes": 43008,
+  "is_recorded": false,
+  "label": "scene 19",
+  "playback_type": "extended",
+  "start_time": 103.92,
+  "transcript": [],
+  "updated_at": 20260130191249,
+  "user": {
+    "$oid": "697cfcfe4dc9576e8cf1120c"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+}]

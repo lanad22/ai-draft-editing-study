@@ -1,0 +1,750 @@
+[{
+  "_id": {
+    "$oid": "697d631c4dc9576e8cf555c3"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131020412,
+  "description_type": "Text on Screen",
+  "description_text": "How to make Potato balls recipe video",
+  "duration": 2.38,
+  "end_time": 2.42,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-4d56f2d2-8cf9-44c6-bedb-26c9e27ba931.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 19008,
+  "is_recorded": false,
+  "label": "Title",
+  "playback_type": "inline",
+  "start_time": 0.04,
+  "transcript": [],
+  "updated_at": 20260131020412,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d635d4dc9576e8cf55655"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131020517,
+  "description_type": "Text on Screen",
+  "description_text": "Put the Potatoes in water and boil them using a container",
+  "duration": 3.14,
+  "end_time": 9.19,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-2ca17c3e-6465-4154-824a-d24f97ba8e1d.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 25152,
+  "is_recorded": false,
+  "label": "boil",
+  "playback_type": "inline",
+  "start_time": 6.05,
+  "transcript": [],
+  "updated_at": 20260131020517,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d63b54dc9576e8cf5577c"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131020645,
+  "description_type": "Text on Screen",
+  "description_text": "After about 30 minutes, to check if they are cooked use a knife. Then when they are cooked, Drain the water and let the potatoes cool",
+  "duration": 6.17,
+  "end_time": 21.2,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-330d209a-2c73-4ceb-9ea5-05385b0635cc.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 49344,
+  "is_recorded": false,
+  "label": "cooked?",
+  "playback_type": "inline",
+  "start_time": 15.03,
+  "transcript": [],
+  "updated_at": 20260131020645,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d641b4dc9576e8cf55923"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131020827,
+  "description_type": "Text on Screen",
+  "description_text": "Once cooled, Peel the potatoes and chop them into medium sized chunks and transfer them to a bowl",
+  "duration": 4.7,
+  "end_time": 29.73,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-f1c75d75-3524-45dd-8ac5-285a9a8169dd.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 37632,
+  "is_recorded": false,
+  "label": "Peel",
+  "playback_type": "inline",
+  "start_time": 25.03,
+  "transcript": [],
+  "updated_at": 20260131020827,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d64644dc9576e8cf559dc"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131020940,
+  "description_type": "Text on Screen",
+  "description_text": "Add a small cube of  softened butter",
+  "duration": 1.85,
+  "end_time": 32.41,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-7c79cba1-f476-49fd-9d34-fc0951c5b84a.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 14784,
+  "is_recorded": false,
+  "label": "butter",
+  "playback_type": "inline",
+  "start_time": 30.56,
+  "transcript": [],
+  "updated_at": 20260131020940,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d64ae4dc9576e8cf55a43"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131021054,
+  "description_type": "Text on Screen",
+  "description_text": "Along with a pinch of salt. ",
+  "duration": 1.49,
+  "end_time": 34.58,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-2c296316-dbf4-427b-b4fb-ca5b027910b5.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 11904,
+  "is_recorded": false,
+  "label": "salt",
+  "playback_type": "inline",
+  "start_time": 33.09,
+  "transcript": [],
+  "updated_at": 20260131021054,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d65014dc9576e8cf55af0"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131021217,
+  "description_type": "Text on Screen",
+  "description_text": "Add some black peppers along with some best spices of your own wish",
+  "duration": 3.22,
+  "end_time": 40.24,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-fecb10f9-7846-4e34-b3a3-62167e925c63.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 25728,
+  "is_recorded": false,
+  "label": "pepper",
+  "playback_type": "inline",
+  "start_time": 37.02,
+  "transcript": [],
+  "updated_at": 20260131021217,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d652d4dc9576e8cf55b97"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131021301,
+  "description_type": "Text on Screen",
+  "description_text": "Mash and mix the potatoes and spices with a fork",
+  "duration": 2.57,
+  "end_time": 44.65,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-80e73e79-22ad-4598-ae35-e222509c4a2e.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 20544,
+  "is_recorded": false,
+  "label": "mash",
+  "playback_type": "inline",
+  "start_time": 42.08,
+  "transcript": [],
+  "updated_at": 20260131021301,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d657e4dc9576e8cf55d85"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131021422,
+  "description_type": "Text on Screen",
+  "description_text": "Once, mashed, add two egg yolks",
+  "duration": 1.61,
+  "end_time": 52.62,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-711992ed-776f-4a93-93a2-292314fd6e2a.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 12864,
+  "is_recorded": false,
+  "label": "egg",
+  "playback_type": "inline",
+  "start_time": 51.01,
+  "transcript": [],
+  "updated_at": 20260131021422,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d65d34dc9576e8cf55e2c"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131021547,
+  "description_type": "Text on Screen",
+  "description_text": "Mix them again",
+  "duration": 0.96,
+  "end_time": 58.96,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-11ec5686-9075-48bd-a963-764c487f0c5c.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 7680,
+  "is_recorded": false,
+  "label": "mix",
+  "playback_type": "inline",
+  "start_time": 58,
+  "transcript": [],
+  "updated_at": 20260131021547,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d65fa4dc9576e8cf55e43"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131021626,
+  "description_type": "Text on Screen",
+  "description_text": "Now, cover them with a lid, and let them cool at least for 2 hours in the refrigerator",
+  "duration": 4.56,
+  "end_time": 68.6,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-87a360af-ffaf-4b61-b6fc-a857c60280d8.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 36480,
+  "is_recorded": false,
+  "label": "lid",
+  "playback_type": "inline",
+  "start_time": 64.04,
+  "transcript": [],
+  "updated_at": 20260131021626,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d66704dc9576e8cf55fa9"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131021824,
+  "description_type": "Text on Screen",
+  "description_text": "For this step, Take some flour on a plate, take beated eggs with pinch of salt in a small bowl or plate and finally bread crumbs, which we will use later. ",
+  "duration": 6.89,
+  "end_time": 75.91,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-9816c861-8337-41a9-8cd4-5d090d46aa7f.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 55104,
+  "is_recorded": false,
+  "label": "ball",
+  "playback_type": "inline",
+  "start_time": 69.02,
+  "transcript": [],
+  "updated_at": 20260131021824,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d669c4dc9576e8cf55fdb"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131021908,
+  "description_type": "Text on Screen",
+  "description_text": "After that, take a teaspoon of cooled potato dough and give it a ball shape.",
+  "duration": 3.67,
+  "end_time": 79.7,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-11c4cc4b-0dad-4787-a6c7-ff325496214a.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 29376,
+  "is_recorded": false,
+  "label": "ball2",
+  "playback_type": "inline",
+  "start_time": 76.03,
+  "transcript": [],
+  "updated_at": 20260131021908,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d66bd4dc9576e8cf56012"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131021941,
+  "description_type": "Text on Screen",
+  "description_text": "Cover the ball shaped dough with flour",
+  "duration": 1.94,
+  "end_time": 81.95,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-3ff3bab1-41dd-44f7-b635-473e1db0f058.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 15552,
+  "is_recorded": false,
+  "label": "flour",
+  "playback_type": "inline",
+  "start_time": 80.02,
+  "transcript": [],
+  "updated_at": 20260131021941,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d671b4dc9576e8cf56099"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131022115,
+  "description_type": "Text on Screen",
+  "description_text": "Then, dip them in the mixture of beaten eggs and a pinch of salt.",
+  "duration": 2.93,
+  "end_time": 89.96,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-75df518e-35df-41a5-ba98-ee2fb4a31fd8.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 23424,
+  "is_recorded": false,
+  "label": "egs",
+  "playback_type": "inline",
+  "start_time": 87.03,
+  "transcript": [],
+  "updated_at": 20260131022115,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d677c4dc9576e8cf56165"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131022252,
+  "description_type": "Text on Screen",
+  "description_text": "Later coat them with bread crumbs.",
+  "duration": 1.66,
+  "end_time": 97.69,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-fed048a7-7e76-4e30-9e0f-281d94821d0a.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 13248,
+  "is_recorded": false,
+  "label": "bread",
+  "playback_type": "inline",
+  "start_time": 96.03,
+  "transcript": [],
+  "updated_at": 20260131022252,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d67af4dc9576e8cf56242"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131022343,
+  "description_type": "Text on Screen",
+  "description_text": "Coat them evenly and then let it set on a plate",
+  "duration": 2.52,
+  "end_time": 105.08,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-a5601127-2db5-4a8e-8cac-f02dc19a65a0.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 20160,
+  "is_recorded": false,
+  "label": "even",
+  "playback_type": "inline",
+  "start_time": 102.56,
+  "transcript": [],
+  "updated_at": 20260131022343,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d68174dc9576e8cf562bd"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131022527,
+  "description_type": "Visual",
+  "description_text": "Repeat the coating process with the plain dough till you are done!",
+  "duration": 2.88,
+  "end_time": 108.65,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8490022f-4eef-4f77-a020-f2eeffe4ed0d.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 23040,
+  "is_recorded": false,
+  "label": "rep",
+  "playback_type": "inline",
+  "start_time": 105.77,
+  "transcript": [],
+  "updated_at": 20260131022527,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d688a4dc9576e8cf56393"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131022722,
+  "description_type": "Visual",
+  "description_text": "Take a deep fry pan and fill it with olive oil and pre-heat it so that we can deep fry the prepared balls!",
+  "duration": 5.04,
+  "end_time": 113.88,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-76b63ca1-73fc-4485-b108-ed44452f2836.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 40320,
+  "is_recorded": false,
+  "label": "oil",
+  "playback_type": "inline",
+  "start_time": 108.84,
+  "transcript": [],
+  "updated_at": 20260131022722,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d69024dc9576e8cf56479"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131022922,
+  "description_type": "Text on Screen",
+  "description_text": "Drop them one by one into the pre-heated oil!",
+  "duration": 2.33,
+  "end_time": 116.37,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-ab087fda-4084-4e0c-8dff-7b6f03101f97.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 18624,
+  "is_recorded": false,
+  "label": "one",
+  "playback_type": "inline",
+  "start_time": 114.04,
+  "transcript": [],
+  "updated_at": 20260131022922,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d69234dc9576e8cf564a5"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131022955,
+  "description_type": "Text on Screen",
+  "description_text": "Ensure that the oil is not too hot! Or else the dough will burst",
+  "duration": 3.05,
+  "end_time": 119.64,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-8037073b-e572-4074-bae2-ef0888a5b865.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 24384,
+  "is_recorded": false,
+  "label": "ensure",
+  "playback_type": "inline",
+  "start_time": 116.59,
+  "transcript": [],
+  "updated_at": 20260131022955,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d69944dc9576e8cf56568"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131023148,
+  "description_type": "Text on Screen",
+  "description_text": "Fry them till they are brown in color and transfer them to a plate.",
+  "duration": 3.17,
+  "end_time": 123.26,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-b046c43f-862d-4eae-81e4-f49f63b6031c.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 25344,
+  "is_recorded": false,
+  "label": "brown",
+  "playback_type": "inline",
+  "start_time": 120.09,
+  "transcript": [],
+  "updated_at": 20260131023148,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d69b84dc9576e8cf5659f"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131023224,
+  "description_type": "Text on Screen",
+  "description_text": "Leave them on a plate with paper towel before eating",
+  "duration": 2.52,
+  "end_time": 127.59,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-95103a63-f135-4888-8543-497fa35f398e.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 20160,
+  "is_recorded": false,
+  "label": "paper",
+  "playback_type": "inline",
+  "start_time": 125.07,
+  "transcript": [],
+  "updated_at": 20260131023224,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d69d14dc9576e8cf565d8"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131023249,
+  "description_type": "Text on Screen",
+  "description_text": "If you enjoyed please like the video",
+  "duration": 2.04,
+  "end_time": 132.1,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-ca08930d-29d7-4f84-bd00-b420887c0fcb.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 16320,
+  "is_recorded": false,
+  "label": "enjoy",
+  "playback_type": "inline",
+  "start_time": 130.06,
+  "transcript": [],
+  "updated_at": 20260131023249,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d69f24dc9576e8cf565fd"
+  },
+  "audio_description": {
+    "$oid": "697d5d074dc9576e8cf54f41"
+  },
+  "created_at": 20260131023322,
+  "description_type": "Text on Screen",
+  "description_text": "Ingredients for 20 medium sized balls are 2 medium potatoes, 3.5z, 2 egg yolks, flour, egg and breadcrumbs, to bread them and finally olive oil",
+  "duration": 8.06,
+  "end_time": 142.6,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-76f9861f-f14a-45e9-bc7e-064054d1d77b.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d5d074dc9576e8cf54f41",
+  "file_size_bytes": 64512,
+  "is_recorded": false,
+  "label": "ing",
+  "playback_type": "extended",
+  "start_time": 134.54,
+  "transcript": [],
+  "updated_at": 20260131023322,
+  "user": {
+    "$oid": "697d01f34dc9576e8cf184d9"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+}]

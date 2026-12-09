@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+openai
+python-dotenv
+tqdm
+python-Levenshtein
+dtw-python
+# optional, for the embedding-based similarity in grid_search_contribution.py
+# (the script falls back to simpler measures without them)
+FlagEmbedding
+sentence-transformers
+transformers
+torch

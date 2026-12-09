@@ -1,0 +1,11 @@
+# secrets
+.env
+# source videos (not redistributed; see README)
+*.mp4
+# generated outputs and caches
+edit actions/
+.cache_*/
+grid_results/grid_search_results.csv
+grid_results/best_contribution_scores.csv
+__pycache__/
+.DS_Store

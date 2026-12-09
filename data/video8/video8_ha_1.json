@@ -1,0 +1,1230 @@
+[{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf1194e"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "2-Minute Neuroscience writing on the white board.",
+  "duration": 2.42,
+  "end_time": 3.42,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-3048d1bc-8b57-42a2-bafa-77072a417a93.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 19392,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "extended",
+  "start_time": 1,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11950"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "2-MINUTE NEUROSCIENCE: THE NEURON",
+  "duration": 2.69,
+  "end_time": 7.65,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-784253a4-ceea-437c-868d-febe51cca0e4.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 21504,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "extended",
+  "start_time": 4.96,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11952"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Visual",
+  "description_text": "A hand draws a head outline on white.",
+  "duration": 1.87,
+  "end_time": 10.55,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-2c88977e-0468-4197-84a1-ef1018f655e6.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 14976,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "extended",
+  "start_time": 8.68,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11953"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Visual",
+  "description_text": "A hand draws brain details inside the head outline.",
+  "duration": 2.33,
+  "end_time": 12.01,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-5e9e20ba-f15c-4589-8686-95c74a937291.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 18624,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "extended",
+  "start_time": 9.68,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11954"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Visual",
+  "description_text": "A hand with a marker sketches intricate brain structures inside a head outline on a white surface.",
+  "duration": 4.68,
+  "end_time": 16.560000000000002,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-0a309c6e-7932-4c6c-89ed-4203dc2c5a8c.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 37440,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "extended",
+  "start_time": 11.88,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11956"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Visual",
+  "description_text": "A yellow marker draws neuron dendrites on white.",
+  "duration": 2.28,
+  "end_time": 21.8,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-7e4e494e-7b8f-41cd-a149-ef32b3244068.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 18240,
+  "is_recorded": false,
+  "label": "scene 8",
+  "playback_type": "extended",
+  "start_time": 19.52,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11957"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Visual",
+  "description_text": "Dendrites of the neuron extend outward in detail.",
+  "duration": 2.47,
+  "end_time": 22.99,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f1665ebc-eb5a-4e4f-a7b1-1a9f5e713ec5.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 19776,
+  "is_recorded": false,
+  "label": "scene 8",
+  "playback_type": "extended",
+  "start_time": 20.52,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11958"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Visual",
+  "description_text": "Orange soma leads to a blue axon.",
+  "duration": 2.11,
+  "end_time": 23.63,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a6828694-52ef-448e-88c2-809ff79e8664.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 16896,
+  "is_recorded": false,
+  "label": "scene 8",
+  "playback_type": "extended",
+  "start_time": 21.52,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11959"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Visual",
+  "description_text": "Neuron complete, axon extends from soma.",
+  "duration": 2.21,
+  "end_time": 24.73,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a8e11675-047b-475b-8d0c-a40a992ed382.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 17664,
+  "is_recorded": false,
+  "label": "scene 8",
+  "playback_type": "extended",
+  "start_time": 22.52,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf1195a"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Visual",
+  "description_text": "A hand draws red axon terminals at the end of a blue axon.",
+  "duration": 3.29,
+  "end_time": 29.169999999999998,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-89bea3b2-a77d-484a-87e8-1767e51c490f.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 26304,
+  "is_recorded": false,
+  "label": "scene 9",
+  "playback_type": "extended",
+  "start_time": 25.88,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf1195c"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Visual",
+  "description_text": "A hand draws a stylized neuron: orange soma, yellow dendrites, blue axon, and purple terminals on white.",
+  "duration": 5.14,
+  "end_time": 31.38,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b6a4cbce-42cb-4532-89a7-5166952fd523.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 41088,
+  "is_recorded": false,
+  "label": "scene 10",
+  "playback_type": "extended",
+  "start_time": 26.24,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf1195e"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "The protruding part in the illustration is called a dendrite.",
+  "duration": 2.9,
+  "end_time": 33.62,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-9c82b238-3046-4535-8556-252daf25723c.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 23232,
+  "is_recorded": false,
+  "label": "scene 11",
+  "playback_type": "extended",
+  "start_time": 30.72,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11961"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Visual",
+  "description_text": "A neuron illustration shows yellow dendrites branching from an orange soma, with a blue axon ending in purple terminals, highlighted by labeled arrows.",
+  "duration": 7.66,
+  "end_time": 41.81999999999999,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-aa18abde-f295-4cc8-bcbb-67c9dace7083.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 61248,
+  "is_recorded": false,
+  "label": "scene 12",
+  "playback_type": "extended",
+  "start_time": 34.16,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11968"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "The author highlights the most crucial part in the illustration, which is called SOMA (cell body).",
+  "duration": 4.58,
+  "end_time": 56.34,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-cc538906-300c-4961-b486-f8fc0198d913.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 36672,
+  "is_recorded": false,
+  "label": "scene 14",
+  "playback_type": "extended",
+  "start_time": 51.76,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11969"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Visual",
+  "description_text": "A hand with a pen draws an arrow toward the soma's center.",
+  "duration": 2.86,
+  "end_time": 55.62,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-08713fb8-25af-4e32-bcb4-002ce5b241a5.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 22848,
+  "is_recorded": false,
+  "label": "scene 14",
+  "playback_type": "extended",
+  "start_time": 52.76,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf1196a"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Visual",
+  "description_text": "'NUCLEUS' is penned inside the soma.",
+  "duration": 1.94,
+  "end_time": 55.699999999999996,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6e6affea-d9c1-4768-be91-a6ab56fbd097.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 15552,
+  "is_recorded": false,
+  "label": "scene 14",
+  "playback_type": "extended",
+  "start_time": 53.76,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf1196d"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Visual",
+  "description_text": "A hand draws and labels \"AXON HILLOCK\" beside the soma.",
+  "duration": 2.9,
+  "end_time": 62.18,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-85bf79e8-f197-41e1-bd28-0085e5074ca0.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 23232,
+  "is_recorded": false,
+  "label": "scene 15",
+  "playback_type": "extended",
+  "start_time": 59.28,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11970"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "SOMA (CELL BODY) points  to the center of NUCLEUS",
+  "duration": 2.81,
+  "end_time": 66.45,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-a796af4d-35f8-4c17-b376-9a884c48d121.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 22464,
+  "is_recorded": false,
+  "label": "scene 16",
+  "playback_type": "extended",
+  "start_time": 63.64,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11972"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "The word \"AXON HILLOCK\" is marked on the diagram and points to the part in the illustration",
+  "duration": 4.54,
+  "end_time": 68.18,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-cde8333e-8808-4671-823c-5cf124e9d3d0.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 36288,
+  "is_recorded": false,
+  "label": "scene 16",
+  "playback_type": "extended",
+  "start_time": 63.64,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11973"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "AXON",
+  "duration": 0.74,
+  "end_time": 71.38,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-f30c02c4-d715-4a12-807a-66508b201353.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 5952,
+  "is_recorded": false,
+  "label": "scene 16",
+  "playback_type": "extended",
+  "start_time": 70.64,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11974"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Visual",
+  "description_text": "'AXON' is labeled on the neuron's long part.",
+  "duration": 2.11,
+  "end_time": 72.75,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3d86e515-67a7-47ed-9840-31759eb63e1c.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 16896,
+  "is_recorded": false,
+  "label": "scene 16",
+  "playback_type": "extended",
+  "start_time": 70.64,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11975"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "NEURON",
+  "duration": 0.65,
+  "end_time": 72.89,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-8623858d-bab9-40ce-a0f1-617730ea646b.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 5184,
+  "is_recorded": false,
+  "label": "scene 17",
+  "playback_type": "extended",
+  "start_time": 72.24,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11976"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "DENDRITES",
+  "duration": 0.77,
+  "end_time": 73.00999999999999,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-84830ca1-6e85-4ac0-94df-7b7e638610d0.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 6144,
+  "is_recorded": false,
+  "label": "scene 17",
+  "playback_type": "extended",
+  "start_time": 72.24,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf1197a"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "AXON",
+  "duration": 0.74,
+  "end_time": 72.97999999999999,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-1b5666fb-2e66-4a43-af66-3ef052118507.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 5952,
+  "is_recorded": false,
+  "label": "scene 17",
+  "playback_type": "extended",
+  "start_time": 72.24,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf1197c"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Visual",
+  "description_text": "A hand draws myelin over an axon with a marker.",
+  "duration": 2.81,
+  "end_time": 78.05,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-cd0b81de-ce93-44e7-a779-ef0650878e6e.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 22464,
+  "is_recorded": false,
+  "label": "scene 17",
+  "playback_type": "extended",
+  "start_time": 75.24,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf1197d"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "NEURON",
+  "duration": 0.65,
+  "end_time": 81.85000000000001,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-a1d67695-2737-43cd-a2a9-2d8e12290193.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 5184,
+  "is_recorded": false,
+  "label": "scene 18",
+  "playback_type": "extended",
+  "start_time": 81.2,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf1197e"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "DENDRITES",
+  "duration": 0.77,
+  "end_time": 81.97,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-b21dd981-b1d5-411d-bbc6-01addcfdfeb9.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 6144,
+  "is_recorded": false,
+  "label": "scene 18",
+  "playback_type": "extended",
+  "start_time": 81.2,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf1197f"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "NUCLEUS",
+  "duration": 0.89,
+  "end_time": 82.09,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-9f5157fa-c4af-4988-8aac-fa529d097d8e.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 7104,
+  "is_recorded": false,
+  "label": "scene 18",
+  "playback_type": "extended",
+  "start_time": 81.2,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11980"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "SOMA (CELL BODY)",
+  "duration": 1.15,
+  "end_time": 82.35000000000001,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-adc36804-a763-4ffa-8219-684f41cec0bf.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 9216,
+  "is_recorded": false,
+  "label": "scene 18",
+  "playback_type": "extended",
+  "start_time": 81.2,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11981"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "AXON HILLOCK",
+  "duration": 0.98,
+  "end_time": 82.18,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-c653f6c5-684c-444c-8772-24c23b92fdb9.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 7872,
+  "is_recorded": false,
+  "label": "scene 18",
+  "playback_type": "extended",
+  "start_time": 81.2,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11982"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "MYELIN",
+  "duration": 0.72,
+  "end_time": 81.92,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-b219fdda-f7ad-449a-a987-49e861aea085.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 5760,
+  "is_recorded": false,
+  "label": "scene 18",
+  "playback_type": "extended",
+  "start_time": 81.2,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11983"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "AXON",
+  "duration": 0.74,
+  "end_time": 81.94,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-b5020a15-0b38-4a30-80f9-1de61e419395.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 5952,
+  "is_recorded": false,
+  "label": "scene 18",
+  "playback_type": "extended",
+  "start_time": 81.2,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11984"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "AXON TERMINALS  In the illustration, they point to the most pointed purple part on the right",
+  "duration": 4.56,
+  "end_time": 88.76,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-d1b823cf-859d-46f3-8b22-0b7a3b7bfeda.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 36480,
+  "is_recorded": false,
+  "label": "scene 18",
+  "playback_type": "extended",
+  "start_time": 84.2,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11985"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "NEURON",
+  "duration": 0.65,
+  "end_time": 104.57000000000001,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-627c586e-d906-40df-8245-991a987b6714.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 5184,
+  "is_recorded": false,
+  "label": "scene 19",
+  "playback_type": "inline",
+  "start_time": 103.92,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11986"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "DENDRITES",
+  "duration": 0.77,
+  "end_time": 104.69,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-03b79b81-ce81-48c5-aee5-6398132fa9b1.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 6144,
+  "is_recorded": false,
+  "label": "scene 19",
+  "playback_type": "inline",
+  "start_time": 103.92,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11987"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "SOMA (CELL BODY)",
+  "duration": 1.15,
+  "end_time": 105.07000000000001,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-3f9c2a65-366a-44c7-b8a4-d9442a1b811e.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 9216,
+  "is_recorded": false,
+  "label": "scene 19",
+  "playback_type": "inline",
+  "start_time": 103.92,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11988"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "MYELIN",
+  "duration": 0.72,
+  "end_time": 104.64,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-823933e3-6ff2-447a-ab6a-925d65d546a8.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 5760,
+  "is_recorded": false,
+  "label": "scene 19",
+  "playback_type": "inline",
+  "start_time": 103.92,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf11989"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "AXON HILLOCK",
+  "duration": 0.98,
+  "end_time": 104.9,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-357d367b-d88f-49bc-aafe-a644b0c9d6f0.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 7872,
+  "is_recorded": false,
+  "label": "scene 19",
+  "playback_type": "inline",
+  "start_time": 103.92,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf1198a"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "AXON TERMINALS",
+  "duration": 1.2,
+  "end_time": 105.12,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-425be9ac-4dd0-4049-98e3-4fda2fc8e569.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 9600,
+  "is_recorded": false,
+  "label": "scene 19",
+  "playback_type": "inline",
+  "start_time": 103.92,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf1198b"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Text on Screen",
+  "description_text": "AXON",
+  "duration": 0.74,
+  "end_time": 104.66,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-ca71abf0-e1d8-4348-b0ee-20739c7c66b3.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 5952,
+  "is_recorded": false,
+  "label": "scene 19",
+  "playback_type": "inline",
+  "start_time": 103.92,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd854dc9576e8cf1198c"
+  },
+  "audio_description": {
+    "$oid": "697cfd854dc9576e8cf1194a"
+  },
+  "created_at": 20260130185045,
+  "description_type": "Visual",
+  "description_text": "A neuron diagram shows dendrites, soma, axon, myelin, and terminals, with a brain illustration on the left.",
+  "duration": 5.38,
+  "end_time": 109.3,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e0580815-f627-4f62-9009-2ad599ead301.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfd854dc9576e8cf1194a",
+  "file_size_bytes": 43008,
+  "is_recorded": false,
+  "label": "scene 19",
+  "playback_type": "inline",
+  "start_time": 103.92,
+  "transcript": [],
+  "updated_at": 20260130185045,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,180 @@
+[{
+  "_id": {
+    "$oid": "697d05c64dc9576e8cf1f71d"
+  },
+  "audio_description": {
+    "$oid": "697d056a4dc9576e8cf1ed43"
+  },
+  "created_at": 20260130192558,
+  "description_type": "Visual",
+  "description_text": "The video is showing to make a fried vegetable",
+  "duration": 2.71,
+  "end_time": 10.75,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e0ce98ae-409e-4959-903f-1c44326b01b4.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d056a4dc9576e8cf1ed43",
+  "file_size_bytes": 21696,
+  "is_recorded": false,
+  "label": "general description",
+  "playback_type": "inline",
+  "start_time": 8.04,
+  "transcript": [],
+  "updated_at": 20260130192558,
+  "user": {
+    "$oid": "697cf9dc4dc9576e8cf0fb03"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d061f4dc9576e8cf2041c"
+  },
+  "audio_description": {
+    "$oid": "697d056a4dc9576e8cf1ed43"
+  },
+  "created_at": 20260130192727,
+  "description_type": "Visual",
+  "description_text": "Peel the carrot, then cut it into thin shreds.",
+  "duration": 2.18,
+  "end_time": 27.19,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b6619680-fe87-45d4-b2a4-fbbcf0e1d8bb.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d056a4dc9576e8cf1ed43",
+  "file_size_bytes": 17472,
+  "is_recorded": false,
+  "label": "make carrot",
+  "playback_type": "inline",
+  "start_time": 25.01,
+  "transcript": [],
+  "updated_at": 20260130192727,
+  "user": {
+    "$oid": "697cf9dc4dc9576e8cf0fb03"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d06454dc9576e8cf208a1"
+  },
+  "audio_description": {
+    "$oid": "697d056a4dc9576e8cf1ed43"
+  },
+  "created_at": 20260130192805,
+  "description_type": "Visual",
+  "description_text": "Then shred the small cabbage.",
+  "duration": 1.39,
+  "end_time": 33.44,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-335d050b-4594-443f-8f19-d5411b4ef777.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d056a4dc9576e8cf1ed43",
+  "file_size_bytes": 11136,
+  "is_recorded": false,
+  "label": "make cabbage",
+  "playback_type": "inline",
+  "start_time": 32.05,
+  "transcript": [],
+  "updated_at": 20260130192805,
+  "user": {
+    "$oid": "697cf9dc4dc9576e8cf0fb03"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d070f4dc9576e8cf2235f"
+  },
+  "audio_description": {
+    "$oid": "697d056a4dc9576e8cf1ed43"
+  },
+  "created_at": 20260130193127,
+  "description_type": "Visual",
+  "description_text": "Then, in a clean bowl, add 3/4 cup flour, 1/2 tsp baking powder, 1 tsp salt, one egg, and 3/4 cup water, adding the water gradually while stirring. Next, add 3/4 cup shredded cabbage and 1/2 cup shredded carrot, mix well, and finally add 1/2 tbsp oil.",
+  "duration": 14.18,
+  "end_time": 98.24,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6cd9e110-479b-4e83-b622-ad5f6091a385.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d056a4dc9576e8cf1ed43",
+  "file_size_bytes": 113472,
+  "is_recorded": false,
+  "label": "mix food",
+  "playback_type": "inline",
+  "start_time": 84.06,
+  "transcript": [],
+  "updated_at": 20260130193127,
+  "user": {
+    "$oid": "697cf9dc4dc9576e8cf0fb03"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d07544dc9576e8cf22be9"
+  },
+  "audio_description": {
+    "$oid": "697d056a4dc9576e8cf1ed43"
+  },
+  "created_at": 20260130193236,
+  "description_type": "Visual",
+  "description_text": "Then heat oil in a pan and spoon the mixed batter into the oil, frying it one spoonful at a time.",
+  "duration": 4.68,
+  "end_time": 108.7,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b76bc1b5-cb03-4a9b-8a25-2b1363451fa0.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d056a4dc9576e8cf1ed43",
+  "file_size_bytes": 37440,
+  "is_recorded": false,
+  "label": "fried food",
+  "playback_type": "inline",
+  "start_time": 104.02,
+  "transcript": [],
+  "updated_at": 20260130193236,
+  "user": {
+    "$oid": "697cf9dc4dc9576e8cf0fb03"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d077b4dc9576e8cf2329a"
+  },
+  "audio_description": {
+    "$oid": "697d056a4dc9576e8cf1ed43"
+  },
+  "created_at": 20260130193315,
+  "description_type": "Visual",
+  "description_text": "After frying, eat it with ketchup.",
+  "duration": 1.78,
+  "end_time": 113.86,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f8a118cf-1538-4341-b82f-dbec35ada16f.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d056a4dc9576e8cf1ed43",
+  "file_size_bytes": 14208,
+  "is_recorded": false,
+  "label": "done cooking",
+  "playback_type": "inline",
+  "start_time": 112.08,
+  "transcript": [],
+  "updated_at": 20260130193315,
+  "user": {
+    "$oid": "697cf9dc4dc9576e8cf0fb03"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+}]

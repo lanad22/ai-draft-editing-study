@@ -1,0 +1,150 @@
+[{
+  "_id": {
+    "$oid": "697d17b94dc9576e8cf3c955"
+  },
+  "audio_description": {
+    "$oid": "697d169a4dc9576e8cf3a57c"
+  },
+  "created_at": 20260130204233,
+  "description_type": "Visual",
+  "description_text": "Making  crispy cabbage and carrot fritters are very easy so dont buy outside just make them at the home, lets dive into the process.",
+  "duration": 6.41,
+  "end_time": 6.41,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-96e427c9-9986-4699-80fd-9955b721c59a.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d169a4dc9576e8cf3a57c",
+  "file_size_bytes": 51264,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 0,
+  "transcript": [],
+  "updated_at": 20260130204233,
+  "user": {
+    "$oid": "697cfcfe4dc9576e8cf1120c"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d17e04dc9576e8cf3cc93"
+  },
+  "audio_description": {
+    "$oid": "697d169a4dc9576e8cf3a57c"
+  },
+  "created_at": 20260130204312,
+  "description_type": "Visual",
+  "description_text": "Prepare the Vegetables: Shredd green cabbage and dice orange carrots and place them in separate glass bowls, be careful with the knife.",
+  "duration": 6.05,
+  "end_time": 13.08,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6e7c03cb-7c50-4f2a-a76d-5d8c00b6af44.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d169a4dc9576e8cf3a57c",
+  "file_size_bytes": 48384,
+  "is_recorded": false,
+  "label": "2",
+  "playback_type": "inline",
+  "start_time": 7.03,
+  "transcript": [],
+  "updated_at": 20260130204312,
+  "user": {
+    "$oid": "697cfcfe4dc9576e8cf1120c"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ca4dc9576e8cf3dfe0"
+  },
+  "audio_description": {
+    "$oid": "697d169a4dc9576e8cf3a57c"
+  },
+  "created_at": 20260130204706,
+  "description_type": "Visual",
+  "description_text": "Now the main step the batter add three-quarters cup of flour, one-half teaspoon of baking powder, one teaspoon of salt, and one egg to a bowl, then gradually stirs in three-quarters cup of water and one-half teaspoon of oil to create a smooth batter after adding the vegetables.",
+  "duration": 13.22,
+  "end_time": 60.25,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e5562593-dbbf-49c1-86c5-b713a13b5ef2.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d169a4dc9576e8cf3a57c",
+  "file_size_bytes": 105792,
+  "is_recorded": false,
+  "label": "3",
+  "playback_type": "inline",
+  "start_time": 47.03,
+  "transcript": [],
+  "updated_at": 20260130204706,
+  "user": {
+    "$oid": "697cfcfe4dc9576e8cf1120c"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ee4dc9576e8cf3e35c"
+  },
+  "audio_description": {
+    "$oid": "697d169a4dc9576e8cf3a57c"
+  },
+  "created_at": 20260130204742,
+  "description_type": "Visual",
+  "description_text": "Fry the Fritters: Small portions of the mixture are placed into a pan with hot oil to fry until they become crispy and golden brown both sides.",
+  "duration": 6.84,
+  "end_time": 94.93,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-c3aee494-e756-4803-b814-64592d8f0f15.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d169a4dc9576e8cf3a57c",
+  "file_size_bytes": 54720,
+  "is_recorded": false,
+  "label": "4",
+  "playback_type": "inline",
+  "start_time": 88.09,
+  "transcript": [],
+  "updated_at": 20260130204742,
+  "user": {
+    "$oid": "697cfcfe4dc9576e8cf1120c"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d193a4dc9576e8cf3e9ea"
+  },
+  "audio_description": {
+    "$oid": "697d169a4dc9576e8cf3a57c"
+  },
+  "created_at": 20260130204858,
+  "description_type": "Visual",
+  "description_text": "Enjoy the fritters with the chilli sause.",
+  "duration": 2.02,
+  "end_time": 120.06,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d1531dd9-95c4-4ca9-bc3f-189e79e86653.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d169a4dc9576e8cf3a57c",
+  "file_size_bytes": 16128,
+  "is_recorded": false,
+  "label": "5",
+  "playback_type": "inline",
+  "start_time": 118.04,
+  "transcript": [],
+  "updated_at": 20260130204858,
+  "user": {
+    "$oid": "697cfcfe4dc9576e8cf1120c"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+}]

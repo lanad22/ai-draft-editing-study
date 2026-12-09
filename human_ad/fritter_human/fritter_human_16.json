@@ -1,0 +1,480 @@
+[{
+  "_id": {
+    "$oid": "697d0a5b4dc9576e8cf28878"
+  },
+  "audio_description": {
+    "$oid": "697cfd374dc9576e8cf114ed"
+  },
+  "created_at": 20260130194531,
+  "description_type": "Visual",
+  "description_text": "A shot of a plate containing crispy fritters is shown",
+  "duration": 2.66,
+  "end_time": 2.7,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-120e0a98-52e4-4f22-ab56-3426cfc5e799.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd374dc9576e8cf114ed",
+  "file_size_bytes": 21312,
+  "is_recorded": false,
+  "label": "visual description",
+  "playback_type": "inline",
+  "start_time": 0.04,
+  "transcript": [],
+  "updated_at": 20260130194531,
+  "user": {
+    "$oid": "697cfd304dc9576e8cf11405"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0af94dc9576e8cf2970f"
+  },
+  "audio_description": {
+    "$oid": "697cfd374dc9576e8cf114ed"
+  },
+  "created_at": 20260130194809,
+  "description_type": "Visual",
+  "description_text": "Person places a chopping board and starts peeling the carrot.",
+  "duration": 2.88,
+  "end_time": 9.89,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-603f5ad0-dc69-46ee-b877-ea7d66927c5c.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd374dc9576e8cf114ed",
+  "file_size_bytes": 23040,
+  "is_recorded": false,
+  "label": "chopping",
+  "playback_type": "inline",
+  "start_time": 7.01,
+  "transcript": [],
+  "updated_at": 20260130194809,
+  "user": {
+    "$oid": "697cfd304dc9576e8cf11405"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0b594dc9576e8cf29e7f"
+  },
+  "audio_description": {
+    "$oid": "697cfd374dc9576e8cf114ed"
+  },
+  "created_at": 20260130194945,
+  "description_type": "Visual",
+  "description_text": "Then cuts a small part of it and starts chopping the part into very thin slices.",
+  "duration": 3.79,
+  "end_time": 14.83,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-0ed35e25-e702-4fd0-8a19-6bced02b8308.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd374dc9576e8cf114ed",
+  "file_size_bytes": 30336,
+  "is_recorded": false,
+  "label": "chopping",
+  "playback_type": "inline",
+  "start_time": 11.04,
+  "transcript": [],
+  "updated_at": 20260130194945,
+  "user": {
+    "$oid": "697cfd304dc9576e8cf11405"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0b954dc9576e8cf2a38e"
+  },
+  "audio_description": {
+    "$oid": "697cfd374dc9576e8cf114ed"
+  },
+  "created_at": 20260130195045,
+  "description_type": "Visual",
+  "description_text": "Person places those thinly chopped slices into a separate bowl.",
+  "duration": 3.14,
+  "end_time": 23.24,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-37872067-332d-4fd9-8ef8-94fc12446271.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd374dc9576e8cf114ed",
+  "file_size_bytes": 25152,
+  "is_recorded": false,
+  "label": "carrot",
+  "playback_type": "inline",
+  "start_time": 20.1,
+  "transcript": [],
+  "updated_at": 20260130195045,
+  "user": {
+    "$oid": "697cfd304dc9576e8cf11405"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0bba4dc9576e8cf2a8e5"
+  },
+  "audio_description": {
+    "$oid": "697cfd374dc9576e8cf114ed"
+  },
+  "created_at": 20260130195122,
+  "description_type": "Visual",
+  "description_text": "Now person cuts the cabbage in half and starts cutting the cabbage in thin slices as well.",
+  "duration": 4.1,
+  "end_time": 29.12,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e26bb0c4-b53c-47c8-ba79-7cea528a7198.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd374dc9576e8cf114ed",
+  "file_size_bytes": 32832,
+  "is_recorded": false,
+  "label": "cabbage",
+  "playback_type": "extended",
+  "start_time": 25.02,
+  "transcript": [],
+  "updated_at": 20260130195122,
+  "user": {
+    "$oid": "697cfd304dc9576e8cf11405"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d294dc9576e8cf2d699"
+  },
+  "audio_description": {
+    "$oid": "697cfd374dc9576e8cf114ed"
+  },
+  "created_at": 20260130195729,
+  "description_type": "Visual",
+  "description_text": "Person places the sliced cabbage in another separate bowl then cuts a bit more of cabbage and places that in the bowl as well.",
+  "duration": 6.12,
+  "end_time": 39.21,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3eeac103-8746-4c6c-8970-166d09e893db.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd374dc9576e8cf114ed",
+  "file_size_bytes": 48960,
+  "is_recorded": false,
+  "label": "cabbage",
+  "playback_type": "inline",
+  "start_time": 33.09,
+  "transcript": [],
+  "updated_at": 20260130195729,
+  "user": {
+    "$oid": "697cfd304dc9576e8cf11405"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d13b34dc9576e8cf35a50"
+  },
+  "audio_description": {
+    "$oid": "697cfd374dc9576e8cf114ed"
+  },
+  "created_at": 20260130202523,
+  "description_type": "Visual",
+  "description_text": "Now the person takes a big bowl and adds 3 4th cup flour into it half teaspoon baking powder,1 teaspoon salt followed by 1 egg and mix everything thoroughly.",
+  "duration": 7.97,
+  "end_time": 51.5,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-857fbc54-2386-4470-8ef3-fa7aba5a034b.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd374dc9576e8cf114ed",
+  "file_size_bytes": 63744,
+  "is_recorded": false,
+  "label": "flour",
+  "playback_type": "inline",
+  "start_time": 43.53,
+  "transcript": [],
+  "updated_at": 20260130202523,
+  "user": {
+    "$oid": "697cfd304dc9576e8cf11405"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d154e4dc9576e8cf38621"
+  },
+  "audio_description": {
+    "$oid": "697cfd374dc9576e8cf114ed"
+  },
+  "created_at": 20260130203214,
+  "description_type": "Visual",
+  "description_text": "Now slowly and gradually adds 3 4th cup water while mixing and stirring the mixture",
+  "duration": 4.32,
+  "end_time": 59.39,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-ebfb150b-832c-4ca9-a1ff-c0acba12eee4.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd374dc9576e8cf114ed",
+  "file_size_bytes": 34560,
+  "is_recorded": false,
+  "label": "water",
+  "playback_type": "inline",
+  "start_time": 55.07,
+  "transcript": [],
+  "updated_at": 20260130203214,
+  "user": {
+    "$oid": "697cfd304dc9576e8cf11405"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d15c34dc9576e8cf38f07"
+  },
+  "audio_description": {
+    "$oid": "697cfd374dc9576e8cf114ed"
+  },
+  "created_at": 20260130203411,
+  "description_type": "Visual",
+  "description_text": "Keeping stirring until the mixture starts thickening",
+  "duration": 2.47,
+  "end_time": 67.51,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-52af88d3-0a0e-439d-8f91-e19e57527de4.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd374dc9576e8cf114ed",
+  "file_size_bytes": 19776,
+  "is_recorded": false,
+  "label": "mixing",
+  "playback_type": "inline",
+  "start_time": 65.04,
+  "transcript": [],
+  "updated_at": 20260130203411,
+  "user": {
+    "$oid": "697cfd304dc9576e8cf11405"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d15f34dc9576e8cf392fe"
+  },
+  "audio_description": {
+    "$oid": "697cfd374dc9576e8cf114ed"
+  },
+  "created_at": 20260130203459,
+  "description_type": "Visual",
+  "description_text": "Add drops of water if needed as per consistency",
+  "duration": 2.76,
+  "end_time": 71.77,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a9692cad-5b05-4e48-bd4d-2dec322565a4.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd374dc9576e8cf114ed",
+  "file_size_bytes": 22080,
+  "is_recorded": false,
+  "label": "Water",
+  "playback_type": "inline",
+  "start_time": 69.01,
+  "transcript": [],
+  "updated_at": 20260130203459,
+  "user": {
+    "$oid": "697cfd304dc9576e8cf11405"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d161a4dc9576e8cf398fd"
+  },
+  "audio_description": {
+    "$oid": "697cfd374dc9576e8cf114ed"
+  },
+  "created_at": 20260130203538,
+  "description_type": "Visual",
+  "description_text": "Now add cabbage into the mixture followed by carrots and continue mixing",
+  "duration": 3.84,
+  "end_time": 75.87,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f30af9d8-9702-486c-a056-4461d1f53dcc.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd374dc9576e8cf114ed",
+  "file_size_bytes": 30720,
+  "is_recorded": false,
+  "label": "Cabbage",
+  "playback_type": "inline",
+  "start_time": 72.03,
+  "transcript": [],
+  "updated_at": 20260130203538,
+  "user": {
+    "$oid": "697cfd304dc9576e8cf11405"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d16a94dc9576e8cf3a7ae"
+  },
+  "audio_description": {
+    "$oid": "697cfd374dc9576e8cf114ed"
+  },
+  "created_at": 20260130203801,
+  "description_type": "Visual",
+  "description_text": "Now add half tablespoon oil and continue mixing",
+  "duration": 2.57,
+  "end_time": 80.67,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-9b89ad86-5015-4658-a60d-7244021d516d.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd374dc9576e8cf114ed",
+  "file_size_bytes": 20544,
+  "is_recorded": false,
+  "label": "oil",
+  "playback_type": "inline",
+  "start_time": 78.1,
+  "transcript": [],
+  "updated_at": 20260130203801,
+  "user": {
+    "$oid": "697cfd304dc9576e8cf11405"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d17234dc9576e8cf3b47c"
+  },
+  "audio_description": {
+    "$oid": "697cfd374dc9576e8cf114ed"
+  },
+  "created_at": 20260130204003,
+  "description_type": "Visual",
+  "description_text": "Person adds a small part of the mixture into a cooking pot with hot oil placed on stove.",
+  "duration": 4.2,
+  "end_time": 93.23,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-2bed2af0-14ab-43ac-a0e6-58c7635f7f7f.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd374dc9576e8cf114ed",
+  "file_size_bytes": 33600,
+  "is_recorded": false,
+  "label": "Cooking",
+  "playback_type": "extended",
+  "start_time": 89.03,
+  "transcript": [],
+  "updated_at": 20260130204003,
+  "user": {
+    "$oid": "697cfd304dc9576e8cf11405"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d17544dc9576e8cf3bbed"
+  },
+  "audio_description": {
+    "$oid": "697cfd374dc9576e8cf114ed"
+  },
+  "created_at": 20260130204052,
+  "description_type": "Visual",
+  "description_text": "Keeping frying until both sides turn golden-brown. Keep rotating the sides and check.",
+  "duration": 3.91,
+  "end_time": 97.96,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-316f6dc3-4795-4a13-90d8-fef9ca6256e2.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd374dc9576e8cf114ed",
+  "file_size_bytes": 31296,
+  "is_recorded": false,
+  "label": "frying",
+  "playback_type": "inline",
+  "start_time": 94.05,
+  "transcript": [],
+  "updated_at": 20260130204052,
+  "user": {
+    "$oid": "697cfd304dc9576e8cf11405"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d177f4dc9576e8cf3c10d"
+  },
+  "audio_description": {
+    "$oid": "697cfd374dc9576e8cf114ed"
+  },
+  "created_at": 20260130204135,
+  "description_type": "Visual",
+  "description_text": "Person removes the fried fritters and places them on a paper towel",
+  "duration": 3.22,
+  "end_time": 109.24,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-c74dbbe9-808b-4c77-a560-fe5af63a2aed.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd374dc9576e8cf114ed",
+  "file_size_bytes": 25728,
+  "is_recorded": false,
+  "label": "Done",
+  "playback_type": "inline",
+  "start_time": 106.02,
+  "transcript": [],
+  "updated_at": 20260130204135,
+  "user": {
+    "$oid": "697cfd304dc9576e8cf11405"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d17a54dc9576e8cf3c78a"
+  },
+  "audio_description": {
+    "$oid": "697cfd374dc9576e8cf114ed"
+  },
+  "created_at": 20260130204213,
+  "description_type": "Visual",
+  "description_text": "Repeat the same with the remaining mixture and enjoy! Fritters are done",
+  "duration": 3.38,
+  "end_time": 114.47,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-953d2656-02d7-4387-b064-59ba9e6723c3.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfd374dc9576e8cf114ed",
+  "file_size_bytes": 27072,
+  "is_recorded": false,
+  "label": "Done",
+  "playback_type": "inline",
+  "start_time": 111.09,
+  "transcript": [],
+  "updated_at": 20260130204213,
+  "user": {
+    "$oid": "697cfd304dc9576e8cf11405"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+}]

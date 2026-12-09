@@ -1,0 +1,270 @@
+[{
+  "_id": {
+    "$oid": "697d12144dc9576e8cf3359e"
+  },
+  "audio_description": {
+    "$oid": "697d12134dc9576e8cf3358a"
+  },
+  "created_at": 20260130201828,
+  "description_type": "Visual",
+  "description_text": "A hand with a marker sketches intricate brain structures inside a head outline on a white surface.",
+  "duration": 4.68,
+  "end_time": 16.560000000000002,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-0a309c6e-7932-4c6c-89ed-4203dc2c5a8c.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d12134dc9576e8cf3358a",
+  "file_size_bytes": 37440,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "extended",
+  "start_time": 11.88,
+  "transcript": [],
+  "updated_at": 20260130201828,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d12144dc9576e8cf335a1"
+  },
+  "audio_description": {
+    "$oid": "697d12134dc9576e8cf3358a"
+  },
+  "created_at": 20260130201828,
+  "description_type": "Visual",
+  "description_text": "Dendrites of the neuron extend outward in detail.",
+  "duration": 2.47,
+  "end_time": 22.99,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f1665ebc-eb5a-4e4f-a7b1-1a9f5e713ec5.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d12134dc9576e8cf3358a",
+  "file_size_bytes": 19776,
+  "is_recorded": false,
+  "label": "scene 8",
+  "playback_type": "extended",
+  "start_time": 20.52,
+  "transcript": [],
+  "updated_at": 20260130201828,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d12144dc9576e8cf335ab"
+  },
+  "audio_description": {
+    "$oid": "697d12134dc9576e8cf3358a"
+  },
+  "created_at": 20260130201828,
+  "description_type": "Visual",
+  "description_text": "A neuron illustration shows yellow dendrites branching from an orange soma, with a blue axon ending in purple terminals, highlighted by labeled arrows.",
+  "duration": 7.66,
+  "end_time": 41.81999999999999,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-aa18abde-f295-4cc8-bcbb-67c9dace7083.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d12134dc9576e8cf3358a",
+  "file_size_bytes": 61248,
+  "is_recorded": false,
+  "label": "scene 12",
+  "playback_type": "extended",
+  "start_time": 34.16,
+  "transcript": [],
+  "updated_at": 20260130201828,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d12144dc9576e8cf335b3"
+  },
+  "audio_description": {
+    "$oid": "697d12134dc9576e8cf3358a"
+  },
+  "created_at": 20260130201828,
+  "description_type": "Visual",
+  "description_text": "A hand with a pen draws an arrow toward the soma's center.",
+  "duration": 2.86,
+  "end_time": 55.62,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-08713fb8-25af-4e32-bcb4-002ce5b241a5.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d12134dc9576e8cf3358a",
+  "file_size_bytes": 22848,
+  "is_recorded": false,
+  "label": "scene 14",
+  "playback_type": "extended",
+  "start_time": 52.76,
+  "transcript": [],
+  "updated_at": 20260130201828,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d12144dc9576e8cf335b4"
+  },
+  "audio_description": {
+    "$oid": "697d12134dc9576e8cf3358a"
+  },
+  "created_at": 20260130201828,
+  "description_type": "Visual",
+  "description_text": "'NUCLEUS' is penned inside the soma.",
+  "duration": 1.94,
+  "end_time": 55.699999999999996,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6e6affea-d9c1-4768-be91-a6ab56fbd097.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d12134dc9576e8cf3358a",
+  "file_size_bytes": 15552,
+  "is_recorded": false,
+  "label": "scene 14",
+  "playback_type": "extended",
+  "start_time": 53.76,
+  "transcript": [],
+  "updated_at": 20260130201828,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d12144dc9576e8cf335b7"
+  },
+  "audio_description": {
+    "$oid": "697d12134dc9576e8cf3358a"
+  },
+  "created_at": 20260130201828,
+  "description_type": "Visual",
+  "description_text": "A hand draws and labels \"AXON HILLOCK\" beside the soma.",
+  "duration": 2.9,
+  "end_time": 62.18,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-85bf79e8-f197-41e1-bd28-0085e5074ca0.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d12134dc9576e8cf3358a",
+  "file_size_bytes": 23232,
+  "is_recorded": false,
+  "label": "scene 15",
+  "playback_type": "extended",
+  "start_time": 59.28,
+  "transcript": [],
+  "updated_at": 20260130201828,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d12144dc9576e8cf335be"
+  },
+  "audio_description": {
+    "$oid": "697d12134dc9576e8cf3358a"
+  },
+  "created_at": 20260130201828,
+  "description_type": "Visual",
+  "description_text": "'AXON' is labeled on the neuron's long part.",
+  "duration": 2.11,
+  "end_time": 72.75,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3d86e515-67a7-47ed-9840-31759eb63e1c.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d12134dc9576e8cf3358a",
+  "file_size_bytes": 16896,
+  "is_recorded": false,
+  "label": "scene 16",
+  "playback_type": "extended",
+  "start_time": 70.64,
+  "transcript": [],
+  "updated_at": 20260130201828,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d12144dc9576e8cf335c6"
+  },
+  "audio_description": {
+    "$oid": "697d12134dc9576e8cf3358a"
+  },
+  "created_at": 20260130201828,
+  "description_type": "Visual",
+  "description_text": "A hand draws myelin over an axon with a marker.",
+  "duration": 2.81,
+  "end_time": 78.05,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-cd0b81de-ce93-44e7-a779-ef0650878e6e.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d12134dc9576e8cf3358a",
+  "file_size_bytes": 22464,
+  "is_recorded": false,
+  "label": "scene 17",
+  "playback_type": "extended",
+  "start_time": 75.24,
+  "transcript": [],
+  "updated_at": 20260130201828,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d12144dc9576e8cf335d6"
+  },
+  "audio_description": {
+    "$oid": "697d12134dc9576e8cf3358a"
+  },
+  "created_at": 20260130201828,
+  "description_type": "Visual",
+  "description_text": "A neuron diagram shows dendrites, soma, axon, myelin, and terminals, with a brain illustration on the left.",
+  "duration": 5.38,
+  "end_time": 109.3,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e0580815-f627-4f62-9009-2ad599ead301.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d12134dc9576e8cf3358a",
+  "file_size_bytes": 43008,
+  "is_recorded": false,
+  "label": "scene 19",
+  "playback_type": "inline",
+  "start_time": 103.92,
+  "transcript": [],
+  "updated_at": 20260130201828,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+}]

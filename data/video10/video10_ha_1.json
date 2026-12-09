@@ -1,0 +1,390 @@
+[{
+  "_id": {
+    "$oid": "697c4e1791f9cc71cd1a11d4"
+  },
+  "audio_description": {
+    "$oid": "697c4e1791f9cc71cd1a11d0"
+  },
+  "created_at": 20260130062215,
+  "description_type": "Visual",
+  "description_text": "Fold a pink sheet of paper diagonally into a triangle.",
+  "duration": 3.22,
+  "end_time": 4.22,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a98ef1c2-f55e-4db4-8106-fd9ebd61feeb.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697c4e1791f9cc71cd1a11d0",
+  "file_size_bytes": 25728,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "inline",
+  "start_time": 1,
+  "transcript": [],
+  "updated_at": 20260130062215,
+  "user": {
+    "$oid": "697c2dc791f9cc71cd19d751"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697c4e1791f9cc71cd1a11d6"
+  },
+  "audio_description": {
+    "$oid": "697c4e1791f9cc71cd1a11d0"
+  },
+  "created_at": 20260130062215,
+  "description_type": "Visual",
+  "description_text": "Fold in half horizontally into a rectangle shape.",
+  "duration": 2.76,
+  "end_time": 28.06,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-91de1d49-7b61-439b-a496-ef6bd1110bb4.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697c4e1791f9cc71cd1a11d0",
+  "file_size_bytes": 22080,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 25.3,
+  "transcript": [],
+  "updated_at": 20260130062215,
+  "user": {
+    "$oid": "697c2dc791f9cc71cd19d751"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697c4e1791f9cc71cd1a11d7"
+  },
+  "audio_description": {
+    "$oid": "697c4e1791f9cc71cd1a11d0"
+  },
+  "created_at": 20260130062215,
+  "description_type": "Visual",
+  "description_text": "Fold in half vertically into a rectangle shape to create a cross crease in the center.",
+  "duration": 4.46,
+  "end_time": 41.51,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a40b3278-d9f1-4583-9dd1-6260568ea3d2.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697c4e1791f9cc71cd1a11d0",
+  "file_size_bytes": 35712,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 37.055,
+  "transcript": [],
+  "updated_at": 20260130062215,
+  "user": {
+    "$oid": "697c2dc791f9cc71cd19d751"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697c4e1791f9cc71cd1a11de"
+  },
+  "audio_description": {
+    "$oid": "697c4e1791f9cc71cd1a11d0"
+  },
+  "created_at": 20260130062215,
+  "description_type": "Visual",
+  "description_text": "Following the diagonal crease, fold just one half of it. Then fold half of the vertical line and tuck it inward to make a triangle shape. Repeat on the other side. This creates an isosceles triangle with layers inside, which is a waterbomb base.",
+  "duration": 12.31,
+  "end_time": 63.38,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f7b1d736-8791-4488-be23-55569d102c0b.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697c4e1791f9cc71cd1a11d0",
+  "file_size_bytes": 98496,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "inline",
+  "start_time": 51.07,
+  "transcript": [],
+  "updated_at": 20260130062215,
+  "user": {
+    "$oid": "697c2dc791f9cc71cd19d751"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697c4e1791f9cc71cd1a11e1"
+  },
+  "audio_description": {
+    "$oid": "697c4e1791f9cc71cd1a11d0"
+  },
+  "created_at": 20260130062215,
+  "description_type": "Visual",
+  "description_text": "Make final adjustments to the folds, smoothing them out.",
+  "duration": 2.45,
+  "end_time": 73.55,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-48561798-ae14-4960-9ec8-64265c8e57c2.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697c4e1791f9cc71cd1a11d0",
+  "file_size_bytes": 19584,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 71.1,
+  "transcript": [],
+  "updated_at": 20260130062215,
+  "user": {
+    "$oid": "697c2dc791f9cc71cd19d751"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697c50ef4dc9576e8cf0e36d"
+  },
+  "audio_description": {
+    "$oid": "697c4e1791f9cc71cd1a11d0"
+  },
+  "created_at": 20260130063423,
+  "description_type": "Visual",
+  "description_text": "Fold along the opposite diagonal into a triangle.",
+  "duration": 3.07,
+  "end_time": 15.15,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6970a5b3-3cea-440d-9121-9607e3b66a78.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697c4e1791f9cc71cd1a11d0",
+  "file_size_bytes": 24576,
+  "is_recorded": false,
+  "label": "fold opposite diagonal",
+  "playback_type": "inline",
+  "start_time": 12.08,
+  "transcript": [],
+  "updated_at": 20260130063423,
+  "user": {
+    "$oid": "697c2dc791f9cc71cd19d751"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697c51134dc9576e8cf0e4b7"
+  },
+  "audio_description": {
+    "$oid": "697c4e1791f9cc71cd1a11d0"
+  },
+  "created_at": 20260130063459,
+  "description_type": "Visual",
+  "description_text": "Make a crease and unfold. Now the paper leaves an X crease.",
+  "duration": 2.88,
+  "end_time": 23.97,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-ef03aecb-53f8-4df0-8d7c-054af1a9e1fb.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697c4e1791f9cc71cd1a11d0",
+  "file_size_bytes": 23040,
+  "is_recorded": false,
+  "label": "x crease",
+  "playback_type": "inline",
+  "start_time": 21.09,
+  "transcript": [],
+  "updated_at": 20260130063459,
+  "user": {
+    "$oid": "697c2dc791f9cc71cd19d751"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697c51504dc9576e8cf0e54f"
+  },
+  "audio_description": {
+    "$oid": "697c4e1791f9cc71cd1a11d0"
+  },
+  "created_at": 20260130063600,
+  "description_type": "Visual",
+  "description_text": "Make a crease and unfold.",
+  "duration": 1.32,
+  "end_time": 10.34,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-81d1b1c6-e971-4b51-838a-3a0260f9c57a.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697c4e1791f9cc71cd1a11d0",
+  "file_size_bytes": 10560,
+  "is_recorded": false,
+  "label": "make a crease and unfold",
+  "playback_type": "inline",
+  "start_time": 9.023,
+  "transcript": [],
+  "updated_at": 20260130063600,
+  "user": {
+    "$oid": "697c2dc791f9cc71cd19d751"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697c51b34dc9576e8cf0e7eb"
+  },
+  "audio_description": {
+    "$oid": "697c4e1791f9cc71cd1a11d0"
+  },
+  "created_at": 20260130063739,
+  "description_type": "Visual",
+  "description_text": "Make a horizontal crease and unfold.",
+  "duration": 1.92,
+  "end_time": 35.97,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d393e238-28f6-4795-91d1-60a191eaf5fa.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697c4e1791f9cc71cd1a11d0",
+  "file_size_bytes": 15360,
+  "is_recorded": false,
+  "label": "unfold 1st rectangle",
+  "playback_type": "inline",
+  "start_time": 34.05,
+  "transcript": [],
+  "updated_at": 20260130063739,
+  "user": {
+    "$oid": "697c2dc791f9cc71cd19d751"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697c521f4dc9576e8cf0e8cb"
+  },
+  "audio_description": {
+    "$oid": "697c4e1791f9cc71cd1a11d0"
+  },
+  "created_at": 20260130063927,
+  "description_type": "Visual",
+  "description_text": "Unfold the paper.",
+  "duration": 1.13,
+  "end_time": 50.17,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b257df15-3b7c-4b62-88bd-0eb92873382b.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697c4e1791f9cc71cd1a11d0",
+  "file_size_bytes": 9024,
+  "is_recorded": false,
+  "label": "unfold after cross crease",
+  "playback_type": "inline",
+  "start_time": 49.04,
+  "transcript": [],
+  "updated_at": 20260130063927,
+  "user": {
+    "$oid": "697c2dc791f9cc71cd19d751"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697c55f74dc9576e8cf0ed08"
+  },
+  "audio_description": {
+    "$oid": "697c4e1791f9cc71cd1a11d0"
+  },
+  "created_at": 20260130065551,
+  "description_type": "Visual",
+  "description_text": "Take the right corner of the triangle. Fold it back about halfway, leaving the tip sticking out behind. Repeat for the left corner. These form the two fins of the fish tail.",
+  "duration": 7.99,
+  "end_time": 83.05,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6733ae40-5283-4aec-a403-88098bd301bd.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697c4e1791f9cc71cd1a11d0",
+  "file_size_bytes": 63936,
+  "is_recorded": false,
+  "label": "make a tail",
+  "playback_type": "inline",
+  "start_time": 75.06,
+  "transcript": [],
+  "updated_at": 20260130065551,
+  "user": {
+    "$oid": "697c2dc791f9cc71cd19d751"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697c56d24dc9576e8cf0ee0f"
+  },
+  "audio_description": {
+    "$oid": "697c4e1791f9cc71cd1a11d0"
+  },
+  "created_at": 20260130065930,
+  "description_type": "Visual",
+  "description_text": "Flip the paper and rotate it into a diamond position so it looks like the fish is facing left.",
+  "duration": 4.85,
+  "end_time": 100.86,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b1f518ee-8f5e-4386-884e-eab33d4203e5.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697c4e1791f9cc71cd1a11d0",
+  "file_size_bytes": 38784,
+  "is_recorded": false,
+  "label": "draw an eye",
+  "playback_type": "inline",
+  "start_time": 96.009,
+  "transcript": [],
+  "updated_at": 20260130065930,
+  "user": {
+    "$oid": "697c2dc791f9cc71cd19d751"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697c573c4dc9576e8cf0ee5b"
+  },
+  "audio_description": {
+    "$oid": "697c4e1791f9cc71cd1a11d0"
+  },
+  "created_at": 20260130070116,
+  "description_type": "Visual",
+  "description_text": "Draw a circle near the left corner with a black pen for the fish's eye.",
+  "duration": 3.36,
+  "end_time": 104.44,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8b6651b9-89dd-4db2-975d-d65639949e27.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697c4e1791f9cc71cd1a11d0",
+  "file_size_bytes": 26880,
+  "is_recorded": false,
+  "label": "fish eye",
+  "playback_type": "inline",
+  "start_time": 101.08,
+  "transcript": [],
+  "updated_at": 20260130070116,
+  "user": {
+    "$oid": "697c2dc791f9cc71cd19d751"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+}]

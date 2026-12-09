@@ -1,0 +1,480 @@
+[{
+  "_id": {
+    "$oid": "697d0d044dc9576e8cf2ce5c"
+  },
+  "audio_description": {
+    "$oid": "697d0d034dc9576e8cf2ce55"
+  },
+  "created_at": 20260130195652,
+  "description_type": "Visual",
+  "description_text": "A pink sheet of paper on a white surface is folded corner to corner into a triangle, then into a smaller triangle. The edges are creased sharply, and the paper is smoothed to reinforce the folds. and same thing is done to the other side as well",
+  "duration": 12.02,
+  "end_time": 13.02,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-089c7241-ba29-4a52-afab-6bd2d58ea3d1.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d0d034dc9576e8cf2ce55",
+  "file_size_bytes": 96192,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "inline",
+  "start_time": 1,
+  "transcript": [],
+  "updated_at": 20260130195652,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d044dc9576e8cf2ce5d"
+  },
+  "audio_description": {
+    "$oid": "697d0d034dc9576e8cf2ce55"
+  },
+  "created_at": 20260130195652,
+  "description_type": "Visual",
+  "description_text": "A person folds a pink paper diagonally into a triangle, then unfolds it to reveal a diagonal crease. They fold it along the opposite diagonal, creating an X crease pattern. After folding it in half to form another triangle, the paper is flipped and pressed to reinforce the folds. When opened, it reveals a 3D structure with creases.",
+  "duration": 17.59,
+  "end_time": 26.46,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e2e140ac-7425-48f1-b065-2c072ffb8673.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d0d034dc9576e8cf2ce55",
+  "file_size_bytes": 140736,
+  "is_recorded": false,
+  "label": "scene 2",
+  "playback_type": "extended",
+  "start_time": 8.87,
+  "transcript": [],
+  "updated_at": 20260130195652,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d044dc9576e8cf2ce5e"
+  },
+  "audio_description": {
+    "$oid": "697d0d034dc9576e8cf2ce55"
+  },
+  "created_at": 20260130195652,
+  "description_type": "Visual",
+  "description_text": "Hands fold a pink paper in half on a white surface, creating a crease line. They fold the top edges to the center, forming a triangle, then fold it in half again, hiding the flaps. After pressing for sharp creases, the paper is flipped and adjusted. A symmetric triangular fold pattern is shown.",
+  "duration": 14.14,
+  "end_time": 39.44,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-16455130-f4ec-49df-b075-ecad8634228e.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d0d034dc9576e8cf2ce55",
+  "file_size_bytes": 113088,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "extended",
+  "start_time": 25.3,
+  "transcript": [],
+  "updated_at": 20260130195652,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d044dc9576e8cf2ce5f"
+  },
+  "audio_description": {
+    "$oid": "697d0d034dc9576e8cf2ce55"
+  },
+  "created_at": 20260130195652,
+  "description_type": "Visual",
+  "description_text": "Hands fold a pink paper in half horizontally and vertically as well",
+  "duration": 3.6,
+  "end_time": 38.1,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-153d70b7-714c-4374-b658-a0fea445c848.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d0d034dc9576e8cf2ce55",
+  "file_size_bytes": 28800,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "extended",
+  "start_time": 34.5,
+  "transcript": [],
+  "updated_at": 20260130195652,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d044dc9576e8cf2ce60"
+  },
+  "audio_description": {
+    "$oid": "697d0d034dc9576e8cf2ce55"
+  },
+  "created_at": 20260130195652,
+  "description_type": "Visual",
+  "description_text": "The paper is unfolded, showing a crease in the middle.",
+  "duration": 2.71,
+  "end_time": 41.21,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3666676d-a17b-4126-acfc-1f837e077508.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d0d034dc9576e8cf2ce55",
+  "file_size_bytes": 21696,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "extended",
+  "start_time": 38.5,
+  "transcript": [],
+  "updated_at": 20260130195652,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d044dc9576e8cf2ce61"
+  },
+  "audio_description": {
+    "$oid": "697d0d034dc9576e8cf2ce55"
+  },
+  "created_at": 20260130195652,
+  "description_type": "Visual",
+  "description_text": "The hands fold the paper again, this time diagonally, creating another crease.",
+  "duration": 3.98,
+  "end_time": 44.48,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-69d9b147-264d-4d55-a56b-ce0ed48ab341.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d0d034dc9576e8cf2ce55",
+  "file_size_bytes": 31872,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 40.5,
+  "transcript": [],
+  "updated_at": 20260130195652,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d044dc9576e8cf2ce62"
+  },
+  "audio_description": {
+    "$oid": "697d0d034dc9576e8cf2ce55"
+  },
+  "created_at": 20260130195652,
+  "description_type": "Visual",
+  "description_text": "The paper is unfolded again, displaying intersecting creases forming a cross.",
+  "duration": 4.18,
+  "end_time": 46.68,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-afd5906f-6e25-40f7-ab87-c735659eea92.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d0d034dc9576e8cf2ce55",
+  "file_size_bytes": 33408,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 42.5,
+  "transcript": [],
+  "updated_at": 20260130195652,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d044dc9576e8cf2ce63"
+  },
+  "audio_description": {
+    "$oid": "697d0d034dc9576e8cf2ce55"
+  },
+  "created_at": 20260130195652,
+  "description_type": "Visual",
+  "description_text": "Hands fold a pink paper in half horizontally on a white surface, creating a crease. It's opened slightly to show the crease line. One corner is folded towards the center, then repeated on the opposite corner, forming a triangle.",
+  "duration": 11.11,
+  "end_time": 48.81,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-29175209-538c-4b8b-aaad-b96ae824ac36.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d0d034dc9576e8cf2ce55",
+  "file_size_bytes": 88896,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "extended",
+  "start_time": 37.7,
+  "transcript": [],
+  "updated_at": 20260130195652,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d044dc9576e8cf2ce64"
+  },
+  "audio_description": {
+    "$oid": "697d0d034dc9576e8cf2ce55"
+  },
+  "created_at": 20260130195652,
+  "description_type": "Visual",
+  "description_text": "Both corners are folded in, creating a rectangular shape with diagonal creases. Done on both sides as well",
+  "duration": 5.54,
+  "end_time": 55.24,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-09fcb5d3-1511-42aa-bcb1-e96963523920.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d0d034dc9576e8cf2ce55",
+  "file_size_bytes": 44352,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "extended",
+  "start_time": 49.7,
+  "transcript": [],
+  "updated_at": 20260130195652,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d044dc9576e8cf2ce65"
+  },
+  "audio_description": {
+    "$oid": "697d0d034dc9576e8cf2ce55"
+  },
+  "created_at": 20260130195652,
+  "description_type": "Visual",
+  "description_text": "The paper is flipped over, showing the back side of the folds. To start a new folding ",
+  "duration": 3.96,
+  "end_time": 55.66,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-53b99856-accf-41b0-bab6-aac8dba10aef.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d0d034dc9576e8cf2ce55",
+  "file_size_bytes": 31680,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "extended",
+  "start_time": 51.7,
+  "transcript": [],
+  "updated_at": 20260130195652,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d044dc9576e8cf2ce66"
+  },
+  "audio_description": {
+    "$oid": "697d0d034dc9576e8cf2ce55"
+  },
+  "created_at": 20260130195652,
+  "description_type": "Visual",
+  "description_text": "The hands adjust the folds, ensuring they are neat and aligned.",
+  "duration": 2.71,
+  "end_time": 56.410000000000004,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-25c47574-6151-491d-9608-d4c534d0f748.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d0d034dc9576e8cf2ce55",
+  "file_size_bytes": 21696,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "inline",
+  "start_time": 53.7,
+  "transcript": [],
+  "updated_at": 20260130195652,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d044dc9576e8cf2ce67"
+  },
+  "audio_description": {
+    "$oid": "697d0d034dc9576e8cf2ce55"
+  },
+  "created_at": 20260130195652,
+  "description_type": "Visual",
+  "description_text": "Hands fold a pink paper against a white background, creating creases by folding in half. It's unfolded and refolded into a triangular shape, then manipulated into a complex, layered form. The folds are refined and final adjustments complete the paper folding.",
+  "duration": 13.03,
+  "end_time": 62.300000000000004,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3bad1147-f8aa-4715-804f-1aea83f3dd4c.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d0d034dc9576e8cf2ce55",
+  "file_size_bytes": 104256,
+  "is_recorded": false,
+  "label": "scene 6",
+  "playback_type": "extended",
+  "start_time": 49.27,
+  "transcript": [],
+  "updated_at": 20260130195652,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d044dc9576e8cf2ce68"
+  },
+  "audio_description": {
+    "$oid": "697d0d034dc9576e8cf2ce55"
+  },
+  "created_at": 20260130195652,
+  "description_type": "Visual",
+  "description_text": "Two hands fold a pink paper into a triangular shape on a white surface, creasing the edges to reinforce the folds.",
+  "duration": 5.86,
+  "end_time": 68.96000000000001,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-10b1b744-9bbd-4d36-85fd-7eabb8b315fb.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d0d034dc9576e8cf2ce55",
+  "file_size_bytes": 46848,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 63.1,
+  "transcript": [],
+  "updated_at": 20260130195652,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d044dc9576e8cf2ce69"
+  },
+  "audio_description": {
+    "$oid": "697d0d034dc9576e8cf2ce55"
+  },
+  "created_at": 20260130195652,
+  "description_type": "Visual",
+  "description_text": "The hands make final adjustments to the folds, smoothing them out.",
+  "duration": 2.76,
+  "end_time": 73.86,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-11f3e8bb-f28e-4cbc-b1b0-1d04f618fe5c.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d0d034dc9576e8cf2ce55",
+  "file_size_bytes": 22080,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 71.1,
+  "transcript": [],
+  "updated_at": 20260130195652,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d044dc9576e8cf2ce6a"
+  },
+  "audio_description": {
+    "$oid": "697d0d034dc9576e8cf2ce55"
+  },
+  "created_at": 20260130195652,
+  "description_type": "Visual",
+  "description_text": "Hands fold a pink piece of paper on a white surface, creating a triangular shape. The paper is folded into a smaller triangle, with precise folds aligning to form a symmetrical shape. A flap is created by lifting a section, giving the paper a complex, layered appearance. Final adjustments complete the structure.",
+  "duration": 15.82,
+  "end_time": 85.22,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a037c773-d440-4360-ae67-ec6eaa5adf66.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d0d034dc9576e8cf2ce55",
+  "file_size_bytes": 126528,
+  "is_recorded": false,
+  "label": "scene 8",
+  "playback_type": "extended",
+  "start_time": 69.4,
+  "transcript": [],
+  "updated_at": 20260130195652,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d044dc9576e8cf2ce6b"
+  },
+  "audio_description": {
+    "$oid": "697d0d034dc9576e8cf2ce55"
+  },
+  "created_at": 20260130195652,
+  "description_type": "Visual",
+  "description_text": "Two hands fold a pink paper into a triangle with a smaller triangle on the side. A hand holds it steady as a pen draws and fills in a small circle for an eye. The paper now resembles a fish with a drawn eye and triangular fins on a white background.",
+  "duration": 12.34,
+  "end_time": 106.84,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-043ad9b3-a451-4390-ae74-fd215f9d7654.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d0d034dc9576e8cf2ce55",
+  "file_size_bytes": 98688,
+  "is_recorded": false,
+  "label": "scene 9",
+  "playback_type": "inline",
+  "start_time": 94.5,
+  "transcript": [],
+  "updated_at": 20260130195652,
+  "user": {
+    "$oid": "697cfe674dc9576e8cf12afb"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+}]

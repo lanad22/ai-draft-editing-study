@@ -1,0 +1,420 @@
+[{
+  "_id": {
+    "$oid": "697d1c734dc9576e8cf43855"
+  },
+  "audio_description": {
+    "$oid": "697d1c0a4dc9576e8cf42f73"
+  },
+  "created_at": 20260130210243,
+  "description_type": "Visual",
+  "description_text": "We will show you an easy recipe of  fried crispy potato balls",
+  "duration": 3.31,
+  "end_time": 5.64,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a6107497-a6f7-4de8-a1d2-9f7a7451d6d4.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1c0a4dc9576e8cf42f73",
+  "file_size_bytes": 26496,
+  "is_recorded": false,
+  "label": "Start",
+  "playback_type": "inline",
+  "start_time": 2.33,
+  "transcript": [],
+  "updated_at": 20260130210243,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1cb84dc9576e8cf43c8a"
+  },
+  "audio_description": {
+    "$oid": "697d1c0a4dc9576e8cf42f73"
+  },
+  "created_at": 20260130210352,
+  "description_type": "Visual",
+  "description_text": "First, put two potatoes in water and then boil them",
+  "duration": 2.59,
+  "end_time": 12.18,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-04841d6b-06c9-4c19-83bd-b182b2d64d6f.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1c0a4dc9576e8cf42f73",
+  "file_size_bytes": 20736,
+  "is_recorded": false,
+  "label": "boil",
+  "playback_type": "inline",
+  "start_time": 9.59,
+  "transcript": [],
+  "updated_at": 20260130210352,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d234dc9576e8cf4450e"
+  },
+  "audio_description": {
+    "$oid": "697d1c0a4dc9576e8cf42f73"
+  },
+  "created_at": 20260130210539,
+  "description_type": "Visual",
+  "description_text": "After about 30 minutes we  can poke the potatoes with a knife. If they feel soft, we can take them out, drain them and let them cool",
+  "duration": 6.17,
+  "end_time": 22.2,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-bf48b994-b963-4a72-a09b-5ecd8f708bd9.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1c0a4dc9576e8cf42f73",
+  "file_size_bytes": 49344,
+  "is_recorded": false,
+  "label": "take out",
+  "playback_type": "inline",
+  "start_time": 16.028,
+  "transcript": [],
+  "updated_at": 20260130210539,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1dac4dc9576e8cf4524f"
+  },
+  "audio_description": {
+    "$oid": "697d1c0a4dc9576e8cf42f73"
+  },
+  "created_at": 20260130210756,
+  "description_type": "Visual",
+  "description_text": "Then we put them into an empty bowl and chop them",
+  "duration": 2.52,
+  "end_time": 29.57,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-19933f0c-dd1b-4189-a745-61fdbe226edc.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1c0a4dc9576e8cf42f73",
+  "file_size_bytes": 20160,
+  "is_recorded": false,
+  "label": "chop",
+  "playback_type": "inline",
+  "start_time": 27.05,
+  "transcript": [],
+  "updated_at": 20260130210756,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1dfc4dc9576e8cf458dd"
+  },
+  "audio_description": {
+    "$oid": "697d1c0a4dc9576e8cf42f73"
+  },
+  "created_at": 20260130210916,
+  "description_type": "Visual",
+  "description_text": "Then we add a slice of soft butter, a pinch of salt and some black pepper into the potato and mix them with a fork until it becomes smooth potato mash",
+  "duration": 7.54,
+  "end_time": 47.6,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a3683845-18d7-481e-a6d0-8592f157100e.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1c0a4dc9576e8cf42f73",
+  "file_size_bytes": 60288,
+  "is_recorded": false,
+  "label": "add",
+  "playback_type": "inline",
+  "start_time": 40.06,
+  "transcript": [],
+  "updated_at": 20260130210916,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1e754dc9576e8cf46194"
+  },
+  "audio_description": {
+    "$oid": "697d1c0a4dc9576e8cf42f73"
+  },
+  "created_at": 20260130211117,
+  "description_type": "Visual",
+  "description_text": "After that, we add two egg yolks and mix again",
+  "duration": 2.42,
+  "end_time": 64.43,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b0199a75-973f-400d-8f22-15801cedbd0f.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1c0a4dc9576e8cf42f73",
+  "file_size_bytes": 19392,
+  "is_recorded": false,
+  "label": "egg",
+  "playback_type": "inline",
+  "start_time": 62.006,
+  "transcript": [],
+  "updated_at": 20260130211117,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1e984dc9576e8cf46482"
+  },
+  "audio_description": {
+    "$oid": "697d1c0a4dc9576e8cf42f73"
+  },
+  "created_at": 20260130211152,
+  "description_type": "Visual",
+  "description_text": "Now we cover the bowl and let cool at least 2 hours in the refrigerator",
+  "duration": 3.84,
+  "end_time": 68.91,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a78a7b5c-fb3a-477b-9402-041a6bfaa0c0.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1c0a4dc9576e8cf42f73",
+  "file_size_bytes": 30720,
+  "is_recorded": false,
+  "label": "cool",
+  "playback_type": "inline",
+  "start_time": 65.07,
+  "transcript": [],
+  "updated_at": 20260130211152,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1ef94dc9576e8cf46d72"
+  },
+  "audio_description": {
+    "$oid": "697d1c0a4dc9576e8cf42f73"
+  },
+  "created_at": 20260130211329,
+  "description_type": "Visual",
+  "description_text": "After this time, we take a teaspoon of dough and give them ball shape and cover it with flour",
+  "duration": 4.32,
+  "end_time": 74.32,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e11a3835-72e1-416b-b716-dfbbf7607b39.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1c0a4dc9576e8cf42f73",
+  "file_size_bytes": 34560,
+  "is_recorded": false,
+  "label": "ball",
+  "playback_type": "inline",
+  "start_time": 70,
+  "transcript": [],
+  "updated_at": 20260130211329,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1fad4dc9576e8cf47c92"
+  },
+  "audio_description": {
+    "$oid": "697d1c0a4dc9576e8cf42f73"
+  },
+  "created_at": 20260130211629,
+  "description_type": "Visual",
+  "description_text": "Then we cover it with egg yolk then with breadcrumbs",
+  "duration": 2.4,
+  "end_time": 86.4,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-46833bf7-c004-4587-85e3-ddb40f1921aa.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1c0a4dc9576e8cf42f73",
+  "file_size_bytes": 19200,
+  "is_recorded": false,
+  "label": "egg yolk cover",
+  "playback_type": "inline",
+  "start_time": 84.00399999999999,
+  "transcript": [],
+  "updated_at": 20260130211629,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d20124dc9576e8cf483ff"
+  },
+  "audio_description": {
+    "$oid": "697d1c0a4dc9576e8cf42f73"
+  },
+  "created_at": 20260130211810,
+  "description_type": "Visual",
+  "description_text": "After we finish covering, we put the potato ball on a plate",
+  "duration": 3.34,
+  "end_time": 107.38,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3ca1bb4a-d5b0-4c16-b636-1b0cf374d186.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1c0a4dc9576e8cf42f73",
+  "file_size_bytes": 26688,
+  "is_recorded": false,
+  "label": "finish covering",
+  "playback_type": "inline",
+  "start_time": 104.04,
+  "transcript": [],
+  "updated_at": 20260130211810,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d20604dc9576e8cf48a2a"
+  },
+  "audio_description": {
+    "$oid": "697d1c0a4dc9576e8cf42f73"
+  },
+  "created_at": 20260130211928,
+  "description_type": "Visual",
+  "description_text": "When all all done, we put them one by one in plenty of olive oil then we fried them",
+  "duration": 3.94,
+  "end_time": 115.96,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a6c39425-5d05-4823-8f97-62799011e5c1.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1c0a4dc9576e8cf42f73",
+  "file_size_bytes": 31488,
+  "is_recorded": false,
+  "label": "fry",
+  "playback_type": "inline",
+  "start_time": 112.02,
+  "transcript": [],
+  "updated_at": 20260130211928,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d20944dc9576e8cf48e15"
+  },
+  "audio_description": {
+    "$oid": "697d1c0a4dc9576e8cf42f73"
+  },
+  "created_at": 20260130212020,
+  "description_type": "Visual",
+  "description_text": "The oil temperature should not be too much hot or  the balls will burst",
+  "duration": 3.29,
+  "end_time": 120.32,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f28a9987-9770-4810-8586-99cf6eedf2b4.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1c0a4dc9576e8cf42f73",
+  "file_size_bytes": 26304,
+  "is_recorded": false,
+  "label": "burst",
+  "playback_type": "inline",
+  "start_time": 117.03,
+  "transcript": [],
+  "updated_at": 20260130212020,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d20cd4dc9576e8cf491df"
+  },
+  "audio_description": {
+    "$oid": "697d1c0a4dc9576e8cf42f73"
+  },
+  "created_at": 20260130212117,
+  "description_type": "Visual",
+  "description_text": "When all the balls get browned, we remove them from the oil and put them in a plate",
+  "duration": 3.55,
+  "end_time": 126.61,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-5c237c9b-a2df-4789-b765-3f4532a9cbac.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1c0a4dc9576e8cf42f73",
+  "file_size_bytes": 28416,
+  "is_recorded": false,
+  "label": "get out of oil",
+  "playback_type": "inline",
+  "start_time": 123.06,
+  "transcript": [],
+  "updated_at": 20260130212117,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d20f94dc9576e8cf49403"
+  },
+  "audio_description": {
+    "$oid": "697d1c0a4dc9576e8cf42f73"
+  },
+  "created_at": 20260130212201,
+  "description_type": "Visual",
+  "description_text": "Now we can enjoy these yummy crispy potato balls",
+  "duration": 2.71,
+  "end_time": 134.72,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a58d18bb-7af6-4660-91e9-29f7fbb414b3.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d1c0a4dc9576e8cf42f73",
+  "file_size_bytes": 21696,
+  "is_recorded": false,
+  "label": "end",
+  "playback_type": "inline",
+  "start_time": 132.01,
+  "transcript": [],
+  "updated_at": 20260130212201,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+}]

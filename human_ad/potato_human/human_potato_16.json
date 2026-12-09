@@ -1,0 +1,390 @@
+[{
+  "_id": {
+    "$oid": "697e68704dc9576e8cf59644"
+  },
+  "audio_description": {
+    "$oid": "697e68084dc9576e8cf59535"
+  },
+  "created_at": 20260131203912,
+  "description_type": "Visual",
+  "description_text": "Potato balls are shown on the screen which will be our final outcome of this video.",
+  "duration": 3.96,
+  "end_time": 4.96,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a1ed8d1f-398d-4370-a14b-484d262f2d10.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697e68084dc9576e8cf59535",
+  "file_size_bytes": 31680,
+  "is_recorded": false,
+  "label": "Scene 1",
+  "playback_type": "inline",
+  "start_time": 1,
+  "transcript": [],
+  "updated_at": 20260131203912,
+  "user": {
+    "$oid": "697cfa224dc9576e8cf0fcd7"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697e6a5a4dc9576e8cf59653"
+  },
+  "audio_description": {
+    "$oid": "697e68084dc9576e8cf59535"
+  },
+  "created_at": 20260131204722,
+  "description_type": "Visual",
+  "description_text": "On the stove there is pan filled water and 2 large potatoes are added to boil them.",
+  "duration": 4.03,
+  "end_time": 10.09,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-0b531e49-d0fa-4410-b757-79c60e0a2fe9.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697e68084dc9576e8cf59535",
+  "file_size_bytes": 32256,
+  "is_recorded": false,
+  "label": "Scene 2",
+  "playback_type": "inline",
+  "start_time": 6.06,
+  "transcript": [],
+  "updated_at": 20260131204722,
+  "user": {
+    "$oid": "697cfa224dc9576e8cf0fcd7"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697e6ad34dc9576e8cf5968c"
+  },
+  "audio_description": {
+    "$oid": "697e68084dc9576e8cf59535"
+  },
+  "created_at": 20260131204923,
+  "description_type": "Visual",
+  "description_text": "After 30 minutes we check if the potatoes are cooked by piercing it with a knife. The water from the pan is drained and we allow the potatoes to cool down.",
+  "duration": 7.49,
+  "end_time": 22.53,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-85a8b4b3-2091-4128-8d94-63c1d23ad031.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697e68084dc9576e8cf59535",
+  "file_size_bytes": 59904,
+  "is_recorded": false,
+  "label": "Scene 3",
+  "playback_type": "inline",
+  "start_time": 15.04,
+  "transcript": [],
+  "updated_at": 20260131204923,
+  "user": {
+    "$oid": "697cfa224dc9576e8cf0fcd7"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697e6c0c4dc9576e8cf5970e"
+  },
+  "audio_description": {
+    "$oid": "697e68084dc9576e8cf59535"
+  },
+  "created_at": 20260131205436,
+  "description_type": "Visual",
+  "description_text": "The cooled down potatoes are then peeled and chopped and added to a bowl. After that a spoonful of softened butter, a pinch of salt and crushed black pepper is added to the bowl.",
+  "duration": 8.35,
+  "end_time": 33.88,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-7cb9c9c6-c622-452f-ba22-0bbb9fc7dc6a.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697e68084dc9576e8cf59535",
+  "file_size_bytes": 66816,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 25.53,
+  "transcript": [],
+  "updated_at": 20260131205436,
+  "user": {
+    "$oid": "697cfa224dc9576e8cf0fcd7"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697e6e2e4dc9576e8cf59919"
+  },
+  "audio_description": {
+    "$oid": "697e68084dc9576e8cf59535"
+  },
+  "created_at": 20260131210342,
+  "description_type": "Visual",
+  "description_text": "Now the potato mix is smashed and mixed together with the help of a fork",
+  "duration": 3.48,
+  "end_time": 46.52,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-294c29be-0d79-4852-834f-2230461f7310.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697e68084dc9576e8cf59535",
+  "file_size_bytes": 27840,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "inline",
+  "start_time": 43.05,
+  "transcript": [],
+  "updated_at": 20260131210342,
+  "user": {
+    "$oid": "697cfa224dc9576e8cf0fcd7"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697e6e624dc9576e8cf59930"
+  },
+  "audio_description": {
+    "$oid": "697e68084dc9576e8cf59535"
+  },
+  "created_at": 20260131210434,
+  "description_type": "Visual",
+  "description_text": "After that two egg yolks are added to the bowl one by one and mixed well with the mixture.",
+  "duration": 4.22,
+  "end_time": 56.23,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-5426eb3e-86b5-4d25-ba64-ca9081536fa9.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697e68084dc9576e8cf59535",
+  "file_size_bytes": 33792,
+  "is_recorded": false,
+  "label": "scene 6",
+  "playback_type": "inline",
+  "start_time": 52.01,
+  "transcript": [],
+  "updated_at": 20260131210434,
+  "user": {
+    "$oid": "697cfa224dc9576e8cf0fcd7"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697e70314dc9576e8cf59977"
+  },
+  "audio_description": {
+    "$oid": "697e68084dc9576e8cf59535"
+  },
+  "created_at": 20260131211217,
+  "description_type": "Visual",
+  "description_text": "Now the mixture is covered and we need to cool it in the refrigerator for at least 2 hours",
+  "duration": 4.8,
+  "end_time": 66.35,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-10f9d4fe-b709-47c9-8b8d-4ab52f6b55f8.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697e68084dc9576e8cf59535",
+  "file_size_bytes": 38400,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 61.55,
+  "transcript": [],
+  "updated_at": 20260131211217,
+  "user": {
+    "$oid": "697cfa224dc9576e8cf0fcd7"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697e71414dc9576e8cf59a86"
+  },
+  "audio_description": {
+    "$oid": "697e68084dc9576e8cf59535"
+  },
+  "created_at": 20260131211649,
+  "description_type": "Visual",
+  "description_text": "Now take the bowl out of the fridge, and take some flour in one bowl and beaten eggs with a pinch of salt in another and breadcrumbs in a third bowl.",
+  "duration": 6.53,
+  "end_time": 74.84,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-340ee68a-0a75-4e86-ad1a-e3b54aba9a87.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697e68084dc9576e8cf59535",
+  "file_size_bytes": 52224,
+  "is_recorded": false,
+  "label": "scene 8",
+  "playback_type": "inline",
+  "start_time": 68.31,
+  "transcript": [],
+  "updated_at": 20260131211649,
+  "user": {
+    "$oid": "697cfa224dc9576e8cf0fcd7"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697e720e4dc9576e8cf59e9e"
+  },
+  "audio_description": {
+    "$oid": "697e68084dc9576e8cf59535"
+  },
+  "created_at": 20260131212014,
+  "description_type": "Visual",
+  "description_text": "Now take a teaspoon of the mixture and give it a ball shape and cover it with flour and dip it in the beaten eggs bowl and then dip it in breadcrumbs bowl and then cover it with well with breadcrumbs.",
+  "duration": 9.22,
+  "end_time": 86.56,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d3f6828f-0f9a-4d55-a398-02000b16c053.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697e68084dc9576e8cf59535",
+  "file_size_bytes": 73728,
+  "is_recorded": false,
+  "label": "scene9",
+  "playback_type": "inline",
+  "start_time": 77.34,
+  "transcript": [],
+  "updated_at": 20260131212014,
+  "user": {
+    "$oid": "697cfa224dc9576e8cf0fcd7"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697e73214dc9576e8cf59f63"
+  },
+  "audio_description": {
+    "$oid": "697e68084dc9576e8cf59535"
+  },
+  "created_at": 20260131212449,
+  "description_type": "Visual",
+  "description_text": "Now we do the same process for the complete mixture and place the round shaped balls on a plate.",
+  "duration": 4.18,
+  "end_time": 106.98,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-0934403d-1a14-46ff-b3ce-f0ba947ce2c2.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697e68084dc9576e8cf59535",
+  "file_size_bytes": 33408,
+  "is_recorded": false,
+  "label": "scene 10",
+  "playback_type": "inline",
+  "start_time": 102.8,
+  "transcript": [],
+  "updated_at": 20260131212449,
+  "user": {
+    "$oid": "697cfa224dc9576e8cf0fcd7"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697e73544dc9576e8cf59ff5"
+  },
+  "audio_description": {
+    "$oid": "697e68084dc9576e8cf59535"
+  },
+  "created_at": 20260131212540,
+  "description_type": "Visual",
+  "description_text": "Now in pan with boiling olive oil, fry the balls one by one. The oil should not be extremely hot otherwise the balls will burst.",
+  "duration": 6,
+  "end_time": 116.08,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f7ce1f77-b689-4bbd-aa87-3cde293f472c.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697e68084dc9576e8cf59535",
+  "file_size_bytes": 48000,
+  "is_recorded": false,
+  "label": "scene 11",
+  "playback_type": "inline",
+  "start_time": 110.08,
+  "transcript": [],
+  "updated_at": 20260131212540,
+  "user": {
+    "$oid": "697cfa224dc9576e8cf0fcd7"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697e73db4dc9576e8cf5a030"
+  },
+  "audio_description": {
+    "$oid": "697e68084dc9576e8cf59535"
+  },
+  "created_at": 20260131212755,
+  "description_type": "Visual",
+  "description_text": "Once they turn brown remove them from the oil and place them on a plate lined with kitchen paper.",
+  "duration": 4.2,
+  "end_time": 125.27,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-06f41d72-2836-408d-8cfa-3fc1a279fa7f.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697e68084dc9576e8cf59535",
+  "file_size_bytes": 33600,
+  "is_recorded": false,
+  "label": "scene 11",
+  "playback_type": "inline",
+  "start_time": 121.07,
+  "transcript": [],
+  "updated_at": 20260131212755,
+  "user": {
+    "$oid": "697cfa224dc9576e8cf0fcd7"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697e74404dc9576e8cf5a04b"
+  },
+  "audio_description": {
+    "$oid": "697e68084dc9576e8cf59535"
+  },
+  "created_at": 20260131212936,
+  "description_type": "Visual",
+  "description_text": "The potato balls are shown on the screen with one of them opened and showing the inside\nIngredients.\n- 2 medium potatoes, water, 2 egg yolks,\n- flour, egg and breadcrumbs to bread them and olive oil to fry.\n",
+  "duration": 9.79,
+  "end_time": 142.82,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-1a929947-b07b-4157-b970-999cf52b9646.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697e68084dc9576e8cf59535",
+  "file_size_bytes": 78336,
+  "is_recorded": false,
+  "label": "scene 12",
+  "playback_type": "inline",
+  "start_time": 133.03,
+  "transcript": [],
+  "updated_at": 20260131212936,
+  "user": {
+    "$oid": "697cfa224dc9576e8cf0fcd7"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+}]

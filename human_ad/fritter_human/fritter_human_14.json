@@ -1,0 +1,330 @@
+[{
+  "_id": {
+    "$oid": "697d18134dc9576e8cf3d05e"
+  },
+  "audio_description": {
+    "$oid": "697d17024dc9576e8cf3b1be"
+  },
+  "created_at": 20260130204403,
+  "description_type": "Visual",
+  "description_text": "A cooking tutorial to help you make simple crispy cabbage and carrot fritters. ",
+  "duration": 4.01,
+  "end_time": 5.05,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e5f9b955-b6c2-41db-b3ff-29708cf21664.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d17024dc9576e8cf3b1be",
+  "file_size_bytes": 32064,
+  "is_recorded": false,
+  "label": "audio 1",
+  "playback_type": "inline",
+  "start_time": 1.04,
+  "transcript": [],
+  "updated_at": 20260130204403,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18974dc9576e8cf3d851"
+  },
+  "audio_description": {
+    "$oid": "697d17024dc9576e8cf3b1be"
+  },
+  "created_at": 20260130204615,
+  "description_type": "Visual",
+  "description_text": "First wash a carrot and use a knife to cut the end of the carrot.",
+  "duration": 3,
+  "end_time": 9,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d1f9b1f5-65c8-4834-bce8-f35aef6e55fb.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d17024dc9576e8cf3b1be",
+  "file_size_bytes": 24000,
+  "is_recorded": false,
+  "label": "audio 2",
+  "playback_type": "inline",
+  "start_time": 6.004,
+  "transcript": [],
+  "updated_at": 20260130204615,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d19204dc9576e8cf3e742"
+  },
+  "audio_description": {
+    "$oid": "697d17024dc9576e8cf3b1be"
+  },
+  "created_at": 20260130204832,
+  "description_type": "Visual",
+  "description_text": "Then use a peeler to peel the skin of every carrot.",
+  "duration": 2.64,
+  "end_time": 11.68,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6ced4cbd-0bd8-41e0-b8c2-e801f4e9dcd6.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d17024dc9576e8cf3b1be",
+  "file_size_bytes": 21120,
+  "is_recorded": false,
+  "label": "audio 3",
+  "playback_type": "inline",
+  "start_time": 9.04,
+  "transcript": [],
+  "updated_at": 20260130204832,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1a074dc9576e8cf3f6ca"
+  },
+  "audio_description": {
+    "$oid": "697d17024dc9576e8cf3b1be"
+  },
+  "created_at": 20260130205223,
+  "description_type": "Visual",
+  "description_text": "Use a knife to cut the carrot into short and small strips. You can do so by first cutting carrots diagonally to slices and then to strips. Put them into a bowl after.",
+  "duration": 8.26,
+  "end_time": 22.32,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-9259619d-e9ad-4f64-8648-a159d5f2e099.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d17024dc9576e8cf3b1be",
+  "file_size_bytes": 66048,
+  "is_recorded": false,
+  "label": "audio 4",
+  "playback_type": "inline",
+  "start_time": 14.06,
+  "transcript": [],
+  "updated_at": 20260130205223,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1b064dc9576e8cf41320"
+  },
+  "audio_description": {
+    "$oid": "697d17024dc9576e8cf3b1be"
+  },
+  "created_at": 20260130205638,
+  "description_type": "Visual",
+  "description_text": "After this, get the cabbage and use the knife to cut it into half. And then cut about a half of this halved cabbage into thin strips. Put them into another bowl after this.",
+  "duration": 8.23,
+  "end_time": 32.23,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-995ed98d-5f54-4755-b861-4d3bd841b215.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d17024dc9576e8cf3b1be",
+  "file_size_bytes": 65856,
+  "is_recorded": false,
+  "label": "audio 5",
+  "playback_type": "inline",
+  "start_time": 24.001,
+  "transcript": [],
+  "updated_at": 20260130205638,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1c114dc9576e8cf43025"
+  },
+  "audio_description": {
+    "$oid": "697d17024dc9576e8cf3b1be"
+  },
+  "created_at": 20260130210105,
+  "description_type": "Visual",
+  "description_text": "Pour about 3 quarters of a cup of flour into a bowl. Get 1/2 teaspoon of baking soda and pour it into the flour bowl, and get 1 teaspoon of salt into it as well. Break an egg and add into this bowl. Then get 3 quarters of a cup of water in another bowl, and add water into the flour bowl gradually. Use a pastry blender to mix while pouring water. Make sure you stir well to get all the ingredients fully combined.",
+  "duration": 21.82,
+  "end_time": 63.82,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-440a1f68-d434-405d-9519-0994d1529893.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d17024dc9576e8cf3b1be",
+  "file_size_bytes": 174528,
+  "is_recorded": false,
+  "label": "audio 6",
+  "playback_type": "inline",
+  "start_time": 42.003,
+  "transcript": [],
+  "updated_at": 20260130210105,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d203b4dc9576e8cf48752"
+  },
+  "audio_description": {
+    "$oid": "697d17024dc9576e8cf3b1be"
+  },
+  "created_at": 20260130211851,
+  "description_type": "Visual",
+  "description_text": "Get the bowl of cabbage strips and add about 3 quarters of a cup of them into the batter. And then add about a half of a cup of carrot strips as well. Stir them well until fully blended.",
+  "duration": 8.83,
+  "end_time": 77.87,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-4c651714-75ef-4efb-9dbd-f3579adc0a32.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d17024dc9576e8cf3b1be",
+  "file_size_bytes": 70656,
+  "is_recorded": false,
+  "label": "audio 7",
+  "playback_type": "inline",
+  "start_time": 69.04,
+  "transcript": [],
+  "updated_at": 20260130211851,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d20b54dc9576e8cf49038"
+  },
+  "audio_description": {
+    "$oid": "697d17024dc9576e8cf3b1be"
+  },
+  "created_at": 20260130212053,
+  "description_type": "Visual",
+  "description_text": "Then add half teaspoon of oil into the mix and blend well.",
+  "duration": 2.66,
+  "end_time": 80.74,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-c155a8ed-90ee-4d6c-9577-0c3b35d7c67a.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d17024dc9576e8cf3b1be",
+  "file_size_bytes": 21312,
+  "is_recorded": false,
+  "label": "audio 8",
+  "playback_type": "inline",
+  "start_time": 78.08,
+  "transcript": [],
+  "updated_at": 20260130212053,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d21aa4dc9576e8cf4a3dd"
+  },
+  "audio_description": {
+    "$oid": "697d17024dc9576e8cf3b1be"
+  },
+  "created_at": 20260130212458,
+  "description_type": "Visual",
+  "description_text": "Get a small pot or a frying pan, pour enough oil and heat until it reaches a frying temperature. Scoop a spoon full of the batter and put it into the oil. Once the fritters have been cooking for about 2 to 3 minutes and the bottom sides are set, you can flip sides. Get a kitchen paper lined plate prepared when both sides are well fried and put them onto the plate.",
+  "duration": 17.02,
+  "end_time": 106.07,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-25ab67f2-b134-4040-9645-da53fa920c6f.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d17024dc9576e8cf3b1be",
+  "file_size_bytes": 136128,
+  "is_recorded": false,
+  "label": "audio 9",
+  "playback_type": "inline",
+  "start_time": 89.05,
+  "transcript": [],
+  "updated_at": 20260130212458,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d24e64dc9576e8cf4d497"
+  },
+  "audio_description": {
+    "$oid": "697d17024dc9576e8cf3b1be"
+  },
+  "created_at": 20260130213846,
+  "description_type": "Visual",
+  "description_text": "You will have a plate full of crispy cabbage and carrot fritters using all the batter.",
+  "duration": 4.03,
+  "end_time": 112.09,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-c2531969-112d-43b3-a6d6-5abf2f32274e.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d17024dc9576e8cf3b1be",
+  "file_size_bytes": 32256,
+  "is_recorded": false,
+  "label": "audio 9",
+  "playback_type": "inline",
+  "start_time": 108.06,
+  "transcript": [],
+  "updated_at": 20260130213846,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d254a4dc9576e8cf4d97f"
+  },
+  "audio_description": {
+    "$oid": "697d17024dc9576e8cf3b1be"
+  },
+  "created_at": 20260130214026,
+  "description_type": "Visual",
+  "description_text": "Thank you for watching and please subscribe for more videos like this.",
+  "duration": 3.02,
+  "end_time": 118.02,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-85980595-02dd-4bf4-977f-0c51b1c73d6f.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d17024dc9576e8cf3b1be",
+  "file_size_bytes": 24192,
+  "is_recorded": false,
+  "label": "audio 11",
+  "playback_type": "inline",
+  "start_time": 115,
+  "transcript": [],
+  "updated_at": 20260130214026,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+}]

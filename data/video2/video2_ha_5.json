@@ -1,0 +1,450 @@
+[{
+  "_id": {
+    "$oid": "697d1d364dc9576e8cf446e3"
+  },
+  "audio_description": {
+    "$oid": "697d1d354dc9576e8cf446d5"
+  },
+  "created_at": 20260130210558,
+  "description_type": "Visual",
+  "description_text": "Crispy vegetable fritters with ketchup on a white plate.",
+  "duration": 2.62,
+  "end_time": 3.62,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-86ab12be-8957-49b2-995d-90fc9c2ffc7d.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1d354dc9576e8cf446d5",
+  "file_size_bytes": 20928,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "inline",
+  "start_time": 1,
+  "transcript": [],
+  "updated_at": 20260130210558,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d364dc9576e8cf446e4"
+  },
+  "audio_description": {
+    "$oid": "697d1d354dc9576e8cf446d5"
+  },
+  "created_at": 20260130210558,
+  "description_type": "Visual",
+  "description_text": "There is a carrot, cabbage, two empty bowls, and a knife. A person peels a carrot with a peeler, placing slices and peel on a plate. The carrot is then sliced into rounds and julienned, with the julienned carrots placed into a bowl. ",
+  "duration": 11.04,
+  "end_time": 17.67,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-40c5941d-a966-4be8-b630-37930325975f.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1d354dc9576e8cf446d5",
+  "file_size_bytes": 88320,
+  "is_recorded": false,
+  "label": "scene 2",
+  "playback_type": "inline",
+  "start_time": 6.63,
+  "transcript": [],
+  "updated_at": 20260130210558,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d364dc9576e8cf446e5"
+  },
+  "audio_description": {
+    "$oid": "697d1d354dc9576e8cf446d5"
+  },
+  "created_at": 20260130210558,
+  "description_type": "Visual",
+  "description_text": "Bowls of flour, shredded cabbage, carrots, an egg, salt, and water on a table.",
+  "duration": 3.82,
+  "end_time": 46.29,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-15c35779-0d3b-48f8-a24d-e44b98ca1ca0.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1d354dc9576e8cf446d5",
+  "file_size_bytes": 30528,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 42.47,
+  "transcript": [],
+  "updated_at": 20260130210558,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d364dc9576e8cf446eb"
+  },
+  "audio_description": {
+    "$oid": "697d1d354dc9576e8cf446d5"
+  },
+  "created_at": 20260130210558,
+  "description_type": "Text on Screen",
+  "description_text": "Add 3/4 cup of cabbage",
+  "duration": 1.8,
+  "end_time": 75.27,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-b2dd2cac-7ab5-4324-a155-ba8cdd70d7d7.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1d354dc9576e8cf446d5",
+  "file_size_bytes": 14400,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 73.47,
+  "transcript": [],
+  "updated_at": 20260130210558,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d364dc9576e8cf446ec"
+  },
+  "audio_description": {
+    "$oid": "697d1d354dc9576e8cf446d5"
+  },
+  "created_at": 20260130210558,
+  "description_type": "Text on Screen",
+  "description_text": "Add 1/2 cup of carrot and 1/2 tablespoon of oil",
+  "duration": 2.98,
+  "end_time": 79.45,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-c3148a9a-522d-461f-8cb7-3e1f8223d7de.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1d354dc9576e8cf446d5",
+  "file_size_bytes": 23808,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 76.47,
+  "transcript": [],
+  "updated_at": 20260130210558,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d364dc9576e8cf446ee"
+  },
+  "audio_description": {
+    "$oid": "697d1d354dc9576e8cf446d5"
+  },
+  "created_at": 20260130210558,
+  "description_type": "Visual",
+  "description_text": "A bowl with a creamy mixture containing sliced vegetables and a frying pan with oil ",
+  "duration": 4.18,
+  "end_time": 92.15,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-964fb4d9-a178-46df-81a1-f71e24b69760.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1d354dc9576e8cf446d5",
+  "file_size_bytes": 33408,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "extended",
+  "start_time": 87.97,
+  "transcript": [],
+  "updated_at": 20260130210558,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d364dc9576e8cf446ef"
+  },
+  "audio_description": {
+    "$oid": "697d1d354dc9576e8cf446d5"
+  },
+  "created_at": 20260130210558,
+  "description_type": "Text on Screen",
+  "description_text": "Fry both side till golden brown",
+  "duration": 1.73,
+  "end_time": 90.7,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-97939960-517f-41f2-a2d8-6d902bb7285c.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1d354dc9576e8cf446d5",
+  "file_size_bytes": 13824,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 88.97,
+  "transcript": [],
+  "updated_at": 20260130210558,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d364dc9576e8cf446f1"
+  },
+  "audio_description": {
+    "$oid": "697d1d354dc9576e8cf446d5"
+  },
+  "created_at": 20260130210558,
+  "description_type": "Visual",
+  "description_text": "Vegetable mixture is placed into the hot oil in the frying pan.",
+  "duration": 3.19,
+  "end_time": 93.16,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-10b8957a-b47c-4a91-92aa-e7b5b802a3b4.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1d354dc9576e8cf446d5",
+  "file_size_bytes": 25536,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "extended",
+  "start_time": 89.97,
+  "transcript": [],
+  "updated_at": 20260130210558,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d364dc9576e8cf446f5"
+  },
+  "audio_description": {
+    "$oid": "697d1d354dc9576e8cf446d5"
+  },
+  "created_at": 20260130210558,
+  "description_type": "Visual",
+  "description_text": "The fritters turn golden brown in the oil as they're flipped to fry the other side, then removed and placed on a paper towel to drain.",
+  "duration": 5.81,
+  "end_time": 102.32000000000001,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-42648e63-ec12-484e-9dc4-7ec4defb8242.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1d354dc9576e8cf446d5",
+  "file_size_bytes": 46464,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "inline",
+  "start_time": 96.51,
+  "transcript": [],
+  "updated_at": 20260130210558,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d364dc9576e8cf446f6"
+  },
+  "audio_description": {
+    "$oid": "697d1d354dc9576e8cf446d5"
+  },
+  "created_at": 20260130210558,
+  "description_type": "Visual",
+  "description_text": "A white rectangular plate holds crispy, golden-brown vegetable fritters with a small dish of ketchup on the side.",
+  "duration": 5.3,
+  "end_time": 115.2,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-ab3d7b2e-c0f9-4dcd-8ec2-3775fc051dea.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1d354dc9576e8cf446d5",
+  "file_size_bytes": 42432,
+  "is_recorded": false,
+  "label": "scene 6",
+  "playback_type": "inline",
+  "start_time": 109.9,
+  "transcript": [],
+  "updated_at": 20260130210558,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d364dc9576e8cf446f7"
+  },
+  "audio_description": {
+    "$oid": "697d1d354dc9576e8cf446d5"
+  },
+  "created_at": 20260130210558,
+  "description_type": "Text on Screen",
+  "description_text": "Thank you for watching\nPlease subscribe for more videos",
+  "duration": 2.64,
+  "end_time": 118.27,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-e83ec50e-d76d-49fd-b0ee-7fefef39c03c.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1d354dc9576e8cf446d5",
+  "file_size_bytes": 21120,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 115.63,
+  "transcript": [],
+  "updated_at": 20260130210558,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d364dc9576e8cf446f8"
+  },
+  "audio_description": {
+    "$oid": "697d1d354dc9576e8cf446d5"
+  },
+  "created_at": 20260130210558,
+  "description_type": "Visual",
+  "description_text": "A plate of crispy vegetable fritters with a small dish of ketchup on the side.",
+  "duration": 3.72,
+  "end_time": 119.35,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-15479196-f1e8-41b5-ab87-69ade3c52cdb.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1d354dc9576e8cf446d5",
+  "file_size_bytes": 29760,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 115.63,
+  "transcript": [],
+  "updated_at": 20260130210558,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1dbc4dc9576e8cf452e4"
+  },
+  "audio_description": {
+    "$oid": "697d1d354dc9576e8cf446d5"
+  },
+  "created_at": 20260130210812,
+  "description_type": "Visual",
+  "description_text": "Next, a cabbage head is cut in half to reveal its interior, then sliced into thin strips. The sliced cabbage is added to another bowl.",
+  "duration": 6.67,
+  "end_time": 31.69,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-13dc447c-11bd-44f5-8809-6ba0f0448def.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1d354dc9576e8cf446d5",
+  "file_size_bytes": 53376,
+  "is_recorded": false,
+  "label": "S2",
+  "playback_type": "inline",
+  "start_time": 25.02,
+  "transcript": [],
+  "updated_at": 20260130210812,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1e9d4dc9576e8cf464bb"
+  },
+  "audio_description": {
+    "$oid": "697d1d354dc9576e8cf446d5"
+  },
+  "created_at": 20260130211157,
+  "description_type": "Visual",
+  "description_text": "Add 3/4 cup of flour, 1/2 tsp baking, 1 tsp salt, 1 egg yolk, 3/4 cup of water, which should be added gradually",
+  "duration": 6.94,
+  "end_time": 55.01,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b1cf1712-605b-4311-b226-9598f93f1f5e.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1d354dc9576e8cf446d5",
+  "file_size_bytes": 55488,
+  "is_recorded": false,
+  "label": "S3",
+  "playback_type": "inline",
+  "start_time": 48.07,
+  "transcript": [],
+  "updated_at": 20260130211157,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d204c4dc9576e8cf488a1"
+  },
+  "audio_description": {
+    "$oid": "697d1d354dc9576e8cf446d5"
+  },
+  "created_at": 20260130211908,
+  "description_type": "Visual",
+  "description_text": "Mix the ingredients well ",
+  "duration": 1.46,
+  "end_time": 59.47,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e8a58812-ef87-4211-a69f-804d4e3bed1d.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1d354dc9576e8cf446d5",
+  "file_size_bytes": 11712,
+  "is_recorded": false,
+  "label": "S1",
+  "playback_type": "inline",
+  "start_time": 58.01,
+  "transcript": [],
+  "updated_at": 20260130211908,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+}]

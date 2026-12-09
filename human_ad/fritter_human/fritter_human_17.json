@@ -1,0 +1,300 @@
+[{
+  "_id": {
+    "$oid": "698523644dc9576e8cf6513f"
+  },
+  "audio_description": {
+    "$oid": "698520334dc9576e8cf65070"
+  },
+  "created_at": 20260205231028,
+  "description_type": "Visual",
+  "description_text": "A plate is full of cabbage and carrot fritters with a side of ketchup. ",
+  "duration": 3.36,
+  "end_time": 3.43,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-21384661-4309-4791-8e84-b3d4a5165e88.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/698520334dc9576e8cf65070",
+  "file_size_bytes": 26880,
+  "is_recorded": false,
+  "label": "plate",
+  "playback_type": "inline",
+  "start_time": 0.07,
+  "transcript": [],
+  "updated_at": 20260205231028,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698523804dc9576e8cf65151"
+  },
+  "audio_description": {
+    "$oid": "698520334dc9576e8cf65070"
+  },
+  "created_at": 20260205231056,
+  "description_type": "Visual",
+  "description_text": "We see a cutting board, cabbage, carrot, 2 small bowls, a place and a peeler. The carrot is peeled, the skin is dumped onto the plate.",
+  "duration": 5.88,
+  "end_time": 12.88,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a268838c-3f06-4c3e-b3bf-7d195575020c.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/698520334dc9576e8cf65070",
+  "file_size_bytes": 47040,
+  "is_recorded": false,
+  "label": "cutting board",
+  "playback_type": "inline",
+  "start_time": 7,
+  "transcript": [],
+  "updated_at": 20260205231056,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698523a34dc9576e8cf65177"
+  },
+  "audio_description": {
+    "$oid": "698520334dc9576e8cf65070"
+  },
+  "created_at": 20260205231131,
+  "description_type": "Visual",
+  "description_text": "The carrot is then cut into thin strips about an inch long and placed in the bowl.",
+  "duration": 3.77,
+  "end_time": 16.81,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6d2d44a6-5bb2-414e-8361-975417ea2cde.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/698520334dc9576e8cf65070",
+  "file_size_bytes": 30144,
+  "is_recorded": false,
+  "label": "carrot",
+  "playback_type": "inline",
+  "start_time": 13.04,
+  "transcript": [],
+  "updated_at": 20260205231131,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698523d34dc9576e8cf6519d"
+  },
+  "audio_description": {
+    "$oid": "698520334dc9576e8cf65070"
+  },
+  "created_at": 20260205231219,
+  "description_type": "Visual",
+  "description_text": "The cabbage is cut in half and similarly cut. ",
+  "duration": 2.42,
+  "end_time": 27.46,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-0dbc6c79-ffa7-4020-8842-54d112efc5d5.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/698520334dc9576e8cf65070",
+  "file_size_bytes": 19392,
+  "is_recorded": false,
+  "label": "cabbage",
+  "playback_type": "inline",
+  "start_time": 25.04,
+  "transcript": [],
+  "updated_at": 20260205231219,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698524054dc9576e8cf651af"
+  },
+  "audio_description": {
+    "$oid": "698520334dc9576e8cf65070"
+  },
+  "created_at": 20260205231309,
+  "description_type": "Visual",
+  "description_text": "The two bowls full of carrot and cabbage are taken. Now we see a bowl with 3/4 cups  of flour, water, an egg, and a few other small cups with ingredients.",
+  "duration": 7.87,
+  "end_time": 49.96,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-da1aa052-09d6-40ba-82f0-7973dc2b14fe.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/698520334dc9576e8cf65070",
+  "file_size_bytes": 62976,
+  "is_recorded": false,
+  "label": "preparation",
+  "playback_type": "inline",
+  "start_time": 42.09,
+  "transcript": [],
+  "updated_at": 20260205231309,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6985242b4dc9576e8cf651c9"
+  },
+  "audio_description": {
+    "$oid": "698520334dc9576e8cf65070"
+  },
+  "created_at": 20260205231347,
+  "description_type": "Visual",
+  "description_text": "The flour is put into a large bowl. Along with half a teaspoon of baking powder, 1 teaspoon of salt, 1 egg, and three quarters cup of water which is gradually added as the ingredients are stirred together.",
+  "duration": 10.27,
+  "end_time": 60.28,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-32bc4ac8-b665-4249-830b-780d1456ecd0.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/698520334dc9576e8cf65070",
+  "file_size_bytes": 82176,
+  "is_recorded": false,
+  "label": "ingredients",
+  "playback_type": "inline",
+  "start_time": 50.01,
+  "transcript": [],
+  "updated_at": 20260205231347,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6985246f4dc9576e8cf651e5"
+  },
+  "audio_description": {
+    "$oid": "698520334dc9576e8cf65070"
+  },
+  "created_at": 20260205231455,
+  "description_type": "Visual",
+  "description_text": "Once the batter is formed, the three quarter cups of cabbage is added, along with the half cup of carrot.",
+  "duration": 4.94,
+  "end_time": 76.97,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8ede7b8c-d84a-4f6e-8a29-f49c10e8390a.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/698520334dc9576e8cf65070",
+  "file_size_bytes": 39552,
+  "is_recorded": false,
+  "label": "cabbage and carrot",
+  "playback_type": "inline",
+  "start_time": 72.03,
+  "transcript": [],
+  "updated_at": 20260205231455,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698524954dc9576e8cf65201"
+  },
+  "audio_description": {
+    "$oid": "698520334dc9576e8cf65070"
+  },
+  "created_at": 20260205231533,
+  "description_type": "Visual",
+  "description_text": "Half a teaspoon of oil is added and everything is stirred. ",
+  "duration": 2.95,
+  "end_time": 81.01,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-9b4d0db7-803a-4149-8b35-2dcb232d7fb8.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/698520334dc9576e8cf65070",
+  "file_size_bytes": 23616,
+  "is_recorded": false,
+  "label": "oil",
+  "playback_type": "inline",
+  "start_time": 78.06,
+  "transcript": [],
+  "updated_at": 20260205231533,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698524b44dc9576e8cf6521e"
+  },
+  "audio_description": {
+    "$oid": "698520334dc9576e8cf65070"
+  },
+  "created_at": 20260205231604,
+  "description_type": "Visual",
+  "description_text": "The mixture is fried in parts in a pot full of boiling oil. The pieces are flipped until golden browned on both sides.",
+  "duration": 5.35,
+  "end_time": 93.42,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e9867018-d903-4279-9cfd-0fde8f677d41.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/698520334dc9576e8cf65070",
+  "file_size_bytes": 42816,
+  "is_recorded": false,
+  "label": "fry",
+  "playback_type": "inline",
+  "start_time": 88.07,
+  "transcript": [],
+  "updated_at": 20260205231604,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698524dc4dc9576e8cf6522e"
+  },
+  "audio_description": {
+    "$oid": "698520334dc9576e8cf65070"
+  },
+  "created_at": 20260205231644,
+  "description_type": "Visual",
+  "description_text": "We see the same image as in the beginning of all the fritters on the plate with ketchup on the side.",
+  "duration": 4.75,
+  "end_time": 114.78,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-54c317ee-5743-417b-b8b3-f72e811e4fca.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/698520334dc9576e8cf65070",
+  "file_size_bytes": 38016,
+  "is_recorded": false,
+  "label": "final",
+  "playback_type": "inline",
+  "start_time": 110.03,
+  "transcript": [],
+  "updated_at": 20260205231644,
+  "user": {
+    "$oid": "697d03bb4dc9576e8cf1bf6d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+}]

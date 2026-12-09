@@ -1,0 +1,120 @@
+[{
+  "_id": {
+    "$oid": "697cfdf54dc9576e8cf122c2"
+  },
+  "audio_description": {
+    "$oid": "697cfdf54dc9576e8cf1229d"
+  },
+  "created_at": 20260130185237,
+  "description_type": "Visual",
+  "description_text": "A neuron illustration shows yellow dendrites branching from an orange soma, which is circle shape, with a blue axon wrapped on yellow dendrites and ending in purple terminals.",
+  "duration": 8.35,
+  "end_time": 37.36,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-125f3c61-ff2b-434b-bd3d-102ea7cf04fb.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfdf54dc9576e8cf1229d",
+  "file_size_bytes": 66816,
+  "is_recorded": false,
+  "label": "scene 12",
+  "playback_type": "extended",
+  "start_time": 29.014,
+  "transcript": [],
+  "updated_at": 20260130185237,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfdf54dc9576e8cf122cb"
+  },
+  "audio_description": {
+    "$oid": "697cfdf54dc9576e8cf1229d"
+  },
+  "created_at": 20260130185237,
+  "description_type": "Visual",
+  "description_text": "'NUCLEUS' is penned inside the soma.",
+  "duration": 1.94,
+  "end_time": 55.699999999999996,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6e6affea-d9c1-4768-be91-a6ab56fbd097.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfdf54dc9576e8cf1229d",
+  "file_size_bytes": 15552,
+  "is_recorded": false,
+  "label": "scene 14",
+  "playback_type": "extended",
+  "start_time": 53.76,
+  "transcript": [],
+  "updated_at": 20260130185237,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfdf54dc9576e8cf122dd"
+  },
+  "audio_description": {
+    "$oid": "697cfdf54dc9576e8cf1229d"
+  },
+  "created_at": 20260130185237,
+  "description_type": "Visual",
+  "description_text": "AXON is the blue part",
+  "duration": 1.27,
+  "end_time": 76.51,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-139897be-81e1-4f23-a196-701028de597e.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfdf54dc9576e8cf1229d",
+  "file_size_bytes": 10176,
+  "is_recorded": false,
+  "label": "scene 17",
+  "playback_type": "extended",
+  "start_time": 75.24,
+  "transcript": [],
+  "updated_at": 20260130185237,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d06dc4dc9576e8cf21c6d"
+  },
+  "audio_description": {
+    "$oid": "697cfdf54dc9576e8cf1229d"
+  },
+  "created_at": 20260130193036,
+  "description_type": "Visual",
+  "description_text": "Axon terminals is the part before purple terminals.",
+  "duration": 2.78,
+  "end_time": 90.81,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-080e083f-ae5f-45c3-a20c-ae21f6c6287b.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfdf54dc9576e8cf1229d",
+  "file_size_bytes": 22272,
+  "is_recorded": false,
+  "label": "Axon terminals",
+  "playback_type": "extended",
+  "start_time": 88.03,
+  "transcript": [],
+  "updated_at": 20260130193036,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+}]

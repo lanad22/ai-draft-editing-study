@@ -1,0 +1,180 @@
+[{
+  "_id": {
+    "$oid": "697d048a4dc9576e8cf1da08"
+  },
+  "audio_description": {
+    "$oid": "697d041d4dc9576e8cf1cde8"
+  },
+  "created_at": 20260130192042,
+  "description_type": "Text on Screen",
+  "description_text": "Potato Balls",
+  "duration": 1.01,
+  "end_time": 7.11,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-fc872136-5154-4cff-a5ec-88914bb806d7.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d041d4dc9576e8cf1cde8",
+  "file_size_bytes": 8064,
+  "is_recorded": false,
+  "label": "Potato Balls",
+  "playback_type": "inline",
+  "start_time": 6.1,
+  "transcript": [],
+  "updated_at": 20260130192042,
+  "user": {
+    "$oid": "697cfb7e4dc9576e8cf104b0"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d05c34dc9576e8cf1f674"
+  },
+  "audio_description": {
+    "$oid": "697d041d4dc9576e8cf1cde8"
+  },
+  "created_at": 20260130192555,
+  "description_type": "Visual",
+  "description_text": "In a pot, water is added and it is boiling on the stove. whole 2 Potato is added in the pot and it is boiled for 30 mins. Also check with knife if its cooked. It should feel soft",
+  "duration": 9.14,
+  "end_time": 29.24,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-5c1d414e-c486-473b-a879-452cd5626a54.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d041d4dc9576e8cf1cde8",
+  "file_size_bytes": 73152,
+  "is_recorded": false,
+  "label": "Boiling Potato",
+  "playback_type": "inline",
+  "start_time": 20.1,
+  "transcript": [],
+  "updated_at": 20260130192555,
+  "user": {
+    "$oid": "697cfb7e4dc9576e8cf104b0"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d06134dc9576e8cf20315"
+  },
+  "audio_description": {
+    "$oid": "697d041d4dc9576e8cf1cde8"
+  },
+  "created_at": 20260130192715,
+  "description_type": "Visual",
+  "description_text": "The utensils having multiple holes is used to drain the remaining water from potato.",
+  "duration": 4.39,
+  "end_time": 33.47,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-dca7e3da-6b0a-457d-b0cd-3d98e2dd25e6.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d041d4dc9576e8cf1cde8",
+  "file_size_bytes": 35136,
+  "is_recorded": false,
+  "label": "Drain potato",
+  "playback_type": "extended",
+  "start_time": 29.08,
+  "transcript": [],
+  "updated_at": 20260130192715,
+  "user": {
+    "$oid": "697cfb7e4dc9576e8cf104b0"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d07184dc9576e8cf224dc"
+  },
+  "audio_description": {
+    "$oid": "697d041d4dc9576e8cf1cde8"
+  },
+  "created_at": 20260130193136,
+  "description_type": "Visual",
+  "description_text": "In the white ceramic bowl, peeled and chopped potato are placed. add softened butter along with pinch of salt and some black pepper. It is now smashed and mixed with the help of fork until it has soft texture. After that, add two egg yolks and smash again. Cover and let cool at least 2 hours in refrigerator",
+  "duration": 14.42,
+  "end_time": 82.46,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-1324877c-7f87-44a1-bbdb-fc441d5f56a5.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d041d4dc9576e8cf1cde8",
+  "file_size_bytes": 115392,
+  "is_recorded": false,
+  "label": "Peeled and chopped potato",
+  "playback_type": "inline",
+  "start_time": 68.04,
+  "transcript": [],
+  "updated_at": 20260130193136,
+  "user": {
+    "$oid": "697cfb7e4dc9576e8cf104b0"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d07f14dc9576e8cf2437a"
+  },
+  "audio_description": {
+    "$oid": "697d041d4dc9576e8cf1cde8"
+  },
+  "created_at": 20260130193513,
+  "description_type": "Visual",
+  "description_text": "3 ceramic bowls, containing potato mixture, some flour and egg yolk. take a teaspoon of dough and shape it like a ball, cover it with flour and then dip it in the yolk and then in the bread crumbs and keep it aside on the plate",
+  "duration": 10.8,
+  "end_time": 119.88,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-caef8926-6605-4242-9b9b-8b767262a8a0.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d041d4dc9576e8cf1cde8",
+  "file_size_bytes": 86400,
+  "is_recorded": false,
+  "label": "Potato bites",
+  "playback_type": "inline",
+  "start_time": 109.08,
+  "transcript": [],
+  "updated_at": 20260130193513,
+  "user": {
+    "$oid": "697cfb7e4dc9576e8cf104b0"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d08a94dc9576e8cf2545e"
+  },
+  "audio_description": {
+    "$oid": "697d041d4dc9576e8cf1cde8"
+  },
+  "created_at": 20260130193817,
+  "description_type": "Visual",
+  "description_text": "In a blue pan, oil is added and it is on the stove which is on. One potato ball is added in the hot oil and it is deep fried until its golden brown. It is removed from the pan and kept it on the tissue to remove excess oil. It is now plated and one potato ball it splitted into half.",
+  "duration": 14.16,
+  "end_time": 148.21,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-603758d6-2109-4484-8db4-b4d61f2803e5.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d041d4dc9576e8cf1cde8",
+  "file_size_bytes": 113280,
+  "is_recorded": false,
+  "label": "deep frying potato bites",
+  "playback_type": "inline",
+  "start_time": 134.05,
+  "transcript": [],
+  "updated_at": 20260130193817,
+  "user": {
+    "$oid": "697cfb7e4dc9576e8cf104b0"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+}]

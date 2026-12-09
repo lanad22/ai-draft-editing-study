@@ -1,0 +1,360 @@
+[{
+  "_id": {
+    "$oid": "697cfbdc4dc9576e8cf106c4"
+  },
+  "audio_description": {
+    "$oid": "697cfbdc4dc9576e8cf106c0"
+  },
+  "created_at": 20260130184340,
+  "description_type": "Visual",
+  "description_text": "The outline of a human head in profile with the brain side is drawn on a whiteboard.",
+  "duration": 3.89,
+  "end_time": 13.07,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-cb8b4cb1-283d-4263-8d79-1f79e08db33a.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfbdc4dc9576e8cf106c0",
+  "file_size_bytes": 31104,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "extended",
+  "start_time": 9.18,
+  "transcript": [],
+  "updated_at": 20260130184340,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfbdc4dc9576e8cf106c5"
+  },
+  "audio_description": {
+    "$oid": "697cfbdc4dc9576e8cf106c0"
+  },
+  "created_at": 20260130184340,
+  "description_type": "Visual",
+  "description_text": "More details are added to the brain outline, sketching different brain regions inside the head profile.",
+  "duration": 4.82,
+  "end_time": 15.5,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-454e0ec6-cce3-4c84-892a-8fb7f974ad5d.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfbdc4dc9576e8cf106c0",
+  "file_size_bytes": 38592,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "extended",
+  "start_time": 10.68,
+  "transcript": [],
+  "updated_at": 20260130184340,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfbdc4dc9576e8cf106c6"
+  },
+  "audio_description": {
+    "$oid": "697cfbdc4dc9576e8cf106c0"
+  },
+  "created_at": 20260130184340,
+  "description_type": "Visual",
+  "description_text": "A neuron is drawn. In the center is a bright yellow irregular body. Inside it is a smaller orange circle. Thin, uneven branches spread outward in all directions. A long narrow extension connected to the body runs horizontally to the right, wrapped with alternating blue sections. At its far end, the extension splits into small branches, each tipped with tiny red rounded shapes.",
+  "duration": 18.62,
+  "end_time": 39,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-bcfa8d9e-509e-496d-8583-3ad6b68778f4.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfbdc4dc9576e8cf106c0",
+  "file_size_bytes": 148992,
+  "is_recorded": false,
+  "label": "scene 10",
+  "playback_type": "extended",
+  "start_time": 20.38,
+  "transcript": [],
+  "updated_at": 20260130184340,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfbdc4dc9576e8cf106c7"
+  },
+  "audio_description": {
+    "$oid": "697cfbdc4dc9576e8cf106c0"
+  },
+  "created_at": 20260130184340,
+  "description_type": "Visual",
+  "description_text": "On the previous diagram of neuron, there  are  branching dendrites extending from the left side. An arrow points from the word 'dendrites' to the branches.",
+  "duration": 6.98,
+  "end_time": 41.14,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-acc5f73a-8eb8-4b2c-96ec-39f598d85233.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfbdc4dc9576e8cf106c0",
+  "file_size_bytes": 55872,
+  "is_recorded": false,
+  "label": "scene 12",
+  "playback_type": "extended",
+  "start_time": 34.16,
+  "transcript": [],
+  "updated_at": 20260130184340,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfbdc4dc9576e8cf106c8"
+  },
+  "audio_description": {
+    "$oid": "697cfbdc4dc9576e8cf106c0"
+  },
+  "created_at": 20260130184340,
+  "description_type": "Visual",
+  "description_text": "A circle is drawn around the center of the yellow body of the neuron. Arrow points to it and write 'SOMA' or 'CELL BODY'",
+  "duration": 6.05,
+  "end_time": 58.21,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8af662ac-71a2-44b8-aa0e-06acc5d794b1.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfbdc4dc9576e8cf106c0",
+  "file_size_bytes": 48384,
+  "is_recorded": false,
+  "label": "scene 13",
+  "playback_type": "extended",
+  "start_time": 52.16,
+  "transcript": [],
+  "updated_at": 20260130184340,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfbdc4dc9576e8cf106c9"
+  },
+  "audio_description": {
+    "$oid": "697cfbdc4dc9576e8cf106c0"
+  },
+  "created_at": 20260130184340,
+  "description_type": "Visual",
+  "description_text": "Inside the soma, label the inner smaller orange circle 'NUCLEUS'",
+  "duration": 3.62,
+  "end_time": 60.98,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-bdacaee0-d888-429b-8d39-031a899ecc2d.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfbdc4dc9576e8cf106c0",
+  "file_size_bytes": 28992,
+  "is_recorded": false,
+  "label": "scene 14",
+  "playback_type": "extended",
+  "start_time": 57.36,
+  "transcript": [],
+  "updated_at": 20260130184340,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfbdc4dc9576e8cf106ca"
+  },
+  "audio_description": {
+    "$oid": "697cfbdc4dc9576e8cf106c0"
+  },
+  "created_at": 20260130184340,
+  "description_type": "Visual",
+  "description_text": "An arrow is pointed where the long extension begins, right at the edge of the yellow center and writes 'AXON HILLOCK'.",
+  "duration": 5.54,
+  "end_time": 68.82000000000001,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8f6c8c6b-5f7c-4e44-837e-082361e5d7bf.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfbdc4dc9576e8cf106c0",
+  "file_size_bytes": 44352,
+  "is_recorded": false,
+  "label": "scene 15",
+  "playback_type": "extended",
+  "start_time": 63.28,
+  "transcript": [],
+  "updated_at": 20260130184340,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfbdc4dc9576e8cf106cb"
+  },
+  "audio_description": {
+    "$oid": "697cfbdc4dc9576e8cf106c0"
+  },
+  "created_at": 20260130184340,
+  "description_type": "Visual",
+  "description_text": "The word 'AXON' is pointing to the long extension wrapped with blue section on the right hand of the yellow center.",
+  "duration": 5.18,
+  "end_time": 75.82,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-86619cc3-200f-4318-ad8b-e9ebd2c4b841.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfbdc4dc9576e8cf106c0",
+  "file_size_bytes": 41472,
+  "is_recorded": false,
+  "label": "scene 16",
+  "playback_type": "extended",
+  "start_time": 70.64,
+  "transcript": [],
+  "updated_at": 20260130184340,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfbdc4dc9576e8cf106cc"
+  },
+  "audio_description": {
+    "$oid": "697cfbdc4dc9576e8cf106c0"
+  },
+  "created_at": 20260130184340,
+  "description_type": "Visual",
+  "description_text": "The blue segments around the extension is circled and label 'MYELIN.'",
+  "duration": 3.48,
+  "end_time": 81.72,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-c4a3afdc-bef1-4257-a089-e2266370bdb9.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfbdc4dc9576e8cf106c0",
+  "file_size_bytes": 27840,
+  "is_recorded": false,
+  "label": "scene 17",
+  "playback_type": "extended",
+  "start_time": 78.24,
+  "transcript": [],
+  "updated_at": 20260130184340,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfbdc4dc9576e8cf106cd"
+  },
+  "audio_description": {
+    "$oid": "697cfbdc4dc9576e8cf106c0"
+  },
+  "created_at": 20260130184340,
+  "description_type": "Visual",
+  "description_text": "An arrow points to the small branching ends at the far right of the neuron, labeling them as the axon terminals.",
+  "duration": 5.42,
+  "end_time": 93.62,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-ef75fef0-5c43-42b3-9d10-93559b9fbdb5.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfbdc4dc9576e8cf106c0",
+  "file_size_bytes": 43392,
+  "is_recorded": false,
+  "label": "scene 18",
+  "playback_type": "extended",
+  "start_time": 88.2,
+  "transcript": [],
+  "updated_at": 20260130184340,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfbdc4dc9576e8cf106ce"
+  },
+  "audio_description": {
+    "$oid": "697cfbdc4dc9576e8cf106c0"
+  },
+  "created_at": 20260130184340,
+  "description_type": "Visual",
+  "description_text": "At the far right, a circle is drawn around the small purple shape cluster at the end part of the axon terminatls that represent the dendrites of another neuron.",
+  "duration": 7.82,
+  "end_time": 104.02,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-24f3c38f-5cdd-4c5d-a42f-a2106ab8975e.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfbdc4dc9576e8cf106c0",
+  "file_size_bytes": 62592,
+  "is_recorded": false,
+  "label": "scene 19",
+  "playback_type": "extended",
+  "start_time": 96.2,
+  "transcript": [],
+  "updated_at": 20260130184340,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfbdc4dc9576e8cf106cf"
+  },
+  "audio_description": {
+    "$oid": "697cfbdc4dc9576e8cf106c0"
+  },
+  "created_at": 20260130184340,
+  "description_type": "Visual",
+  "description_text": "The diagram visually indicates a left-to-right flow through the neuron, starting at the branching structures on the left, passing through the central round shape, continuing along the long extension, and ending at the branching tips on the right.",
+  "duration": 11.35,
+  "end_time": 115.27,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-fb81501f-ba76-43bc-bb67-32c4e1f0bbf0.mp3",
+  "file_path": "./audio/6qS83wD29PY/697cfbdc4dc9576e8cf106c0",
+  "file_size_bytes": 90816,
+  "is_recorded": false,
+  "label": "scene 19",
+  "playback_type": "extended",
+  "start_time": 103.92,
+  "transcript": [],
+  "updated_at": 20260130184340,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,450 @@
+[{
+  "_id": {
+    "$oid": "697d1ad44dc9576e8cf40b56"
+  },
+  "audio_description": {
+    "$oid": "697d1aa34dc9576e8cf40687"
+  },
+  "created_at": 20260130205548,
+  "description_type": "Visual",
+  "description_text": "The picture of Crispy Cabbage and Carrot Fritters with ketchup aside",
+  "duration": 3.38,
+  "end_time": 3.38,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e99295b8-0402-433c-8406-5b64f3caf95e.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1aa34dc9576e8cf40687",
+  "file_size_bytes": 27072,
+  "is_recorded": false,
+  "label": "Crispy Cabbage and Carrot Fritters",
+  "playback_type": "inline",
+  "start_time": 0,
+  "transcript": [],
+  "updated_at": 20260130205548,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1b434dc9576e8cf418a8"
+  },
+  "audio_description": {
+    "$oid": "697d1aa34dc9576e8cf40687"
+  },
+  "created_at": 20260130205739,
+  "description_type": "Visual",
+  "description_text": "Cut the head of carrots and then peal the skin off.",
+  "duration": 2.28,
+  "end_time": 8.28,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-c08b63e2-d6bf-4995-a078-9bbac5d8b505.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1aa34dc9576e8cf40687",
+  "file_size_bytes": 18240,
+  "is_recorded": false,
+  "label": "deal carrots",
+  "playback_type": "inline",
+  "start_time": 6.003,
+  "transcript": [],
+  "updated_at": 20260130205739,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1bb84dc9576e8cf424e5"
+  },
+  "audio_description": {
+    "$oid": "697d1aa34dc9576e8cf40687"
+  },
+  "created_at": 20260130205936,
+  "description_type": "Visual",
+  "description_text": "Slice the one third of carrot into pieces at a 45-degree angle.",
+  "duration": 3.72,
+  "end_time": 15.72,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-5f65c661-dfec-411b-9d04-197baf711a93.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1aa34dc9576e8cf40687",
+  "file_size_bytes": 29760,
+  "is_recorded": false,
+  "label": "Slice the carrot into pieces at a 45-degree angle.",
+  "playback_type": "inline",
+  "start_time": 12,
+  "transcript": [],
+  "updated_at": 20260130205936,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1be94dc9576e8cf42ad1"
+  },
+  "audio_description": {
+    "$oid": "697d1aa34dc9576e8cf40687"
+  },
+  "created_at": 20260130210025,
+  "description_type": "Visual",
+  "description_text": "Then cut the slices into strips.",
+  "duration": 1.73,
+  "end_time": 19.77,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-128d3247-d81f-47a9-9ded-3dc8128d2c75.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1aa34dc9576e8cf40687",
+  "file_size_bytes": 13824,
+  "is_recorded": false,
+  "label": "Then cut the slices into strips.",
+  "playback_type": "inline",
+  "start_time": 18.04,
+  "transcript": [],
+  "updated_at": 20260130210025,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1c184dc9576e8cf4319e"
+  },
+  "audio_description": {
+    "$oid": "697d1aa34dc9576e8cf40687"
+  },
+  "created_at": 20260130210112,
+  "description_type": "Visual",
+  "description_text": "Cut the cabbage in half and slice a quarter of the cabbage into thin shreds.",
+  "duration": 3.55,
+  "end_time": 29.56,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b2eff0a3-e582-4c04-b402-e61bf983e5e4.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1aa34dc9576e8cf40687",
+  "file_size_bytes": 28416,
+  "is_recorded": false,
+  "label": "Cut the cabbage in half.",
+  "playback_type": "inline",
+  "start_time": 26.01,
+  "transcript": [],
+  "updated_at": 20260130210112,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1d034dc9576e8cf442cb"
+  },
+  "audio_description": {
+    "$oid": "697d1aa34dc9576e8cf40687"
+  },
+  "created_at": 20260130210507,
+  "description_type": "Visual",
+  "description_text": "Put three quarters of cups of flower, half tea spoon of  baking powder, one tea spoon of  salt and one egg into a bowl, and mix them together.",
+  "duration": 6.58,
+  "end_time": 50.59,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8d9eef7b-fb24-4a79-8ad7-9a1f0ae4203f.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1aa34dc9576e8cf40687",
+  "file_size_bytes": 52608,
+  "is_recorded": false,
+  "label": "Put three quarters of cups of flower and half tea spoon of  baking powder into a bowl.",
+  "playback_type": "inline",
+  "start_time": 44.009,
+  "transcript": [],
+  "updated_at": 20260130210507,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1f114dc9576e8cf46fb0"
+  },
+  "audio_description": {
+    "$oid": "697d1aa34dc9576e8cf40687"
+  },
+  "created_at": 20260130211353,
+  "description_type": "Visual",
+  "description_text": "Add three quarter of cup of water gradually, and mix it simultaneously.",
+  "duration": 4.1,
+  "end_time": 59.14,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f6507be8-6936-46f3-b639-99ea4b6d519b.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1aa34dc9576e8cf40687",
+  "file_size_bytes": 32832,
+  "is_recorded": false,
+  "label": "Add three quarter of cup of water gradually, and mix it simultaneously.",
+  "playback_type": "inline",
+  "start_time": 55.04,
+  "transcript": [],
+  "updated_at": 20260130211353,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1f4e4dc9576e8cf4765f"
+  },
+  "audio_description": {
+    "$oid": "697d1aa34dc9576e8cf40687"
+  },
+  "created_at": 20260130211454,
+  "description_type": "Visual",
+  "description_text": "Mix until it becomes a paste.",
+  "duration": 1.66,
+  "end_time": 63.71,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f9928704-2394-4caf-b9ff-36ea421b7608.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1aa34dc9576e8cf40687",
+  "file_size_bytes": 13248,
+  "is_recorded": false,
+  "label": "Mix until it becomes a paste.",
+  "playback_type": "inline",
+  "start_time": 62.05,
+  "transcript": [],
+  "updated_at": 20260130211454,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1f934dc9576e8cf47b57"
+  },
+  "audio_description": {
+    "$oid": "697d1aa34dc9576e8cf40687"
+  },
+  "created_at": 20260130211603,
+  "description_type": "Visual",
+  "description_text": "Add the half of shreds cabbage and striped carrots into the paste and stir it.",
+  "duration": 3.36,
+  "end_time": 75.38,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-c3d6609f-8d43-48a5-ba10-c21f3dc48a70.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1aa34dc9576e8cf40687",
+  "file_size_bytes": 26880,
+  "is_recorded": false,
+  "label": "Add the sliced cabbage into the paste",
+  "playback_type": "inline",
+  "start_time": 72.02,
+  "transcript": [],
+  "updated_at": 20260130211603,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1fcb4dc9576e8cf48028"
+  },
+  "audio_description": {
+    "$oid": "697d1aa34dc9576e8cf40687"
+  },
+  "created_at": 20260130211659,
+  "description_type": "Visual",
+  "description_text": "Add half table spoon of oil into the paste.",
+  "duration": 2.21,
+  "end_time": 81.24,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-5d3e24e2-5a36-4d8e-9c2c-285184c0612b.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1aa34dc9576e8cf40687",
+  "file_size_bytes": 17664,
+  "is_recorded": false,
+  "label": "Add half table spoon of oil into the paste.",
+  "playback_type": "inline",
+  "start_time": 79.03,
+  "transcript": [],
+  "updated_at": 20260130211659,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d20eb4dc9576e8cf49328"
+  },
+  "audio_description": {
+    "$oid": "697d1aa34dc9576e8cf40687"
+  },
+  "created_at": 20260130212147,
+  "description_type": "Visual",
+  "description_text": "Take a spoon and scope same paste and deep fry it for both side until golden brown.",
+  "duration": 3.77,
+  "end_time": 92.77,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-1e17e7f2-0e87-4993-8ffb-c5ac3d4d867c.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1aa34dc9576e8cf40687",
+  "file_size_bytes": 30144,
+  "is_recorded": false,
+  "label": "fry",
+  "playback_type": "inline",
+  "start_time": 89.001,
+  "transcript": [],
+  "updated_at": 20260130212147,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d21254dc9576e8cf49a28"
+  },
+  "audio_description": {
+    "$oid": "697d1aa34dc9576e8cf40687"
+  },
+  "created_at": 20260130212245,
+  "description_type": "Visual",
+  "description_text": "Fry two of them simultaneously. Use chopsticks to flip the side.",
+  "duration": 3.29,
+  "end_time": 97.3,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e7378c12-5693-4a5f-b4a1-df2d2d7d06f1.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1aa34dc9576e8cf40687",
+  "file_size_bytes": 26304,
+  "is_recorded": false,
+  "label": "Fry two of them simultaneously.",
+  "playback_type": "inline",
+  "start_time": 94.01,
+  "transcript": [],
+  "updated_at": 20260130212245,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d21814dc9576e8cf49f2d"
+  },
+  "audio_description": {
+    "$oid": "697d1aa34dc9576e8cf40687"
+  },
+  "created_at": 20260130212417,
+  "description_type": "Visual",
+  "description_text": "Use chopsticks to take it out from the pan and drain it on the paper towel. ",
+  "duration": 3.43,
+  "end_time": 107.43,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-0d2ac8ab-b511-42a5-901b-a13ef301c8d0.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1aa34dc9576e8cf40687",
+  "file_size_bytes": 27456,
+  "is_recorded": false,
+  "label": "Scope the golden fritters out and drain it on the paper towel. ",
+  "playback_type": "inline",
+  "start_time": 104.00399999999999,
+  "transcript": [],
+  "updated_at": 20260130212417,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d21b34dc9576e8cf4a51f"
+  },
+  "audio_description": {
+    "$oid": "697d1aa34dc9576e8cf40687"
+  },
+  "created_at": 20260130212507,
+  "description_type": "Visual",
+  "description_text": "Thank you for watching. Please subscribe for more videos.",
+  "duration": 2.54,
+  "end_time": 118.57,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-ecf2050e-1421-49fe-a8d2-69565ab0fc37.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1aa34dc9576e8cf40687",
+  "file_size_bytes": 20352,
+  "is_recorded": false,
+  "label": "Thank you for watching. Please subscribe for more videos.",
+  "playback_type": "inline",
+  "start_time": 116.03,
+  "transcript": [],
+  "updated_at": 20260130212507,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d22f84dc9576e8cf4b7dc"
+  },
+  "audio_description": {
+    "$oid": "697d1aa34dc9576e8cf40687"
+  },
+  "created_at": 20260130213032,
+  "description_type": "Visual",
+  "description_text": "Showing of the result of Crispy Cabbage and Carrot Fritters with ketchup aside",
+  "duration": 3.89,
+  "end_time": 113.9,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-50be5b7d-b1c9-4538-8743-5b21d9e32f01.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d1aa34dc9576e8cf40687",
+  "file_size_bytes": 31104,
+  "is_recorded": false,
+  "label": "Showing ",
+  "playback_type": "inline",
+  "start_time": 110.01,
+  "transcript": [],
+  "updated_at": 20260130213032,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,360 @@
+[{
+  "_id": {
+    "$oid": "697d06e64dc9576e8cf21da5"
+  },
+  "audio_description": {
+    "$oid": "697d06734dc9576e8cf20f68"
+  },
+  "created_at": 20260130193046,
+  "description_type": "Visual",
+  "description_text": "This is a plate of simple crispy cabbage and carrot fritters served with a dipping sauce, introducing the start of the cooking demonstration.",
+  "duration": 6.67,
+  "end_time": 8.68,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8f073871-853b-4b45-892c-b1aca9a47879.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d06734dc9576e8cf20f68",
+  "file_size_bytes": 53376,
+  "is_recorded": false,
+  "label": "Scene1",
+  "playback_type": "extended",
+  "start_time": 2.01,
+  "transcript": [],
+  "updated_at": 20260130193046,
+  "user": {
+    "$oid": "697cf7e84dc9576e8cf0f5d4"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d07734dc9576e8cf23177"
+  },
+  "audio_description": {
+    "$oid": "697d06734dc9576e8cf20f68"
+  },
+  "created_at": 20260130193307,
+  "description_type": "Visual",
+  "description_text": "Use a peeler to remove the skin from the carrot.",
+  "duration": 2.33,
+  "end_time": 9.36,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-01b3b9f2-edcb-4b41-ad8e-c257e970660c.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d06734dc9576e8cf20f68",
+  "file_size_bytes": 18624,
+  "is_recorded": false,
+  "label": "scene2",
+  "playback_type": "extended",
+  "start_time": 7.03,
+  "transcript": [],
+  "updated_at": 20260130193307,
+  "user": {
+    "$oid": "697cf7e84dc9576e8cf0f5d4"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d07ad4dc9576e8cf239b4"
+  },
+  "audio_description": {
+    "$oid": "697d06734dc9576e8cf20f68"
+  },
+  "created_at": 20260130193405,
+  "description_type": "Visual",
+  "description_text": "Slice the carrot diagonally.",
+  "duration": 1.78,
+  "end_time": 14.79,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3407e426-01ef-400e-a584-6e0c38b7c94d.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d06734dc9576e8cf20f68",
+  "file_size_bytes": 14208,
+  "is_recorded": false,
+  "label": "scene3",
+  "playback_type": "inline",
+  "start_time": 13.01,
+  "transcript": [],
+  "updated_at": 20260130193405,
+  "user": {
+    "$oid": "697cf7e84dc9576e8cf0f5d4"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d07ea4dc9576e8cf24311"
+  },
+  "audio_description": {
+    "$oid": "697d06734dc9576e8cf20f68"
+  },
+  "created_at": 20260130193506,
+  "description_type": "Visual",
+  "description_text": "Shred the cabbage into thin strips.",
+  "duration": 1.78,
+  "end_time": 31.86,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-02b83083-8dd6-428f-b5a0-0aba87267af7.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d06734dc9576e8cf20f68",
+  "file_size_bytes": 14208,
+  "is_recorded": false,
+  "label": "scene4",
+  "playback_type": "inline",
+  "start_time": 30.08,
+  "transcript": [],
+  "updated_at": 20260130193506,
+  "user": {
+    "$oid": "697cf7e84dc9576e8cf0f5d4"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d08494dc9576e8cf24ba4"
+  },
+  "audio_description": {
+    "$oid": "697d06734dc9576e8cf20f68"
+  },
+  "created_at": 20260130193641,
+  "description_type": "Visual",
+  "description_text": "Place the shredded cabbage and carrot strips into a bowl, and measure out 3/4 cup of flour for the next step.",
+  "duration": 5.4,
+  "end_time": 48.45,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-78cc8c40-573b-48e6-9c98-043b525322e6.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d06734dc9576e8cf20f68",
+  "file_size_bytes": 43200,
+  "is_recorded": false,
+  "label": "scene5",
+  "playback_type": "inline",
+  "start_time": 43.05,
+  "transcript": [],
+  "updated_at": 20260130193641,
+  "user": {
+    "$oid": "697cf7e84dc9576e8cf0f5d4"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d08bb4dc9576e8cf2571c"
+  },
+  "audio_description": {
+    "$oid": "697d06734dc9576e8cf20f68"
+  },
+  "created_at": 20260130193835,
+  "description_type": "Visual",
+  "description_text": "Add 1/2 teaspoon baking powder, 1 teaspoon salt, and 1 egg, then gradually pour in 3/4 cup of water while mixing until combined.",
+  "duration": 7.1,
+  "end_time": 61.13,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-429c5c09-64bd-406b-92ad-523ad092c0fa.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d06734dc9576e8cf20f68",
+  "file_size_bytes": 56832,
+  "is_recorded": false,
+  "label": "scene6",
+  "playback_type": "extended",
+  "start_time": 54.03,
+  "transcript": [],
+  "updated_at": 20260130193835,
+  "user": {
+    "$oid": "697cf7e84dc9576e8cf0f5d4"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d09234dc9576e8cf264ab"
+  },
+  "audio_description": {
+    "$oid": "697d06734dc9576e8cf20f68"
+  },
+  "created_at": 20260130194019,
+  "description_type": "Visual",
+  "description_text": "Once the batter is smooth, add 3/4 of the shredded cabbage and 1/2 of the carrot, then mix well.",
+  "duration": 4.99,
+  "end_time": 78.99,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e6559332-4f24-4a64-b7da-5be883168620.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d06734dc9576e8cf20f68",
+  "file_size_bytes": 39936,
+  "is_recorded": false,
+  "label": "scene7",
+  "playback_type": "inline",
+  "start_time": 74,
+  "transcript": [],
+  "updated_at": 20260130194019,
+  "user": {
+    "$oid": "697cf7e84dc9576e8cf0f5d4"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d09584dc9576e8cf26b54"
+  },
+  "audio_description": {
+    "$oid": "697d06734dc9576e8cf20f68"
+  },
+  "created_at": 20260130194112,
+  "description_type": "Visual",
+  "description_text": "Add 1/2 tablespoon of oil to the mixture.",
+  "duration": 2.35,
+  "end_time": 82.43,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-1e93f5da-d411-46ee-a1b1-b5c1135fea7c.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d06734dc9576e8cf20f68",
+  "file_size_bytes": 18816,
+  "is_recorded": false,
+  "label": "scene7",
+  "playback_type": "inline",
+  "start_time": 80.08,
+  "transcript": [],
+  "updated_at": 20260130194112,
+  "user": {
+    "$oid": "697cf7e84dc9576e8cf0f5d4"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d09974dc9576e8cf27639"
+  },
+  "audio_description": {
+    "$oid": "697d06734dc9576e8cf20f68"
+  },
+  "created_at": 20260130194215,
+  "description_type": "Visual",
+  "description_text": "The vegetable batter is placed into hot oil and fried, then turned to cook both sides until golden brown.",
+  "duration": 4.94,
+  "end_time": 93.99,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-68bf916d-b48e-4f8e-9d86-0b53e4a61cd8.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d06734dc9576e8cf20f68",
+  "file_size_bytes": 39552,
+  "is_recorded": false,
+  "label": "scene8",
+  "playback_type": "inline",
+  "start_time": 89.05,
+  "transcript": [],
+  "updated_at": 20260130194215,
+  "user": {
+    "$oid": "697cf7e84dc9576e8cf0f5d4"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d09d54dc9576e8cf27aa9"
+  },
+  "audio_description": {
+    "$oid": "697d06734dc9576e8cf20f68"
+  },
+  "created_at": 20260130194317,
+  "description_type": "Visual",
+  "description_text": "Transfer the fried fritters onto paper towels to drain excess oil.",
+  "duration": 3.12,
+  "end_time": 109.14,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e3dea502-1c7a-4f89-893e-e93c51ff2239.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d06734dc9576e8cf20f68",
+  "file_size_bytes": 24960,
+  "is_recorded": false,
+  "label": "scene9",
+  "playback_type": "inline",
+  "start_time": 106.02,
+  "transcript": [],
+  "updated_at": 20260130194317,
+  "user": {
+    "$oid": "697cf7e84dc9576e8cf0f5d4"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d09fb4dc9576e8cf27e4a"
+  },
+  "audio_description": {
+    "$oid": "697d06734dc9576e8cf20f68"
+  },
+  "created_at": 20260130194355,
+  "description_type": "Visual",
+  "description_text": "This way, a plate of delicious fritters is finished and ready to serve.",
+  "duration": 3.46,
+  "end_time": 113.55,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-9bbe793a-f841-413e-9cd6-1d514dd2603b.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d06734dc9576e8cf20f68",
+  "file_size_bytes": 27648,
+  "is_recorded": false,
+  "label": "scene10",
+  "playback_type": "inline",
+  "start_time": 110.09,
+  "transcript": [],
+  "updated_at": 20260130194355,
+  "user": {
+    "$oid": "697cf7e84dc9576e8cf0f5d4"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0a2d4dc9576e8cf2840d"
+  },
+  "audio_description": {
+    "$oid": "697d06734dc9576e8cf20f68"
+  },
+  "created_at": 20260130194445,
+  "description_type": "Visual",
+  "description_text": "Thank you for watching. Please subscribe for more videos.",
+  "duration": 2.54,
+  "end_time": 118.64,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-ac1f766c-9416-4333-9698-85e2d0392dfb.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d06734dc9576e8cf20f68",
+  "file_size_bytes": 20352,
+  "is_recorded": false,
+  "label": "scene11",
+  "playback_type": "inline",
+  "start_time": 116.1,
+  "transcript": [],
+  "updated_at": 20260130194445,
+  "user": {
+    "$oid": "697cf7e84dc9576e8cf0f5d4"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+}]

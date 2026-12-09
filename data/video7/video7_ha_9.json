@@ -1,0 +1,120 @@
+[{
+  "_id": {
+    "$oid": "697d0bf14dc9576e8cf2ad55"
+  },
+  "audio_description": {
+    "$oid": "697d0bf14dc9576e8cf2ad51"
+  },
+  "created_at": 20260130195217,
+  "description_type": "Visual",
+  "description_text": "The outline of a human head's cross-section profile is drawn on a whiteboard.",
+  "duration": 3.62,
+  "end_time": 12.8,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f8b406bd-ef2c-4cf9-9321-9a18e7930c03.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d0bf14dc9576e8cf2ad51",
+  "file_size_bytes": 28992,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "extended",
+  "start_time": 9.18,
+  "transcript": [],
+  "updated_at": 20260130195217,
+  "user": {
+    "$oid": "697d024c4dc9576e8cf1918d"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0bf14dc9576e8cf2ad56"
+  },
+  "audio_description": {
+    "$oid": "697d0bf14dc9576e8cf2ad51"
+  },
+  "created_at": 20260130195217,
+  "description_type": "Visual",
+  "description_text": "Within this outline, the brain's cross-section profile is drawn too, sketching different brain regions inside the head profile.",
+  "duration": 5.62,
+  "end_time": 16.3,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b3eade87-eaf3-4fb7-a888-feed8a5ceb4a.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d0bf14dc9576e8cf2ad51",
+  "file_size_bytes": 44928,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "extended",
+  "start_time": 10.68,
+  "transcript": [],
+  "updated_at": 20260130195217,
+  "user": {
+    "$oid": "697d024c4dc9576e8cf1918d"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0bf14dc9576e8cf2ad57"
+  },
+  "audio_description": {
+    "$oid": "697d0bf14dc9576e8cf2ad51"
+  },
+  "created_at": 20260130195217,
+  "description_type": "Visual",
+  "description_text": "A neuron is drawn on a white background. In the center is a bright yellow round body, called the Soma or Cell Body. Inside it is a smaller orange circle called the Nucleus. Thin, uneven branches spread outward in all directions called Dendrites.",
+  "duration": 11.57,
+  "end_time": 31.95,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8ab563f6-280a-407c-9c55-e68b83a8733d.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d0bf14dc9576e8cf2ad51",
+  "file_size_bytes": 92544,
+  "is_recorded": false,
+  "label": "scene 10",
+  "playback_type": "extended",
+  "start_time": 20.38,
+  "transcript": [],
+  "updated_at": 20260130195217,
+  "user": {
+    "$oid": "697d024c4dc9576e8cf1918d"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d5b4dc9576e8cf2deb3"
+  },
+  "audio_description": {
+    "$oid": "697d0bf14dc9576e8cf2ad51"
+  },
+  "created_at": 20260130195819,
+  "description_type": "Visual",
+  "description_text": "From the right side, starting with a place called Axonhillock, a long narrow extension called the Axon runs horizontally to the right, colored in alternating blue and green sections. At its far end, the extension splits into small branches called Axon Terminals, each tipped with tiny purple rounded shapes which are dendrites of another neuron.",
+  "duration": 16.25,
+  "end_time": 44.56,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d4c249a3-fd96-4423-89c1-588f62a70627.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d0bf14dc9576e8cf2ad51",
+  "file_size_bytes": 129984,
+  "is_recorded": false,
+  "label": "Neuron - Right Side",
+  "playback_type": "extended",
+  "start_time": 28.31,
+  "transcript": [],
+  "updated_at": 20260130195819,
+  "user": {
+    "$oid": "697d024c4dc9576e8cf1918d"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+}]

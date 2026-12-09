@@ -1,0 +1,690 @@
+[{
+  "_id": {
+    "$oid": "697d99974dc9576e8cf58335"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131055639,
+  "description_type": "Visual",
+  "description_text": "This video is a tutorial showing how to make potato balls.",
+  "duration": 3.34,
+  "end_time": 4.4,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-5e8524f5-9a89-4e17-ac39-3339c33c95ad.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 26688,
+  "is_recorded": false,
+  "label": "theme",
+  "playback_type": "extended",
+  "start_time": 1.06,
+  "transcript": [],
+  "updated_at": 20260131055639,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d9a1f4dc9576e8cf5834f"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131055855,
+  "description_type": "Visual",
+  "description_text": "there is a pot filled with water. Then, potatoes are put into the water and boiled.",
+  "duration": 3.91,
+  "end_time": 10.91,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a25c1dae-c0f9-4505-9477-40d360f2ff88.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 31296,
+  "is_recorded": false,
+  "label": "description",
+  "playback_type": "inline",
+  "start_time": 7,
+  "transcript": [],
+  "updated_at": 20260131055855,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d9ab64dc9576e8cf58392"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131060126,
+  "description_type": "Visual",
+  "description_text": "The water in the pot gradually came to a boil.",
+  "duration": 2.57,
+  "end_time": 16.66,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-29a700bc-45af-4fd5-b291-0a9a094d4a81.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 20544,
+  "is_recorded": false,
+  "label": "description",
+  "playback_type": "inline",
+  "start_time": 14.09,
+  "transcript": [],
+  "updated_at": 20260131060126,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d9b084dc9576e8cf583a5"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131060248,
+  "description_type": "Visual",
+  "description_text": "Pour the water and potatoes out of the pot, then drain the potatoes. This is to allow them to cool down.",
+  "duration": 5.04,
+  "end_time": 25.1,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-66641318-d08a-400d-9c34-b5cdf23d7d8a.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 40320,
+  "is_recorded": false,
+  "label": "description",
+  "playback_type": "inline",
+  "start_time": 20.06,
+  "transcript": [],
+  "updated_at": 20260131060248,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d9b624dc9576e8cf583ba"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131060418,
+  "description_type": "Visual",
+  "description_text": "The peeled potato chunks were put into a bowl.",
+  "duration": 2.26,
+  "end_time": 29.31,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-bf3dc999-f7ce-4ec5-8ab5-de564463f598.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 18048,
+  "is_recorded": false,
+  "label": "description",
+  "playback_type": "inline",
+  "start_time": 27.05,
+  "transcript": [],
+  "updated_at": 20260131060418,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d9b9c4dc9576e8cf583d1"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131060516,
+  "description_type": "Visual",
+  "description_text": "adding softened butter into the bowl.",
+  "duration": 2.02,
+  "end_time": 33.03,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-ff5a98c3-0d0b-4e32-adcc-a89cd556955e.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 16128,
+  "is_recorded": false,
+  "label": "description",
+  "playback_type": "inline",
+  "start_time": 31.01,
+  "transcript": [],
+  "updated_at": 20260131060516,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d9bb84dc9576e8cf583e8"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131060544,
+  "description_type": "Visual",
+  "description_text": "add a pinch of salt",
+  "duration": 1.1,
+  "end_time": 36.13,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-da8507d4-6e4d-46e2-8ec0-6bb27a866769.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 8832,
+  "is_recorded": false,
+  "label": "Description",
+  "playback_type": "inline",
+  "start_time": 35.03,
+  "transcript": [],
+  "updated_at": 20260131060544,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d9c134dc9576e8cf58434"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131060715,
+  "description_type": "Visual",
+  "description_text": "Continue to sprinkle in some pepper",
+  "duration": 1.87,
+  "end_time": 39.93,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-ea054f92-442a-47ce-8699-6a80bd33922e.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 14976,
+  "is_recorded": false,
+  "label": "Description",
+  "playback_type": "inline",
+  "start_time": 38.06,
+  "transcript": [],
+  "updated_at": 20260131060715,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d9c604dc9576e8cf5844b"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131060832,
+  "description_type": "Visual",
+  "description_text": "Use a fork to mash the potato chunks together with the seasonings that were previously added.",
+  "duration": 4.58,
+  "end_time": 48.59,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-efe75a0e-acf9-4938-9fcf-0b12350d93d3.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 36672,
+  "is_recorded": false,
+  "label": "Description",
+  "playback_type": "inline",
+  "start_time": 44.01,
+  "transcript": [],
+  "updated_at": 20260131060832,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d9c994dc9576e8cf58479"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131060929,
+  "description_type": "Visual",
+  "description_text": " adding two egg yolks ",
+  "duration": 1.25,
+  "end_time": 52.3,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b7ba9d9a-7a67-4d31-be74-d8f92f5fba98.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 9984,
+  "is_recorded": false,
+  "label": "Description",
+  "playback_type": "inline",
+  "start_time": 51.05,
+  "transcript": [],
+  "updated_at": 20260131060929,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d9e204dc9576e8cf584c9"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131061600,
+  "description_type": "Visual",
+  "description_text": "Mix the egg yolks with the mashed potatoes together",
+  "duration": 2.52,
+  "end_time": 61.55,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8a3481be-061e-49ef-81f9-5cfdee963212.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 20160,
+  "is_recorded": false,
+  "label": "Description",
+  "playback_type": "inline",
+  "start_time": 59.03,
+  "transcript": [],
+  "updated_at": 20260131061600,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d9e694dc9576e8cf584e5"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131061713,
+  "description_type": "Visual",
+  "description_text": "Cover the pot and then place it in the refrigerator to cool for at least two hours.",
+  "duration": 4.25,
+  "end_time": 69.34,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-45338b26-f5ef-4913-a9ae-25a90e95ac08.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 33984,
+  "is_recorded": false,
+  "label": "Description",
+  "playback_type": "inline",
+  "start_time": 65.09,
+  "transcript": [],
+  "updated_at": 20260131061713,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d9f904dc9576e8cf585b4"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131062208,
+  "description_type": "Visual",
+  "description_text": "Use a teaspoon to scoop out the cooled dough.",
+  "duration": 1.99,
+  "end_time": 71.02,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-cf71dbe0-ed3d-405c-8bd3-5bb3e5fbfb55.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 15936,
+  "is_recorded": false,
+  "label": "Description",
+  "playback_type": "inline",
+  "start_time": 69.03,
+  "transcript": [],
+  "updated_at": 20260131062208,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d9fe64dc9576e8cf58620"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131062334,
+  "description_type": "Visual",
+  "description_text": "using hands to make the dough ball shape",
+  "duration": 1.8,
+  "end_time": 74.82,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-55f66bc7-35aa-4292-8910-40d8646e1011.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 14400,
+  "is_recorded": false,
+  "label": "Description ",
+  "playback_type": "inline",
+  "start_time": 73.02,
+  "transcript": [],
+  "updated_at": 20260131062334,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697da01d4dc9576e8cf5863f"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131062429,
+  "description_type": "Visual",
+  "description_text": "covering the potato ball with flour",
+  "duration": 2.28,
+  "end_time": 82.36,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3441f546-da11-46a7-9105-f3f80ca4bdb3.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 18240,
+  "is_recorded": false,
+  "label": "Description",
+  "playback_type": "inline",
+  "start_time": 80.08,
+  "transcript": [],
+  "updated_at": 20260131062429,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697da0724dc9576e8cf5865f"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131062554,
+  "description_type": "Visual",
+  "description_text": "Then, put the dough into the egg liquid, and add a little salt.",
+  "duration": 2.95,
+  "end_time": 89.03,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b332d510-6fe3-4a8b-b330-09d1f0cef977.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 23616,
+  "is_recorded": false,
+  "label": "Description",
+  "playback_type": "inline",
+  "start_time": 86.08,
+  "transcript": [],
+  "updated_at": 20260131062554,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697da0bc4dc9576e8cf58680"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131062708,
+  "description_type": "Visual",
+  "description_text": "Then, the dough that has been coated with egg liquid will be further coated with breadcrumbs.",
+  "duration": 3.96,
+  "end_time": 100.99,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3bbccee4-e0a9-4a29-9d7d-887798cf23e1.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 31680,
+  "is_recorded": false,
+  "label": "Description ",
+  "playback_type": "inline",
+  "start_time": 97.03,
+  "transcript": [],
+  "updated_at": 20260131062708,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697da0f14dc9576e8cf586a2"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131062801,
+  "description_type": "Visual",
+  "description_text": "Place the prepared potato balls on a plate.",
+  "duration": 2.06,
+  "end_time": 109.12,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-1916a3c4-e104-4b4b-a27e-ebf563d03801.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 16512,
+  "is_recorded": false,
+  "label": "Description",
+  "playback_type": "inline",
+  "start_time": 107.06,
+  "transcript": [],
+  "updated_at": 20260131062801,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697da16c4dc9576e8cf586c6"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131063004,
+  "description_type": "Visual",
+  "description_text": "After all the prepared potato balls are ready, they are placed in the pan filled with oil and fried.",
+  "duration": 4.44,
+  "end_time": 114.49,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-db8e4f7f-3d4b-471e-bfc0-d0296d76754a.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 35520,
+  "is_recorded": false,
+  "label": "Description",
+  "playback_type": "inline",
+  "start_time": 110.05,
+  "transcript": [],
+  "updated_at": 20260131063004,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697da1a64dc9576e8cf586ea"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131063102,
+  "description_type": "Visual",
+  "description_text": "Place the balls one by one into the olive oil.",
+  "duration": 2.3,
+  "end_time": 116.38,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e763265a-e507-47f5-8504-550083bec281.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 18432,
+  "is_recorded": false,
+  "label": "Description ",
+  "playback_type": "extended",
+  "start_time": 114.08,
+  "transcript": [],
+  "updated_at": 20260131063102,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697da1ea4dc9576e8cf58711"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131063210,
+  "description_type": "Visual",
+  "description_text": "The balls in the pot were fried until they turned brown, and then they were removed.",
+  "duration": 3.38,
+  "end_time": 124.43,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a3bc7e41-2cc8-46ac-8e78-9e61e96cba28.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 27072,
+  "is_recorded": false,
+  "label": "Description",
+  "playback_type": "inline",
+  "start_time": 121.05,
+  "transcript": [],
+  "updated_at": 20260131063210,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697da22d4dc9576e8cf5873a"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131063317,
+  "description_type": "Visual",
+  "description_text": "Place the fried balls on a paper towel.",
+  "duration": 1.8,
+  "end_time": 127.87,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d8e66c3b-ae55-459c-8d1c-45cb742068f4.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 14400,
+  "is_recorded": false,
+  "label": "Description",
+  "playback_type": "inline",
+  "start_time": 126.07,
+  "transcript": [],
+  "updated_at": 20260131063317,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697da2a64dc9576e8cf58765"
+  },
+  "audio_description": {
+    "$oid": "697d993e4dc9576e8cf582f9"
+  },
+  "created_at": 20260131063518,
+  "description_type": "Visual",
+  "description_text": "On a plate, there are numerous fried potato balls arranged neatly. The ones at the front have been cut open, and they look crispy on the outside and tender on the inside, being extremely delicious.",
+  "duration": 9.38,
+  "end_time": 140.48,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a9496d01-f5e9-4ada-8d17-f57ef10b7063.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d993e4dc9576e8cf582f9",
+  "file_size_bytes": 75072,
+  "is_recorded": false,
+  "label": "description",
+  "playback_type": "inline",
+  "start_time": 131.1,
+  "transcript": [],
+  "updated_at": 20260131063518,
+  "user": {
+    "$oid": "697cfb784dc9576e8cf10495"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+}]

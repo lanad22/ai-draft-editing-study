@@ -1,0 +1,270 @@
+[{
+  "_id": {
+    "$oid": "697cfe014dc9576e8cf12672"
+  },
+  "audio_description": {
+    "$oid": "697cfe014dc9576e8cf12663"
+  },
+  "created_at": 20260130185249,
+  "description_type": "Visual",
+  "description_text": "Take a square shaped paper with one edge closest to you. Rotate the paper to resemble a diamond, and fold the bottom edge to meet the top edge in a way that it forms a triangle.",
+  "duration": 8.71,
+  "end_time": 8.71,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3864c05a-8ce6-487c-9457-3b2f7e73037a.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697cfe014dc9576e8cf12663",
+  "file_size_bytes": 69696,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "inline",
+  "start_time": 0,
+  "transcript": [],
+  "updated_at": 20260130185249,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfe014dc9576e8cf12673"
+  },
+  "audio_description": {
+    "$oid": "697cfe014dc9576e8cf12663"
+  },
+  "created_at": 20260130185249,
+  "description_type": "Visual",
+  "description_text": "Unfold to reveal the crease and rotate so that paper is a diamond. Fold the bottom corner up to the top to make a triangle and crease. Unfold to reveal an X-shaped crease and rotate 45 degrees back to a square. ",
+  "duration": 10.75,
+  "end_time": 21.12,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d1d58111-99e1-42b4-acd5-9ea8876f3a33.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697cfe014dc9576e8cf12663",
+  "file_size_bytes": 86016,
+  "is_recorded": false,
+  "label": "scene 2",
+  "playback_type": "inline",
+  "start_time": 10.37,
+  "transcript": [],
+  "updated_at": 20260130185249,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfe014dc9576e8cf12674"
+  },
+  "audio_description": {
+    "$oid": "697cfe014dc9576e8cf12663"
+  },
+  "created_at": 20260130185249,
+  "description_type": "Visual",
+  "description_text": "Take the bottom edge of the square and fold it over to meet the top edge to make a smaller recetangle. Crease firmly.",
+  "duration": 5.74,
+  "end_time": 31.04,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-378a7bfd-00a8-4cf2-8000-e975122fdf3f.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697cfe014dc9576e8cf12663",
+  "file_size_bytes": 45888,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 25.3,
+  "transcript": [],
+  "updated_at": 20260130185249,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfe014dc9576e8cf12675"
+  },
+  "audio_description": {
+    "$oid": "697cfe014dc9576e8cf12663"
+  },
+  "created_at": 20260130185249,
+  "description_type": "Visual",
+  "description_text": "Unfold the paper. Turn the paper 45 degree so the crease from the rectangle is vertical.",
+  "duration": 4.82,
+  "end_time": 37.32,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-058226fe-ba65-42df-a94a-468f9453aa71.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697cfe014dc9576e8cf12663",
+  "file_size_bytes": 38592,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 32.5,
+  "transcript": [],
+  "updated_at": 20260130185249,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfe014dc9576e8cf12676"
+  },
+  "audio_description": {
+    "$oid": "697cfe014dc9576e8cf12663"
+  },
+  "created_at": 20260130185249,
+  "description_type": "Visual",
+  "description_text": "Start with the paper as a square, fold the bottom edge up to the top edge to form a rectangle and crease firmly. Unfold",
+  "duration": 5.71,
+  "end_time": 44.16,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f001d17b-3b85-4ec5-a7ee-e16d31a3a448.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697cfe014dc9576e8cf12663",
+  "file_size_bytes": 45696,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "inline",
+  "start_time": 38.45,
+  "transcript": [],
+  "updated_at": 20260130185249,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfe014dc9576e8cf12678"
+  },
+  "audio_description": {
+    "$oid": "697cfe014dc9576e8cf12663"
+  },
+  "created_at": 20260130185249,
+  "description_type": "Visual",
+  "description_text": "Bring the corner of the top flap towards the bottom left corner and fold. ",
+  "duration": 3.31,
+  "end_time": 55.4,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f95fcda5-ae37-4979-bd14-4b997b70f0df.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697cfe014dc9576e8cf12663",
+  "file_size_bytes": 26496,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 52.085,
+  "transcript": [],
+  "updated_at": 20260130185249,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfe014dc9576e8cf1267a"
+  },
+  "audio_description": {
+    "$oid": "697cfe014dc9576e8cf12663"
+  },
+  "created_at": 20260130185249,
+  "description_type": "Visual",
+  "description_text": "The triangular paper now resembles a fish shape with a smaller triangle as the tail. Use a pen to draw a small circle on the paper, near the pointed end. The circle is filled in to create the appearance of an eye on the fish. The fish shape is complete, with a distinct eye drawn on the paper.",
+  "duration": 14.11,
+  "end_time": 108.61,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-7d9908ee-0abe-42aa-9d3e-7bcd318f6457.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697cfe014dc9576e8cf12663",
+  "file_size_bytes": 112896,
+  "is_recorded": false,
+  "label": "scene 9",
+  "playback_type": "inline",
+  "start_time": 94.5,
+  "transcript": [],
+  "updated_at": 20260130185249,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d02994dc9576e8cf19c59"
+  },
+  "audio_description": {
+    "$oid": "697cfe014dc9576e8cf12663"
+  },
+  "created_at": 20260130191225,
+  "description_type": "Visual",
+  "description_text": "Fold the top layer of the right corner up to the top point of the triangle, align the edges, and crease, then repeat on the left side, folding the top layer up to the same point to form a kite shape with both flaps meeting at the top. Turn 45 degree counterclockwise and flip the triangle.",
+  "duration": 13.8,
+  "end_time": 84.55,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-14d9a5a4-a006-44a9-98c3-45c813ad1e19.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697cfe014dc9576e8cf12663",
+  "file_size_bytes": 110400,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 70.75,
+  "transcript": [],
+  "updated_at": 20260130191225,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d03974dc9576e8cf1bc82"
+  },
+  "audio_description": {
+    "$oid": "697cfe014dc9576e8cf12663"
+  },
+  "created_at": 20260130191639,
+  "description_type": "Visual",
+  "description_text": "The paper now should be a triangle and has two layers.",
+  "duration": 2.88,
+  "end_time": 71.88,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-05154ff0-dcba-4408-a7ec-4b24e8e8460d.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697cfe014dc9576e8cf12663",
+  "file_size_bytes": 23040,
+  "is_recorded": false,
+  "label": "triangle ",
+  "playback_type": "extended",
+  "start_time": 69,
+  "transcript": [],
+  "updated_at": 20260130191639,
+  "user": {
+    "$oid": "697cfc374dc9576e8cf10ba5"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+}]

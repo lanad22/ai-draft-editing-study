@@ -1,0 +1,1170 @@
+[{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf3149f"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Text on Screen",
+  "description_text": "Potato balls",
+  "duration": 1.01,
+  "end_time": 2.01,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-1d60ca72-486f-4ccb-a347-d79ebbaf16d2.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 8064,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "extended",
+  "start_time": 1,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf314a1"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Visual",
+  "description_text": "Crispy, golden potato balls on a white plate.",
+  "duration": 2.28,
+  "end_time": 3.7399999999999998,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8c63e9d2-34fa-41f6-a671-5c3f0e091c9b.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 18240,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "inline",
+  "start_time": 1.46,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf314a3"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Text on Screen",
+  "description_text": "put potatoes in water and boil them",
+  "duration": 2.04,
+  "end_time": 7.24,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-2d5cae49-7766-40f6-970c-f1053da632c7.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 16320,
+  "is_recorded": false,
+  "label": "scene 2",
+  "playback_type": "inline",
+  "start_time": 5.2,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf314a5"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Text on Screen",
+  "description_text": "after about 30 minutes, when they are cooked (check it with a knife)...",
+  "duration": 3.19,
+  "end_time": 17.39,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-518a24c6-a6eb-4749-95ca-8f453b83ebae.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 25536,
+  "is_recorded": false,
+  "label": "scene 2",
+  "playback_type": "inline",
+  "start_time": 14.2,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf314a7"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Text on Screen",
+  "description_text": "drain them and let cool",
+  "duration": 1.2,
+  "end_time": 20.52,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-cbc8a60e-b093-4f7d-a7e7-9a271643b124.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 9600,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 19.32,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf314a9"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Visual",
+  "description_text": "Two boiled potatoes are left in the colander, steaming slightly as they cool.",
+  "duration": 3.65,
+  "end_time": 24.82,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-02173e45-925e-4f3a-8006-a2a50cc44405.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 29184,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 21.17,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf314ab"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Text on Screen",
+  "description_text": "then put them into a bowl peeled and chopped",
+  "duration": 1.97,
+  "end_time": 27.97,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-e2156659-f248-442f-8c1b-f157dc37dd65.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 15744,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 26,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf314ad"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Text on Screen",
+  "description_text": "add softened butter...",
+  "duration": 1.1,
+  "end_time": 32.1,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-991a7693-3016-45e1-8a3c-f5ead7b5a618.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 8832,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 31,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf314af"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Text on Screen",
+  "description_text": "...a pinch of salt...",
+  "duration": 0.96,
+  "end_time": 35.96,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-a78af002-d187-4bb3-b3cb-282828d727cc.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 7680,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 35,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf314b1"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Text on Screen",
+  "description_text": "...and black pepper. The best spice of the entire world!",
+  "duration": 2.66,
+  "end_time": 39.34,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-bf7a4f78-c0cf-4155-b248-4cf70c692bcb.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 21312,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "inline",
+  "start_time": 36.68,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf314b3"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Text on Screen",
+  "description_text": "crush and mix with a fork",
+  "duration": 1.37,
+  "end_time": 46.57,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-ae8d290e-5d57-4fd3-901f-8b22ecb9fc39.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 10944,
+  "is_recorded": false,
+  "label": "scene 6",
+  "playback_type": "inline",
+  "start_time": 45.2,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf314b5"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Text on Screen",
+  "description_text": "after that, add two egg yolks",
+  "duration": 1.66,
+  "end_time": 56.86,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-ab7fd60d-eaca-4e83-9189-7dd32d4a0518.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 13248,
+  "is_recorded": false,
+  "label": "scene 6",
+  "playback_type": "inline",
+  "start_time": 55.2,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf314b7"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Text on Screen",
+  "description_text": "Mix again",
+  "duration": 0.86,
+  "end_time": 61.06,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-4f9da455-b5fc-43e2-8fba-c74268d822cc.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 6912,
+  "is_recorded": false,
+  "label": "scene 6",
+  "playback_type": "inline",
+  "start_time": 60.2,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf314b9"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Visual",
+  "description_text": "The egg yolk is mixed well with the mashed potatoes mixture.",
+  "duration": 2.76,
+  "end_time": 64.09,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6e82bc7f-25b1-4f17-8f1e-a428f99bab15.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 22080,
+  "is_recorded": false,
+  "label": "scene 6",
+  "playback_type": "inline",
+  "start_time": 61.33,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf314bb"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Visual",
+  "description_text": "Cover the bowl with a lid and let cool at least 2 hours in the refrigerator",
+  "duration": 4.01,
+  "end_time": 68.21000000000001,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a8224f26-57db-4ace-8cc4-6dac2d7f05a5.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 32064,
+  "is_recorded": false,
+  "label": "scene 6",
+  "playback_type": "inline",
+  "start_time": 64.2,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf314bd"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Text on Screen",
+  "description_text": "After this time, take a teaspoon of dough",
+  "duration": 1.99,
+  "end_time": 70.99,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-63188ef8-01b8-4daf-8682-77021d2f68df.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 15936,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 69,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf314bf"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Visual",
+  "description_text": "Roll mashed potato into a ball.",
+  "duration": 1.92,
+  "end_time": 73.09,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-4169a3ca-cdd4-4acf-b709-f99681f25c7e.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 15360,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 71.17,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10234dc9576e8cf314c1"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201011,
+  "description_type": "Text on Screen",
+  "description_text": "give ball shape",
+  "duration": 0.86,
+  "end_time": 76.86,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-b361c537-3038-4cbe-9abd-361460eb0a82.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 6912,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 76,
+  "transcript": [],
+  "updated_at": 20260130201011,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10244dc9576e8cf314c3"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201012,
+  "description_type": "Visual",
+  "description_text": "A ball is rolled in flour on a plate.",
+  "duration": 1.94,
+  "end_time": 79.25999999999999,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-cc02c885-f81b-4d62-9bac-8edb66313b45.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 15552,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 77.32,
+  "transcript": [],
+  "updated_at": 20260130201012,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10244dc9576e8cf314c5"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201012,
+  "description_type": "Visual",
+  "description_text": "The flour-coated ball is dipped into beaten eggs.",
+  "duration": 2.54,
+  "end_time": 92.29,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b2ba335d-098b-4b50-a548-d42f7e21a5d0.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 20352,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 89.75,
+  "transcript": [],
+  "updated_at": 20260130201012,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10244dc9576e8cf314c7"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201012,
+  "description_type": "Text on Screen",
+  "description_text": "Beaten egg, with a pinch of salt",
+  "duration": 1.7,
+  "end_time": 97.7,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-c85bdf55-6f25-4724-9ac9-615e7d500b55.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 13632,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 96,
+  "transcript": [],
+  "updated_at": 20260130201012,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10244dc9576e8cf314c9"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201012,
+  "description_type": "Visual",
+  "description_text": "The ball, coated in egg, is rolled in breadcrumbs.",
+  "duration": 2.33,
+  "end_time": 100.89999999999999,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-9787d5a6-5309-4707-9973-5a95aeb6412f.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 18624,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 98.57,
+  "transcript": [],
+  "updated_at": 20260130201012,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10244dc9576e8cf314cb"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201012,
+  "description_type": "Text on Screen",
+  "description_text": "Finish shaping and leave on a plate",
+  "duration": 1.94,
+  "end_time": 108.94,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-895c254e-865e-4d79-8ad4-a635bba6bebd.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 15552,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 107,
+  "transcript": [],
+  "updated_at": 20260130201012,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10244dc9576e8cf314cd"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201012,
+  "description_type": "Text on Screen",
+  "description_text": "When all are done, fry...",
+  "duration": 1.15,
+  "end_time": 110.19000000000001,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-b585e061-a200-403a-820d-9a2f7e2ce1ff.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 9216,
+  "is_recorded": false,
+  "label": "scene 8",
+  "playback_type": "inline",
+  "start_time": 109.04,
+  "transcript": [],
+  "updated_at": 20260130201012,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10244dc9576e8cf314cf"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201012,
+  "description_type": "Text on Screen",
+  "description_text": "Put one by one in plenty of olive oil...",
+  "duration": 2.09,
+  "end_time": 114.01,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-445b4dbd-206c-492a-92d0-f3c7b96fce27.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 16704,
+  "is_recorded": false,
+  "label": "scene 9",
+  "playback_type": "inline",
+  "start_time": 111.92,
+  "transcript": [],
+  "updated_at": 20260130201012,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10244dc9576e8cf314d1"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201012,
+  "description_type": "Visual",
+  "description_text": "Potato balls sizzle as they are placed into bubbling hot oil.",
+  "duration": 3.07,
+  "end_time": 118.55,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-87addc1f-160c-4736-86c1-01d5a8555ea2.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 24576,
+  "is_recorded": false,
+  "label": "scene 10",
+  "playback_type": "extended",
+  "start_time": 115.48,
+  "transcript": [],
+  "updated_at": 20260130201012,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10244dc9576e8cf314d3"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201012,
+  "description_type": "Text on Screen",
+  "description_text": "...it should be hot, but not too much or they will burst",
+  "duration": 2.28,
+  "end_time": 118.76,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-7ce09b6b-88b7-4293-b35f-ebde320dfaf3.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 18240,
+  "is_recorded": false,
+  "label": "scene 10",
+  "playback_type": "extended",
+  "start_time": 116.48,
+  "transcript": [],
+  "updated_at": 20260130201012,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10244dc9576e8cf314d5"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201012,
+  "description_type": "Visual",
+  "description_text": "The potato balls begin to turn golden brown as they continue frying.",
+  "duration": 3.53,
+  "end_time": 121.01,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8b5d6a1d-a67d-4202-b0b1-f9f2ecb3df79.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 28224,
+  "is_recorded": false,
+  "label": "scene 10",
+  "playback_type": "inline",
+  "start_time": 117.48,
+  "transcript": [],
+  "updated_at": 20260130201012,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10244dc9576e8cf314d7"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201012,
+  "description_type": "Text on Screen",
+  "description_text": "When browned, remove from the oil",
+  "duration": 1.58,
+  "end_time": 124.52,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-1ea9f9c1-6b1f-4cb2-9f8b-c1fa6e5561e3.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 12672,
+  "is_recorded": false,
+  "label": "scene 11",
+  "playback_type": "extended",
+  "start_time": 122.94,
+  "transcript": [],
+  "updated_at": 20260130201012,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10244dc9576e8cf314d9"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201012,
+  "description_type": "Text on Screen",
+  "description_text": "and leave on paper towel before eating",
+  "duration": 2.11,
+  "end_time": 126.63,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-113ae6fb-4106-4b86-a044-769226f30131.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 16896,
+  "is_recorded": false,
+  "label": "scene 12",
+  "playback_type": "inline",
+  "start_time": 124.52,
+  "transcript": [],
+  "updated_at": 20260130201012,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10244dc9576e8cf314db"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201012,
+  "description_type": "Visual",
+  "description_text": "A slotted spoon scoops the potato ball from the boiling oil and place them on a paper towel.",
+  "duration": 4.37,
+  "end_time": 131.79,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a435b5c6-a611-49e5-8755-bceabadf13a2.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 34944,
+  "is_recorded": false,
+  "label": "scene 12",
+  "playback_type": "extended",
+  "start_time": 127.42,
+  "transcript": [],
+  "updated_at": 20260130201012,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10244dc9576e8cf314dd"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201012,
+  "description_type": "Text on Screen",
+  "description_text": "If you enjoyed please, LIKE",
+  "duration": 1.39,
+  "end_time": 131.23,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-22367838-153d-4160-a82e-0ea667925b78.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 11136,
+  "is_recorded": false,
+  "label": "scene 13",
+  "playback_type": "inline",
+  "start_time": 129.84,
+  "transcript": [],
+  "updated_at": 20260130201012,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10244dc9576e8cf314df"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201012,
+  "description_type": "Visual",
+  "description_text": "A floral plate holds golden potato balls, one cut open to show a creamy center.",
+  "duration": 4.13,
+  "end_time": 133.97,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8befd3ab-7c3d-4b5e-b7d4-ea7af1dedb75.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 33024,
+  "is_recorded": false,
+  "label": "scene 13",
+  "playback_type": "inline",
+  "start_time": 129.84,
+  "transcript": [],
+  "updated_at": 20260130201012,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10244dc9576e8cf314e1"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201012,
+  "description_type": "Text on Screen",
+  "description_text": "Ingredients for about 20 balls:\n- 2 medium potatoes\n- 3.5 oz.\n- 2 egg yolks\n- flour, egg and breadcrumbs, to bread them\n- olive oil",
+  "duration": 7.34,
+  "end_time": 141.34,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-a38c255c-4b0a-42d9-bbdc-b168d63a8a2a.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 58752,
+  "is_recorded": false,
+  "label": "scene 14",
+  "playback_type": "inline",
+  "start_time": 134,
+  "transcript": [],
+  "updated_at": 20260130201012,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10244dc9576e8cf314e3"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201012,
+  "description_type": "Visual",
+  "description_text": "Golden-brown potato balls rest on a floral plate, one split open to reveal a creamy inside.",
+  "duration": 4.82,
+  "end_time": 138.82,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-408b9a81-546e-4da4-8452-223dd56661c1.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 38592,
+  "is_recorded": false,
+  "label": "scene 14",
+  "playback_type": "inline",
+  "start_time": 134,
+  "transcript": [],
+  "updated_at": 20260130201012,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d119c4dc9576e8cf32c07"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201628,
+  "description_type": "Visual",
+  "description_text": "a pan with water covered the potatos",
+  "duration": 2.26,
+  "end_time": 10.34,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-38cc6343-eaa8-44b2-8782-e2b837cdae1b.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 18048,
+  "is_recorded": false,
+  "label": "pan",
+  "playback_type": "inline",
+  "start_time": 8.08,
+  "transcript": [],
+  "updated_at": 20260130201628,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d11b74dc9576e8cf32dcf"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201655,
+  "description_type": "Visual",
+  "description_text": "steam goes up",
+  "duration": 0.86,
+  "end_time": 18.93,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8be94a75-24dd-4c16-9f97-ad7934cf5240.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 6912,
+  "is_recorded": false,
+  "label": "steam",
+  "playback_type": "inline",
+  "start_time": 18.07,
+  "transcript": [],
+  "updated_at": 20260130201655,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d11d24dc9576e8cf33117"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201722,
+  "description_type": "Visual",
+  "description_text": "filter the water out with a colander ",
+  "duration": 2.16,
+  "end_time": 23.16,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-479ddad8-b88f-4783-a83c-a21eabdf04a1.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 17280,
+  "is_recorded": false,
+  "label": "filter",
+  "playback_type": "extended",
+  "start_time": 21,
+  "transcript": [],
+  "updated_at": 20260130201722,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d122a4dc9576e8cf33ad5"
+  },
+  "audio_description": {
+    "$oid": "697d10234dc9576e8cf3149d"
+  },
+  "created_at": 20260130201850,
+  "description_type": "Visual",
+  "description_text": "the balls floating on the surface of the oil",
+  "duration": 2.14,
+  "end_time": 124.2,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8ffac4f4-f7ca-4c82-bc78-f5056a9c260f.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d10234dc9576e8cf3149d",
+  "file_size_bytes": 17088,
+  "is_recorded": false,
+  "label": "float",
+  "playback_type": "extended",
+  "start_time": 122.06,
+  "transcript": [],
+  "updated_at": 20260130201850,
+  "user": {
+    "$oid": "697d008d4dc9576e8cf15b1b"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+}]

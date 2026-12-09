@@ -1,0 +1,100 @@
+[
+  {
+    "_id": {
+      "$oid": "6976cad57ea21c9eac86ca03"
+    },
+    "dialog_start_time": 19.16,
+    "dialog_end_time": 20.299999999999997,
+    "dialog_duration": 1.24,
+    "dialog_sequence_num": 1,
+    "video": {
+      "$oid": "69741c35c251025834ab584c"
+    },
+    "__v": 0,
+    "dialog_text": "Alone at last."
+  },
+  {
+    "_id": {
+      "$oid": "6976cad57ea21c9eac86ca04"
+    },
+    "dialog_start_time": 79.91,
+    "dialog_end_time": 80.33,
+    "dialog_duration": 0.52,
+    "dialog_sequence_num": 2,
+    "video": {
+      "$oid": "69741c35c251025834ab584c"
+    },
+    "__v": 0,
+    "dialog_text": "Huh?"
+  },
+  {
+    "_id": {
+      "$oid": "6976cad57ea21c9eac86ca05"
+    },
+    "dialog_start_time": 112.84,
+    "dialog_end_time": 116.62,
+    "dialog_duration": 3.98,
+    "dialog_sequence_num": 3,
+    "video": {
+      "$oid": "69741c35c251025834ab584c"
+    },
+    "__v": 0,
+    "dialog_text": "Okay, okay, okay. I've got a person in my closet."
+  },
+  {
+    "_id": {
+      "$oid": "6976cad57ea21c9eac86ca06"
+    },
+    "dialog_start_time": 115.42,
+    "dialog_end_time": 117.72,
+    "dialog_duration": 2.4,
+    "dialog_sequence_num": 4,
+    "video": {
+      "$oid": "69741c35c251025834ab584c"
+    },
+    "__v": 0,
+    "dialog_text": "I've got a person in my closet."
+  },
+  {
+    "_id": {
+      "$oid": "6976cad57ea21c9eac86ca07"
+    },
+    "dialog_start_time": 117.82,
+    "dialog_end_time": 122.59,
+    "dialog_duration": 4.87,
+    "dialog_sequence_num": 5,
+    "video": {
+      "$oid": "69741c35c251025834ab584c"
+    },
+    "__v": 0,
+    "dialog_text": "I've got a person in my closet?"
+  },
+  {
+    "_id": {
+      "$oid": "6976cad57ea21c9eac86ca08"
+    },
+    "dialog_start_time": 125.92,
+    "dialog_end_time": 127.78,
+    "dialog_duration": 1.96,
+    "dialog_sequence_num": 6,
+    "video": {
+      "$oid": "69741c35c251025834ab584c"
+    },
+    "__v": 0,
+    "dialog_text": "Too weak to handle myself out there, huh, Mother?"
+  },
+  {
+    "_id": {
+      "$oid": "6976cad57ea21c9eac86ca09"
+    },
+    "dialog_start_time": 127.88,
+    "dialog_end_time": 131.08,
+    "dialog_duration": 3.3,
+    "dialog_sequence_num": 7,
+    "video": {
+      "$oid": "69741c35c251025834ab584c"
+    },
+    "__v": 0,
+    "dialog_text": "Well, tell that to my friend, Penny."
+  }
+]

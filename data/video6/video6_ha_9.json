@@ -1,0 +1,780 @@
+[{
+  "_id": {
+    "$oid": "697d0bce4dc9576e8cf2aada"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130195142,
+  "description_type": "Visual",
+  "description_text": "In the forest, a man is staring at a tower.",
+  "duration": 2.45,
+  "end_time": 3.45,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-7e03d7b5-5984-41eb-8fa3-38749d245681.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 19584,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "inline",
+  "start_time": 1,
+  "transcript": [],
+  "updated_at": 20260130195142,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0bce4dc9576e8cf2aadb"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130195142,
+  "description_type": "Visual",
+  "description_text": "The man is climbing the tower.",
+  "duration": 1.63,
+  "end_time": 10.79,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8b554bf5-7a43-4181-a7b0-101f1c27e2ad.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 13056,
+  "is_recorded": false,
+  "label": "scene 2",
+  "playback_type": "inline",
+  "start_time": 9.16,
+  "transcript": [],
+  "updated_at": 20260130195142,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0df94dc9576e8cf2ef16"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130200057,
+  "description_type": "Visual",
+  "description_text": "A horse neighed, startling the man into turning around.",
+  "duration": 2.64,
+  "end_time": 9.64,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-454ce294-088d-49d6-9fc6-cc9a87b17553.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 21120,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "extended",
+  "start_time": 7,
+  "transcript": [],
+  "updated_at": 20260130200057,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1e004dc9576e8cf45991"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130210920,
+  "description_type": "Visual",
+  "description_text": "The man climbed in through the window at the top of the tower from outside",
+  "duration": 3.36,
+  "end_time": 16.42,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8a226660-3e20-4e8c-8706-da66a0f57689.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 26880,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 13.06,
+  "transcript": [],
+  "updated_at": 20260130210920,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1e114dc9576e8cf45aca"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130210937,
+  "description_type": "Visual",
+  "description_text": "The man closes the window",
+  "duration": 1.46,
+  "end_time": 17.46,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e034d533-7662-41e0-ba56-b66777f8766a.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 11712,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "extended",
+  "start_time": 16,
+  "transcript": [],
+  "updated_at": 20260130210937,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1e294dc9576e8cf45bca"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130211001,
+  "description_type": "Visual",
+  "description_text": "man opens his bag",
+  "duration": 1.18,
+  "end_time": 21.21,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-732d2c3f-04a1-4c03-93ba-2d6bc9893a1e.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 9408,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "extended",
+  "start_time": 20.03,
+  "transcript": [],
+  "updated_at": 20260130211001,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1e394dc9576e8cf45d4e"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130211017,
+  "description_type": "Visual",
+  "description_text": "The man was knocked out by the long-haired woman with a frying pan.",
+  "duration": 3.07,
+  "end_time": 25.12,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e654fc58-40e8-48d1-bfcd-ebd3dff4f6fe.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 24576,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 22.05,
+  "transcript": [],
+  "updated_at": 20260130211017,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1e4c4dc9576e8cf45e12"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130211036,
+  "description_type": "Visual",
+  "description_text": "The long-haired woman hid behind the dress form.",
+  "duration": 2.16,
+  "end_time": 29.21,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-75a8c68c-b434-474c-a14e-d6d9b51827f1.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 17280,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 27.05,
+  "transcript": [],
+  "updated_at": 20260130211036,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1e6e4dc9576e8cf46137"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130211110,
+  "description_type": "Visual",
+  "description_text": "The long-haired woman peeked out to check on the man lying on the ground.",
+  "duration": 3.14,
+  "end_time": 33.14,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-c6201ea3-c29c-4f3e-b961-f514b74b92db.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 25152,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 30,
+  "transcript": [],
+  "updated_at": 20260130211110,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1eb44dc9576e8cf46773"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130211220,
+  "description_type": "Visual",
+  "description_text": "The woman pushed the dress form closer and closer to the man.",
+  "duration": 2.83,
+  "end_time": 36.83,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-c7dbf01e-11f2-4f5b-86e0-50ef52a207af.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 22656,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 34,
+  "transcript": [],
+  "updated_at": 20260130211220,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1ec34dc9576e8cf46881"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130211235,
+  "description_type": "Visual",
+  "description_text": "The woman held the frying pan and kept moving closer to the man.",
+  "duration": 3.12,
+  "end_time": 41.12,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-9cba84a0-03d4-444f-a2be-56bc6483fb9b.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 24960,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 38,
+  "transcript": [],
+  "updated_at": 20260130211235,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1f114dc9576e8cf46fb2"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130211353,
+  "description_type": "Visual",
+  "description_text": "The woman gently poked the man with the frying pan to see if he would react.",
+  "duration": 3.6,
+  "end_time": 45.6,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-247cb164-b2d7-48ba-abec-fae1b7003227.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 28800,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 42,
+  "transcript": [],
+  "updated_at": 20260130211353,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1f554dc9576e8cf476b4"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130211501,
+  "description_type": "Visual",
+  "description_text": "The woman looked at the chameleon beside her.",
+  "duration": 2.3,
+  "end_time": 48.3,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-1d0d5fe9-050a-402c-bddb-f3aa48e3b3fd.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 18432,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 46,
+  "transcript": [],
+  "updated_at": 20260130211501,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1ffe4dc9576e8cf48248"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130211750,
+  "description_type": "Visual",
+  "description_text": "The woman turned the man's face slightly.",
+  "duration": 1.82,
+  "end_time": 51.88,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-c3348a4c-08cb-4da5-8bf0-247c66f392be.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 14592,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 50.06,
+  "transcript": [],
+  "updated_at": 20260130211750,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d20184dc9576e8cf484f0"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130211816,
+  "description_type": "Visual",
+  "description_text": "The woman looked at the chameleon, and the chameleon told her that only those with fangs are bad guys.",
+  "duration": 4.97,
+  "end_time": 59.98,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-600b8516-437e-4d10-9a74-dcc582be61db.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 39744,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 55.01,
+  "transcript": [],
+  "updated_at": 20260130211816,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d203c4dc9576e8cf48771"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130211852,
+  "description_type": "Visual",
+  "description_text": "The woman used the frying pan handle to check if the unconscious man had fangs.",
+  "duration": 3.67,
+  "end_time": 63.7,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6f9563fc-edb4-4c84-abee-4caa57f0988f.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 29376,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 60.03,
+  "transcript": [],
+  "updated_at": 20260130211852,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d204f4dc9576e8cf488f6"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130211911,
+  "description_type": "Visual",
+  "description_text": "The man didn't have any.",
+  "duration": 1.44,
+  "end_time": 65.45,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8d00dea3-18ed-479e-a4fc-11f4efa17ee7.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 11520,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 64.01,
+  "transcript": [],
+  "updated_at": 20260130211911,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d205e4dc9576e8cf489b4"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130211926,
+  "description_type": "Visual",
+  "description_text": "The woman used the frying pan handle to lift the man's bangs and let out a long sigh.",
+  "duration": 3.84,
+  "end_time": 69.92,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3f9cabc6-85e2-42f3-94b3-de86699a4f9d.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 30720,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 66.08,
+  "transcript": [],
+  "updated_at": 20260130211926,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d20794dc9576e8cf48bb7"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130211953,
+  "description_type": "Visual",
+  "description_text": "The woman stared at the man's face when suddenly he woke up, and she knocked him out again.",
+  "duration": 4.18,
+  "end_time": 82.27,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-58b8dc36-2a12-4aeb-8c9b-7ecbd5c4a924.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 33408,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 78.09,
+  "transcript": [],
+  "updated_at": 20260130211953,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d20d74dc9576e8cf492c5"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130212127,
+  "description_type": "Visual",
+  "description_text": "The woman tied the man up with her long hair, dragged him to the closet, and prepared to stuff him inside.",
+  "duration": 4.66,
+  "end_time": 91.66,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-2d4c979e-edfd-4353-85c2-f0e20c631d4a.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 37248,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 87,
+  "transcript": [],
+  "updated_at": 20260130212127,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d20ed4dc9576e8cf49385"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130212149,
+  "description_type": "Visual",
+  "description_text": "The woman tried every possible way to stuff the man into the closet.",
+  "duration": 3.58,
+  "end_time": 95.67,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-122805d1-d017-408d-92bd-020fbfc93569.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 28608,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 92.09,
+  "transcript": [],
+  "updated_at": 20260130212149,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d21034dc9576e8cf49640"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130212211,
+  "description_type": "Visual",
+  "description_text": "The woman thought the man was secured in the closet and turned to leave, but because the door wasn't properly closed, the man fell out and landed on top of her.",
+  "duration": 7.18,
+  "end_time": 105.18,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a94aa911-19e9-4404-8a59-afc47cf50ebb.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 57408,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 98,
+  "transcript": [],
+  "updated_at": 20260130212211,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d21394dc9576e8cf49c0e"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130212305,
+  "description_type": "Visual",
+  "description_text": "Finally, she managed to stuff the man inside, but his hand was still stuck outside. The woman pushed each finger in one by one until the man was completely shut inside the closet, and then blocked the door with a chair.",
+  "duration": 9.98,
+  "end_time": 115.03,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-96c7a3f2-87da-42b7-ae17-3643f3fb05d6.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 79872,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 105.05,
+  "transcript": [],
+  "updated_at": 20260130212305,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d21574dc9576e8cf49d87"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130212335,
+  "description_type": "Visual",
+  "description_text": "The woman started talking to herself in the mirror.",
+  "duration": 2.57,
+  "end_time": 118.58,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3f08f4b1-45a0-4230-a72d-16aca7554f4d.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 20544,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 116.01,
+  "transcript": [],
+  "updated_at": 20260130212335,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d21764dc9576e8cf49ea9"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130212406,
+  "description_type": "Visual",
+  "description_text": "The woman accidentally hit herself with the frying pan.",
+  "duration": 2.83,
+  "end_time": 133.89,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6316b9a4-a0ad-4934-8c6a-f6401eede795.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 22656,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 131.06,
+  "transcript": [],
+  "updated_at": 20260130212406,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d218a4dc9576e8cf4a06c"
+  },
+  "audio_description": {
+    "$oid": "697d0bce4dc9576e8cf2aad6"
+  },
+  "created_at": 20260130212426,
+  "description_type": "Visual",
+  "description_text": "Disney Ads",
+  "duration": 0.96,
+  "end_time": 135.02,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-323a20b9-5164-4fe3-b586-97d2eb4fd997.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697d0bce4dc9576e8cf2aad6",
+  "file_size_bytes": 7680,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 134.06,
+  "transcript": [],
+  "updated_at": 20260130212426,
+  "user": {
+    "$oid": "697cfb724dc9576e8cf1043c"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+}]

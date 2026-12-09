@@ -1,0 +1,210 @@
+[{
+  "_id": {
+    "$oid": "697cfbe24dc9576e8cf1076e"
+  },
+  "audio_description": {
+    "$oid": "697cfbe24dc9576e8cf1075a"
+  },
+  "created_at": 20260130184346,
+  "description_type": "Visual",
+  "description_text": "A pink sheet of paper on a white surface is folded corner to corner into a triangle, then unfolded to reveal a diagonal crease. It is folded again along the opposite diagonal, creating an X crease pattern. The edges are creased sharply, and the paper is smoothed to reinforce the folds. When opened, it reveals a 3D structure with creases.",
+  "duration": 17.28,
+  "end_time": 18.28,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-95ec1321-f45e-4e94-b39c-bd74ac84a81f.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697cfbe24dc9576e8cf1075a",
+  "file_size_bytes": 138240,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "inline",
+  "start_time": 1,
+  "transcript": [],
+  "updated_at": 20260130184346,
+  "user": {
+    "$oid": "697cfb114dc9576e8cf100c2"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfbe24dc9576e8cf10770"
+  },
+  "audio_description": {
+    "$oid": "697cfbe24dc9576e8cf1075a"
+  },
+  "created_at": 20260130184346,
+  "description_type": "Visual",
+  "description_text": "Hands fold the paper in half, fold the bottom edge to the  top edge, creating a crease line in the middle of the paper. After pressing for sharp creases, the paper is flipped and adjusted. ",
+  "duration": 8.86,
+  "end_time": 33.95,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-eb7d586c-7b1c-4aba-bb98-c65e6da26232.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697cfbe24dc9576e8cf1075a",
+  "file_size_bytes": 70848,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 25.09,
+  "transcript": [],
+  "updated_at": 20260130184346,
+  "user": {
+    "$oid": "697cfb114dc9576e8cf100c2"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfbe24dc9576e8cf10773"
+  },
+  "audio_description": {
+    "$oid": "697cfbe24dc9576e8cf1075a"
+  },
+  "created_at": 20260130184346,
+  "description_type": "Visual",
+  "description_text": "The hands fold the paper again, this time with another edges, creating another crease.The paper is unfolded again, displaying intersecting creases forming a cross.",
+  "duration": 8.35,
+  "end_time": 47.02,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-1ae4cc8a-4452-4430-b175-f7bfad7791e6.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697cfbe24dc9576e8cf1075a",
+  "file_size_bytes": 66816,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 38.67,
+  "transcript": [],
+  "updated_at": 20260130184346,
+  "user": {
+    "$oid": "697cfb114dc9576e8cf100c2"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfbe24dc9576e8cf10779"
+  },
+  "audio_description": {
+    "$oid": "697cfbe24dc9576e8cf1075a"
+  },
+  "created_at": 20260130184346,
+  "description_type": "Visual",
+  "description_text": "Follow one diagonal crease and fold only half of it. Press it to make sure it is neat and hold your finger in the center of the entire paper. Use another hand to find the vertical line of the top layer triangle and press it. Repeat the same step for another side. Fold the half of the diagonal cress and find the vertical line of the top layer triangle, creating a triangle structure with two hats.",
+  "duration": 19.94,
+  "end_time": 69.21,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-575aba5b-00b1-420d-a2a5-88c52ee5d5b1.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697cfbe24dc9576e8cf1075a",
+  "file_size_bytes": 159552,
+  "is_recorded": false,
+  "label": "scene 6",
+  "playback_type": "inline",
+  "start_time": 49.27,
+  "transcript": [],
+  "updated_at": 20260130184346,
+  "user": {
+    "$oid": "697cfb114dc9576e8cf100c2"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfbe24dc9576e8cf1077b"
+  },
+  "audio_description": {
+    "$oid": "697cfbe24dc9576e8cf1075a"
+  },
+  "created_at": 20260130184346,
+  "description_type": "Visual",
+  "description_text": "The hands make final adjustments to the folds, smoothing them out.",
+  "duration": 2.76,
+  "end_time": 73.86,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-11f3e8bb-f28e-4cbc-b1b0-1d04f618fe5c.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697cfbe24dc9576e8cf1075a",
+  "file_size_bytes": 22080,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 71.1,
+  "transcript": [],
+  "updated_at": 20260130184346,
+  "user": {
+    "$oid": "697cfb114dc9576e8cf100c2"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfbe24dc9576e8cf1077d"
+  },
+  "audio_description": {
+    "$oid": "697cfbe24dc9576e8cf1075a"
+  },
+  "created_at": 20260130184346,
+  "description_type": "Visual",
+  "description_text": "Flip the paper and make the large triangle pointed to the left, the fins to the right. Use a pen to draws small circle for an eye on top half of the paper near the left. Then fill left half of the circle. The paper now resembles a fish with a drawn eye and triangular fins.",
+  "duration": 12.96,
+  "end_time": 107.46,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a383301c-99ca-46a7-aa5f-b9a4acf5e64b.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697cfbe24dc9576e8cf1075a",
+  "file_size_bytes": 103680,
+  "is_recorded": false,
+  "label": "scene 9",
+  "playback_type": "inline",
+  "start_time": 94.5,
+  "transcript": [],
+  "updated_at": 20260130184346,
+  "user": {
+    "$oid": "697cfb114dc9576e8cf100c2"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d040d4dc9576e8cf1caf7"
+  },
+  "audio_description": {
+    "$oid": "697cfbe24dc9576e8cf1075a"
+  },
+  "created_at": 20260130191837,
+  "description_type": "Visual",
+  "description_text": "Hold the top layer of the triangle and fold the right corner of it toward the left, creating a small triangle. The right corner need to be on the left of the middle. Then repeat the step for the left side. Fold the left corner of the top layer. Align the edges of these two triangle and press it. Feel the the fish fins created by the two small triangle.",
+  "duration": 17.14,
+  "end_time": 91.17,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-db5accb2-b27b-4a80-8428-253218c6d926.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697cfbe24dc9576e8cf1075a",
+  "file_size_bytes": 137088,
+  "is_recorded": false,
+  "label": "scene 6",
+  "playback_type": "inline",
+  "start_time": 74.03,
+  "transcript": [],
+  "updated_at": 20260130191837,
+  "user": {
+    "$oid": "697cfb114dc9576e8cf100c2"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+}]

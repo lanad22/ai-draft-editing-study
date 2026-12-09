@@ -1,0 +1,210 @@
+[{
+  "_id": {
+    "$oid": "697d007c4dc9576e8cf1590a"
+  },
+  "audio_description": {
+    "$oid": "697cfeac4dc9576e8cf13008"
+  },
+  "created_at": 20260130190324,
+  "description_type": "Visual",
+  "description_text": "Cut off the top of the carrot and peel it.",
+  "duration": 2.02,
+  "end_time": 9.02,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-50f683f2-8b82-46ce-881a-616b1cc386e5.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfeac4dc9576e8cf13008",
+  "file_size_bytes": 16128,
+  "is_recorded": false,
+  "label": "Prepare the carrot before cut",
+  "playback_type": "inline",
+  "start_time": 7,
+  "transcript": [],
+  "updated_at": 20260130190324,
+  "user": {
+    "$oid": "697ae236c84c172fe4eab79b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d01774dc9576e8cf173ed"
+  },
+  "audio_description": {
+    "$oid": "697cfeac4dc9576e8cf13008"
+  },
+  "created_at": 20260130190735,
+  "description_type": "Visual",
+  "description_text": "Chop them into very small pieces, about the size of toothpicks, and then place them in a small bowl.",
+  "duration": 4.51,
+  "end_time": 16.52,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-972e2414-b534-49c7-bf79-3544cb84e5ce.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfeac4dc9576e8cf13008",
+  "file_size_bytes": 36096,
+  "is_recorded": false,
+  "label": "Chop and put them into a bowl",
+  "playback_type": "inline",
+  "start_time": 12.01,
+  "transcript": [],
+  "updated_at": 20260130190735,
+  "user": {
+    "$oid": "697ae236c84c172fe4eab79b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d021c4dc9576e8cf18968"
+  },
+  "audio_description": {
+    "$oid": "697cfeac4dc9576e8cf13008"
+  },
+  "created_at": 20260130191020,
+  "description_type": "Visual",
+  "description_text": "Continue chopping the cabbage into toothpick-sized pieces.",
+  "duration": 2.93,
+  "end_time": 32.2,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-97bafd42-6638-41d1-b2e1-a33d38ad80c8.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfeac4dc9576e8cf13008",
+  "file_size_bytes": 23424,
+  "is_recorded": false,
+  "label": "Cabbage chopping",
+  "playback_type": "inline",
+  "start_time": 29.27,
+  "transcript": [],
+  "updated_at": 20260130191020,
+  "user": {
+    "$oid": "697ae236c84c172fe4eab79b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d052d4dc9576e8cf1e76c"
+  },
+  "audio_description": {
+    "$oid": "697cfeac4dc9576e8cf13008"
+  },
+  "created_at": 20260130192325,
+  "description_type": "Visual",
+  "description_text": "Take a clean bowl. Add 3/4 cup of flour, then 1/2 teaspoon of baking powder, 1 teaspoon of salt, and 1 egg. Gradually add 3/4 cup of water and mix well until the batter is smooth and ready for frying",
+  "duration": 10.92,
+  "end_time": 57.96,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-54306f62-7f0a-4066-a9f1-aa5810f39000.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfeac4dc9576e8cf13008",
+  "file_size_bytes": 87360,
+  "is_recorded": false,
+  "label": "Continue putting them into a bowl",
+  "playback_type": "inline",
+  "start_time": 47.04,
+  "transcript": [],
+  "updated_at": 20260130192325,
+  "user": {
+    "$oid": "697ae236c84c172fe4eab79b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0ac54dc9576e8cf292eb"
+  },
+  "audio_description": {
+    "$oid": "697cfeac4dc9576e8cf13008"
+  },
+  "created_at": 20260130194717,
+  "description_type": "Visual",
+  "description_text": "Put them into a separate bowl, not the bowl with the carrots",
+  "duration": 2.98,
+  "end_time": 39.04,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-81b44cd6-3229-44e3-85b3-c4e92d806125.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfeac4dc9576e8cf13008",
+  "file_size_bytes": 23808,
+  "is_recorded": false,
+  "label": "Then putting them into a separate bowl",
+  "playback_type": "inline",
+  "start_time": 36.06,
+  "transcript": [],
+  "updated_at": 20260130194717,
+  "user": {
+    "$oid": "697ae236c84c172fe4eab79b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0b104dc9576e8cf298f7"
+  },
+  "audio_description": {
+    "$oid": "697cfeac4dc9576e8cf13008"
+  },
+  "created_at": 20260130194832,
+  "description_type": "Visual",
+  "description_text": "Add 3/4 cup of cabbage to the batter, followed by 1/2 cup of carrot. Mix well, then add 1/2 tablespoon of oil and combine.",
+  "duration": 6.67,
+  "end_time": 79.7,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-11318705-8227-4553-a349-61543494de1b.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfeac4dc9576e8cf13008",
+  "file_size_bytes": 53376,
+  "is_recorded": false,
+  "label": "Dipping cabbage and carrot into the mixed flour",
+  "playback_type": "inline",
+  "start_time": 73.03,
+  "transcript": [],
+  "updated_at": 20260130194832,
+  "user": {
+    "$oid": "697ae236c84c172fe4eab79b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0b984dc9576e8cf2a3c1"
+  },
+  "audio_description": {
+    "$oid": "697cfeac4dc9576e8cf13008"
+  },
+  "created_at": 20260130195048,
+  "description_type": "Visual",
+  "description_text": "Add the mixture to the pan and fry until fragrant and golden.",
+  "duration": 3.02,
+  "end_time": 96.55,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-0f4a02c5-87c4-4a5f-b23e-9968f0735fba.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cfeac4dc9576e8cf13008",
+  "file_size_bytes": 24192,
+  "is_recorded": false,
+  "label": "Prepare a pan with oil",
+  "playback_type": "inline",
+  "start_time": 93.53,
+  "transcript": [],
+  "updated_at": 20260130195048,
+  "user": {
+    "$oid": "697ae236c84c172fe4eab79b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+}]

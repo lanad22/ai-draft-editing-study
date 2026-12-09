@@ -1,0 +1,366 @@
+[
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86cae4"
+    },
+    "dialog_start_time": 0,
+    "dialog_end_time": 1.96,
+    "dialog_duration": 2.06,
+    "dialog_sequence_num": 1,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "Welcome to Two Minute Neuroscience, where I"
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86cae5"
+    },
+    "dialog_start_time": 2.16,
+    "dialog_end_time": 4.720000000000001,
+    "dialog_duration": 2.66,
+    "dialog_sequence_num": 2,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "simplistically explain neuroscience topics in two minutes or less."
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86cae6"
+    },
+    "dialog_start_time": 4.96,
+    "dialog_end_time": 7.58,
+    "dialog_duration": 2.72,
+    "dialog_sequence_num": 3,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "In this installment, I will discuss the neuron."
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86cae7"
+    },
+    "dialog_start_time": 9.53,
+    "dialog_end_time": 14.600000000000001,
+    "dialog_duration": 5.07,
+    "dialog_sequence_num": 4,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "This is a brain. Estimates vary. But right now, the best guess seems to be that our brains contain around 80% of the"
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86cae8"
+    },
+    "dialog_start_time": 14.72,
+    "dialog_end_time": 15.620000000000001,
+    "dialog_duration": 1,
+    "dialog_sequence_num": 5,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "85 billion neurons."
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86cae9"
+    },
+    "dialog_start_time": 16.72,
+    "dialog_end_time": 19.24,
+    "dialog_duration": 2.62,
+    "dialog_sequence_num": 6,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "The neuron is a nerve cell and it's the primary functional unit"
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86caea"
+    },
+    "dialog_start_time": 19.52,
+    "dialog_end_time": 26.06,
+    "dialog_duration": 6.54,
+    "dialog_sequence_num": 7,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "the nervous system. This is a generic image of a neuron. Neurons act come in all shapes and sizes, but this is the prototypical"
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86caeb"
+    },
+    "dialog_start_time": 26.24,
+    "dialog_end_time": 28.08,
+    "dialog_duration": 1.94,
+    "dialog_sequence_num": 8,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "version of a neuron that you'll often see in a textbook."
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86caec"
+    },
+    "dialog_start_time": 29.47,
+    "dialog_end_time": 37.379999999999995,
+    "dialog_duration": 7.91,
+    "dialog_sequence_num": 9,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "The structures extending from the left side of the neuron that look a little bit like tree branches are called dendrites. Dendrites are the area where neurons receive most of their information."
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86caed"
+    },
+    "dialog_start_time": 38.16,
+    "dialog_end_time": 44.4,
+    "dialog_duration": 6.34,
+    "dialog_sequence_num": 10,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "There are receptors on dendrites that are designed to pick up signals from other neurons that come in the form of chemicals called neurotransmitters."
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86caee"
+    },
+    "dialog_start_time": 44.9,
+    "dialog_end_time": 54.919999999999995,
+    "dialog_duration": 10.02,
+    "dialog_sequence_num": 11,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "Those signals picked up by dendrites cause electrical changes in a neuron that are interpreted in an area called the soma, or the cell body. body. The soma contains the nucleus, which contains"
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86caef"
+    },
+    "dialog_start_time": 55.28,
+    "dialog_end_time": 56.98,
+    "dialog_duration": 1.8,
+    "dialog_sequence_num": 12,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "DNA or genetic material of the cell."
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86caf0"
+    },
+    "dialog_start_time": 57.96,
+    "dialog_end_time": 61.6,
+    "dialog_duration": 3.74,
+    "dialog_sequence_num": 13,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "The soma takes all the information from the dendrites and puts it together in an area"
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86caf1"
+    },
+    "dialog_start_time": 61.7,
+    "dialog_end_time": 62.9,
+    "dialog_duration": 1.3,
+    "dialog_sequence_num": 14,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "called the axon hillock."
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86caf2"
+    },
+    "dialog_start_time": 63.85,
+    "dialog_end_time": 67.75,
+    "dialog_duration": 4,
+    "dialog_sequence_num": 15,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "If the signal coming from the dendrites is strong enough, then a signal is sent to the"
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86caf3"
+    },
+    "dialog_start_time": 67.85,
+    "dialog_end_time": 70.31,
+    "dialog_duration": 2.56,
+    "dialog_sequence_num": 16,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "next part of the neuron, which is called the axon."
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86caf4"
+    },
+    "dialog_start_time": 71.04,
+    "dialog_end_time": 71.94000000000001,
+    "dialog_duration": 1,
+    "dialog_sequence_num": 17,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "at this point, the"
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86caf5"
+    },
+    "dialog_start_time": 72.24,
+    "dialog_end_time": 73.36,
+    "dialog_duration": 1.22,
+    "dialog_sequence_num": 18,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "signal is called an action potential."
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86caf6"
+    },
+    "dialog_start_time": 74.75,
+    "dialog_end_time": 79.37,
+    "dialog_duration": 4.72,
+    "dialog_sequence_num": 19,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "The action potential travels down the axon, which is covered with myelin, an insulatory"
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86caf7"
+    },
+    "dialog_start_time": 79.47,
+    "dialog_end_time": 81.78000000000002,
+    "dialog_duration": 2.31,
+    "dialog_sequence_num": 20,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "material that helps to prevent the signal from getting out of the axon. from degrading."
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86caf8"
+    },
+    "dialog_start_time": 82.99000000000001,
+    "dialog_end_time": 87.43,
+    "dialog_duration": 4.54,
+    "dialog_sequence_num": 21,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "The last step for the action potential is the axon terminals, also known as synaptic"
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86caf9"
+    },
+    "dialog_start_time": 87.53,
+    "dialog_end_time": 87.71000000000001,
+    "dialog_duration": 0.28,
+    "dialog_sequence_num": 22,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "buttons."
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86cafa"
+    },
+    "dialog_start_time": 88.53,
+    "dialog_end_time": 92.41000000000001,
+    "dialog_duration": 3.98,
+    "dialog_sequence_num": 23,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "When the signal reaches the axon terminals, it can cause the release of neurotransmitter."
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86cafb"
+    },
+    "dialog_start_time": 93.23,
+    "dialog_end_time": 95.89000000000001,
+    "dialog_duration": 2.76,
+    "dialog_sequence_num": 24,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "These purple structures represent the dendrites of another neuron."
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86cafc"
+    },
+    "dialog_start_time": 96.39,
+    "dialog_end_time": 99.87,
+    "dialog_duration": 3.58,
+    "dialog_sequence_num": 25,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "When a neurotransmitter is released from axon terminals, it interacts with the receptors"
+  },
+  {
+    "_id": {
+      "$oid": "6976cc6f7ea21c9eac86cafd"
+    },
+    "dialog_start_time": 99.97,
+    "dialog_end_time": 103.49000000000001,
+    "dialog_duration": 3.62,
+    "dialog_sequence_num": 26,
+    "video": {
+      "$oid": "6976cc6fc251025834ab5fef"
+    },
+    "__v": 0,
+    "dialog_text": "on the dendrites of the next neuron, and then the process repeats with the next neuron."
+  }
+]

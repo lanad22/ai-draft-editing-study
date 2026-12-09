@@ -1,0 +1,690 @@
+[{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf11583"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "In a forest, a man named Flynn Rider with a satchel eyes a vine-clad tower between cliffs, then turns cautiously with an arrow.",
+  "duration": 5.88,
+  "end_time": 6.88,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-7cf93bfe-334c-440e-a7c7-acae1a441c31.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 47040,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "inline",
+  "start_time": 1,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf11584"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "\"Green tower between cliffs.\"",
+  "duration": 1.42,
+  "end_time": 10.58,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-7f6740f9-f5f6-4b14-bcfa-e26d9db052f8.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 11328,
+  "is_recorded": false,
+  "label": "scene 2",
+  "playback_type": "inline",
+  "start_time": 9.16,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf11585"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "\"Light shines through a window with flowers. Flynn climbs in, looking pleased. Rapunzel in a pink dress raises a frying pan defensively. The room has colorful murals and a mannequin.\"",
+  "duration": 8.57,
+  "end_time": 20.45,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-817516ae-8b35-44d8-9a3c-7e2abb218d10.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 68544,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "extended",
+  "start_time": 11.88,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf11586"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "Face down, bag nearby.",
+  "duration": 1.32,
+  "end_time": 30.2,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-4394dad0-84f1-4359-b5c1-6d918f587595.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 10560,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 28.88,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf11587"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "\"Rapunzel cautiously peeks over a purple object near a person on the floor, showing concern.\"",
+  "duration": 4.66,
+  "end_time": 35.58,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f12de2f6-d8dc-4dba-909d-98887a6526aa.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 37248,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "inline",
+  "start_time": 30.92,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf11588"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "\"Teal figure under pan.\"",
+  "duration": 1.37,
+  "end_time": 41.41,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-4f8df625-eb81-454d-bc29-14972e68ec4e.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 10944,
+  "is_recorded": false,
+  "label": "scene 6",
+  "playback_type": "inline",
+  "start_time": 40.04,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf11589"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "Rapunzel eyes wide with worry.",
+  "duration": 1.73,
+  "end_time": 44.25,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-340d69c8-3448-4e9f-9e02-d32f464e4e17.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 13824,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 42.52,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf1158a"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "Rapunzel holds pan; chameleon gazes up.",
+  "duration": 2.3,
+  "end_time": 46.9,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-de92158f-c5cd-46c6-b3c3-2d2309db29ec.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 18432,
+  "is_recorded": false,
+  "label": "scene 8",
+  "playback_type": "inline",
+  "start_time": 44.6,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf1158b"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "\"Face down on stone floor; pan held overhead.\"",
+  "duration": 2.06,
+  "end_time": 49.980000000000004,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-87bc4faa-c1e0-401c-bdf7-189bdf4ad90b.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 16512,
+  "is_recorded": false,
+  "label": "scene 9",
+  "playback_type": "inline",
+  "start_time": 47.92,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf1158c"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "\"Rapunzel holds pan in dim room.\"",
+  "duration": 1.66,
+  "end_time": 53.58,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-769bce93-1917-4af2-b6bf-cd56ddb88ec0.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 13248,
+  "is_recorded": false,
+  "label": "scene 10",
+  "playback_type": "inline",
+  "start_time": 51.92,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf1158d"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "Chameleon with a vivid red face and sharp teeth.",
+  "duration": 2.57,
+  "end_time": 57.49,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8708d2c4-adcc-48f6-975a-6be4264e106b.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 20544,
+  "is_recorded": false,
+  "label": "scene 11",
+  "playback_type": "inline",
+  "start_time": 54.92,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf1158e"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "A chameleon shifts to yellow-orange as it examines a drawing.",
+  "duration": 3.46,
+  "end_time": 62.38,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-507b025e-0fee-434b-97e2-3d6511bbda3a.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 27648,
+  "is_recorded": false,
+  "label": "scene 11",
+  "playback_type": "inline",
+  "start_time": 58.92,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf1158f"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "\"Rapunzel presses a frying pan to an unconscious man's face.\"",
+  "duration": 3.02,
+  "end_time": 61.1,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b2b6714b-0f50-4506-86f1-914d88713696.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 24192,
+  "is_recorded": false,
+  "label": "scene 12",
+  "playback_type": "extended",
+  "start_time": 58.08,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf11590"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "\"Flynn lies on the ground, eyes closed.\"",
+  "duration": 1.56,
+  "end_time": 66.48,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-153105b1-8341-4fae-9694-c17139186b73.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 12480,
+  "is_recorded": false,
+  "label": "scene 13",
+  "playback_type": "inline",
+  "start_time": 64.92,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf11591"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "Rapunzel holds a pan, looking curious then startled.",
+  "duration": 2.66,
+  "end_time": 71.82,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-c90737bc-92c6-4d55-843f-d7f0fc6ecbf6.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 21312,
+  "is_recorded": false,
+  "label": "scene 14",
+  "playback_type": "inline",
+  "start_time": 69.16,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf11593"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "Flynn opens his eyes with a big surprise.",
+  "duration": 1.97,
+  "end_time": 80.21,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-c07c72fa-bc18-4c68-a24a-ac3eb606a3a6.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 15744,
+  "is_recorded": false,
+  "label": "scene 17",
+  "playback_type": "extended",
+  "start_time": 78.24,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf11594"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "\"Rapunzel lifts pan.\"",
+  "duration": 1.18,
+  "end_time": 82.02,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-0673a89e-8ee9-486e-bfee-06a04cd10859.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 9408,
+  "is_recorded": false,
+  "label": "scene 18",
+  "playback_type": "inline",
+  "start_time": 80.84,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf11595"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "Rapunzel drags Flynn inside a wardrobe in a lavish room. After struggling to fit him in, she shuts the door and pushes in a revealed hand and seems satisfied.",
+  "duration": 7.44,
+  "end_time": 91.64,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d2a95411-c5ac-4a10-9188-6027a745882b.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 59520,
+  "is_recorded": false,
+  "label": "scene 19",
+  "playback_type": "inline",
+  "start_time": 84.2,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf11596"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "\"Rapunzel rushes to a wardrobe, pulling a green chair. She props it against the wardrobe, grabs a frying pan, and approaches a mirror. Her expression shifts from curiosity to a playful smile as she admires the pan.\"",
+  "duration": 10.75,
+  "end_time": 122.19,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-abd92af3-6b75-480a-852e-0a4e2af5b196.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 86016,
+  "is_recorded": false,
+  "label": "scene 20",
+  "playback_type": "extended",
+  "start_time": 111.44,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf11597"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Text on Screen",
+  "description_text": "Available on Disney+",
+  "duration": 1.75,
+  "end_time": 135.19,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-02163c1d-e27c-4fa8-aef4-c608842da65e.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 14016,
+  "is_recorded": false,
+  "label": "scene 21",
+  "playback_type": "extended",
+  "start_time": 133.44,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf11598"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Visual",
+  "description_text": "Tropical islands, snowy landscapes, and animated worlds fill the backdrop.",
+  "duration": 3.67,
+  "end_time": 137.10999999999999,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-479921f1-efd9-402c-9889-89e8a80a8122.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 29376,
+  "is_recorded": false,
+  "label": "scene 21",
+  "playback_type": "extended",
+  "start_time": 133.44,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfd444dc9576e8cf11599"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130184940,
+  "description_type": "Text on Screen",
+  "description_text": "KIDS",
+  "duration": 0.55,
+  "end_time": 134.99,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-8749cc4e-5dae-419a-956a-bf37681c9276.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 4416,
+  "is_recorded": false,
+  "label": "scene 21",
+  "playback_type": "inline",
+  "start_time": 134.44,
+  "transcript": [],
+  "updated_at": 20260130184940,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cfee74dc9576e8cf134e9"
+  },
+  "audio_description": {
+    "$oid": "697cfd444dc9576e8cf1157f"
+  },
+  "created_at": 20260130185639,
+  "description_type": "Visual",
+  "description_text": "Rapunzel hit Flynn with a frying pan. ",
+  "duration": 1.94,
+  "end_time": 24.96,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-32ab9a2a-2c4d-4e92-9352-dd5d47216532.mp3",
+  "file_path": "./audio/JXnAd8bofTo/697cfd444dc9576e8cf1157f",
+  "file_size_bytes": 15552,
+  "is_recorded": false,
+  "label": "hit with a pan",
+  "playback_type": "inline",
+  "start_time": 23.02,
+  "transcript": [],
+  "updated_at": 20260130185639,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "69741c35c251025834ab584c"
+  },
+  "__v": 0
+}]

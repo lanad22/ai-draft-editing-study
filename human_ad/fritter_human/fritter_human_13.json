@@ -1,0 +1,360 @@
+[{
+  "_id": {
+    "$oid": "697d03ac4dc9576e8cf1bde8"
+  },
+  "audio_description": {
+    "$oid": "697cff284dc9576e8cf13ae7"
+  },
+  "created_at": 20260130191700,
+  "description_type": "Visual",
+  "description_text": "A plate of fritters and a small dip cup of tomato ketchup is shown to be neatly plated.",
+  "duration": 4.34,
+  "end_time": 5.39,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d27c009f-f41a-47bc-bf5d-1afcaa4d9fb3.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cff284dc9576e8cf13ae7",
+  "file_size_bytes": 34752,
+  "is_recorded": false,
+  "label": "plated fritters",
+  "playback_type": "inline",
+  "start_time": 1.05,
+  "transcript": [],
+  "updated_at": 20260130191700,
+  "user": {
+    "$oid": "697cff204dc9576e8cf13983"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d03ed4dc9576e8cf1c6fe"
+  },
+  "audio_description": {
+    "$oid": "697cff284dc9576e8cf13ae7"
+  },
+  "created_at": 20260130191805,
+  "description_type": "Visual",
+  "description_text": "Half of a medium-sized carrot is clearly peeled, cut into thin strips similar to the width of being grated, and placed in a small glass bowl.",
+  "duration": 6.65,
+  "end_time": 16,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-ba5a7dd6-423a-4497-84e5-39061dd5c982.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cff284dc9576e8cf13ae7",
+  "file_size_bytes": 53184,
+  "is_recorded": false,
+  "label": "carrots",
+  "playback_type": "inline",
+  "start_time": 9.35,
+  "transcript": [],
+  "updated_at": 20260130191805,
+  "user": {
+    "$oid": "697cff204dc9576e8cf13983"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d044f4dc9576e8cf1d3c7"
+  },
+  "audio_description": {
+    "$oid": "697cff284dc9576e8cf13ae7"
+  },
+  "created_at": 20260130191943,
+  "description_type": "Visual",
+  "description_text": "A quarter of a cabbage is finely chopped into thin strips, similar to the carrot's pieces, and placed into another medium-sized bowl.",
+  "duration": 6.74,
+  "end_time": 35.76,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-629d26b5-a0e3-4b97-a2ef-1dbeaaebf486.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cff284dc9576e8cf13ae7",
+  "file_size_bytes": 53952,
+  "is_recorded": false,
+  "label": "cabbage cut",
+  "playback_type": "inline",
+  "start_time": 29.02,
+  "transcript": [],
+  "updated_at": 20260130191943,
+  "user": {
+    "$oid": "697cff204dc9576e8cf13983"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d063e4dc9576e8cf207c9"
+  },
+  "audio_description": {
+    "$oid": "697cff284dc9576e8cf13ae7"
+  },
+  "created_at": 20260130192758,
+  "description_type": "Visual",
+  "description_text": "In a separate big bowl, add 3/4th cup of flour, add half a teaspoon of baking powder, a teaspoon of salt, and an egg along with the yolk and mix with 3 quarter's of a cup of water, adding the water gradually while mixing the batter.",
+  "duration": 11.93,
+  "end_time": 53.94,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-2d7c4e98-3a47-4022-8805-64f35f9ed8b4.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cff284dc9576e8cf13ae7",
+  "file_size_bytes": 95424,
+  "is_recorded": false,
+  "label": "mixing batter",
+  "playback_type": "inline",
+  "start_time": 42.01,
+  "transcript": [],
+  "updated_at": 20260130192758,
+  "user": {
+    "$oid": "697cff204dc9576e8cf13983"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d06754dc9576e8cf20fcd"
+  },
+  "audio_description": {
+    "$oid": "697cff284dc9576e8cf13ae7"
+  },
+  "created_at": 20260130192853,
+  "description_type": "Visual",
+  "description_text": "add the 3/4th cup of cabbage that was cut and kept aside earlier to the batter.",
+  "duration": 4.15,
+  "end_time": 76.15,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-4cdbf11d-cb98-4993-b330-23ee829c6265.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cff284dc9576e8cf13ae7",
+  "file_size_bytes": 33216,
+  "is_recorded": false,
+  "label": "cut cabbage",
+  "playback_type": "inline",
+  "start_time": 72,
+  "transcript": [],
+  "updated_at": 20260130192853,
+  "user": {
+    "$oid": "697cff204dc9576e8cf13983"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d06a84dc9576e8cf21550"
+  },
+  "audio_description": {
+    "$oid": "697cff284dc9576e8cf13ae7"
+  },
+  "created_at": 20260130192944,
+  "description_type": "Visual",
+  "description_text": "dd the 1/2 cup cut carrot to the batter and mix it thoroughly.",
+  "duration": 3.5,
+  "end_time": 79.57,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-5618acbd-6959-4bda-8760-746b26d3f88a.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cff284dc9576e8cf13ae7",
+  "file_size_bytes": 28032,
+  "is_recorded": false,
+  "label": "cut carrot",
+  "playback_type": "extended",
+  "start_time": 76.07,
+  "transcript": [],
+  "updated_at": 20260130192944,
+  "user": {
+    "$oid": "697cff204dc9576e8cf13983"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d06c44dc9576e8cf21945"
+  },
+  "audio_description": {
+    "$oid": "697cff284dc9576e8cf13ae7"
+  },
+  "created_at": 20260130193012,
+  "description_type": "Visual",
+  "description_text": "add half a tablespoon of oil to the batter and mix.",
+  "duration": 2.74,
+  "end_time": 82.78,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-074cc46c-ea27-46c3-9505-6e452be86e7f.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cff284dc9576e8cf13ae7",
+  "file_size_bytes": 21888,
+  "is_recorded": false,
+  "label": "oil",
+  "playback_type": "inline",
+  "start_time": 80.04,
+  "transcript": [],
+  "updated_at": 20260130193012,
+  "user": {
+    "$oid": "697cff204dc9576e8cf13983"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d06d94dc9576e8cf21bfa"
+  },
+  "audio_description": {
+    "$oid": "697cff284dc9576e8cf13ae7"
+  },
+  "created_at": 20260130193033,
+  "description_type": "Visual",
+  "description_text": "Fry both sides till golden brown in colour.",
+  "duration": 2.09,
+  "end_time": 90.11,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-587b1877-02ba-4e9e-99b0-48af20813cd1.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cff284dc9576e8cf13ae7",
+  "file_size_bytes": 16704,
+  "is_recorded": false,
+  "label": "fry",
+  "playback_type": "inline",
+  "start_time": 88.02,
+  "transcript": [],
+  "updated_at": 20260130193033,
+  "user": {
+    "$oid": "697cff204dc9576e8cf13983"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d06fd4dc9576e8cf220b4"
+  },
+  "audio_description": {
+    "$oid": "697cff284dc9576e8cf13ae7"
+  },
+  "created_at": 20260130193109,
+  "description_type": "Visual",
+  "description_text": "flip the fritters to fry them on the other side with the help of tongs or wooden chopsticks.",
+  "duration": 4.1,
+  "end_time": 98.11,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-9ec3e0c3-8872-4741-bdd5-3594ec3a549c.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cff284dc9576e8cf13ae7",
+  "file_size_bytes": 32832,
+  "is_recorded": false,
+  "label": "flip and fry",
+  "playback_type": "inline",
+  "start_time": 94.01,
+  "transcript": [],
+  "updated_at": 20260130193109,
+  "user": {
+    "$oid": "697cff204dc9576e8cf13983"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d07234dc9576e8cf22660"
+  },
+  "audio_description": {
+    "$oid": "697cff284dc9576e8cf13ae7"
+  },
+  "created_at": 20260130193147,
+  "description_type": "Visual",
+  "description_text": "lip them again to check their colour to be golden brown.",
+  "duration": 2.74,
+  "end_time": 106.83,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-199fab5a-a79f-4f67-b18a-5406221f8aa6.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cff284dc9576e8cf13ae7",
+  "file_size_bytes": 21888,
+  "is_recorded": false,
+  "label": "flip and fry again",
+  "playback_type": "inline",
+  "start_time": 104.09,
+  "transcript": [],
+  "updated_at": 20260130193147,
+  "user": {
+    "$oid": "697cff204dc9576e8cf13983"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d07734dc9576e8cf231af"
+  },
+  "audio_description": {
+    "$oid": "697cff284dc9576e8cf13ae7"
+  },
+  "created_at": 20260130193307,
+  "description_type": "Visual",
+  "description_text": "take them out and place them on paper towels in a plate to let the paper towels absorb the excess oil from the fritters.",
+  "duration": 5.38,
+  "end_time": 113.42,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-bba67f6d-d1d6-4cf0-94cd-d0580e8dd270.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cff284dc9576e8cf13ae7",
+  "file_size_bytes": 43008,
+  "is_recorded": false,
+  "label": "paper towels",
+  "playback_type": "inline",
+  "start_time": 108.04,
+  "transcript": [],
+  "updated_at": 20260130193307,
+  "user": {
+    "$oid": "697cff204dc9576e8cf13983"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d079f4dc9576e8cf2373d"
+  },
+  "audio_description": {
+    "$oid": "697cff284dc9576e8cf13ae7"
+  },
+  "created_at": 20260130193351,
+  "description_type": "Text on Screen",
+  "description_text": "thank you for watching and please subscribe for more videos.",
+  "duration": 2.74,
+  "end_time": 118.75,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-ae482e7f-8fda-47cd-9d19-6fd75af67693.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697cff284dc9576e8cf13ae7",
+  "file_size_bytes": 21888,
+  "is_recorded": false,
+  "label": "sub",
+  "playback_type": "inline",
+  "start_time": 116.01,
+  "transcript": [],
+  "updated_at": 20260130193351,
+  "user": {
+    "$oid": "697cff204dc9576e8cf13983"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+}]

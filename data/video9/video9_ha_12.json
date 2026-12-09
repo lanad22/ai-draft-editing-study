@@ -1,0 +1,270 @@
+[{
+  "_id": {
+    "$oid": "697d24544dc9576e8cf4cc1b"
+  },
+  "audio_description": {
+    "$oid": "697d24544dc9576e8cf4cc10"
+  },
+  "created_at": 20260130213620,
+  "description_type": "Visual",
+  "description_text": "Position your paper as a diamond with a point toward you, then fold that bottom point up to the top to make a triangle.",
+  "duration": 5.76,
+  "end_time": 5.76,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-792b3ed0-ea05-40f7-9c5c-d75db3d1c723.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d24544dc9576e8cf4cc10",
+  "file_size_bytes": 46080,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "inline",
+  "start_time": 0,
+  "transcript": [],
+  "updated_at": 20260130213620,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d24544dc9576e8cf4cc1c"
+  },
+  "audio_description": {
+    "$oid": "697d24544dc9576e8cf4cc10"
+  },
+  "created_at": 20260130213620,
+  "description_type": "Visual",
+  "description_text": "Unfold to reveal the crease, rotate 90 degrees so the crease is vertical and the paper is a diamond, fold the bottom corner up to the top to make a triangle and crease, then unfold to reveal an X-shaped crease and rotate 45 degrees back to a square.",
+  "duration": 12.53,
+  "end_time": 23.4,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3cbc23a4-b566-4b62-b191-f73035037c6b.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d24544dc9576e8cf4cc10",
+  "file_size_bytes": 100224,
+  "is_recorded": false,
+  "label": "scene 2",
+  "playback_type": "inline",
+  "start_time": 10.87,
+  "transcript": [],
+  "updated_at": 20260130213620,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d24544dc9576e8cf4cc1d"
+  },
+  "audio_description": {
+    "$oid": "697d24544dc9576e8cf4cc10"
+  },
+  "created_at": 20260130213620,
+  "description_type": "Visual",
+  "description_text": "Take the bottom edge of the square and fold it over to meet the top edge to make a smaller recetangle. Crease firmly.",
+  "duration": 5.74,
+  "end_time": 31.04,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-378a7bfd-00a8-4cf2-8000-e975122fdf3f.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d24544dc9576e8cf4cc10",
+  "file_size_bytes": 45888,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 25.3,
+  "transcript": [],
+  "updated_at": 20260130213620,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d24544dc9576e8cf4cc1e"
+  },
+  "audio_description": {
+    "$oid": "697d24544dc9576e8cf4cc10"
+  },
+  "created_at": 20260130213620,
+  "description_type": "Visual",
+  "description_text": "Unfold the paper. Turn the paper 90 degree so the crease from the rectangle is vertical.",
+  "duration": 4.63,
+  "end_time": 37.13,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-96c4b44e-2955-43e2-8531-03275434ece0.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d24544dc9576e8cf4cc10",
+  "file_size_bytes": 37056,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 32.5,
+  "transcript": [],
+  "updated_at": 20260130213620,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d24544dc9576e8cf4cc1f"
+  },
+  "audio_description": {
+    "$oid": "697d24544dc9576e8cf4cc10"
+  },
+  "created_at": 20260130213620,
+  "description_type": "Visual",
+  "description_text": "Start with the paper as a square, fold the bottom edge up to the top edge to form a rectangle and crease firmly. Unfold",
+  "duration": 5.71,
+  "end_time": 43.410000000000004,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f001d17b-3b85-4ec5-a7ee-e16d31a3a448.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d24544dc9576e8cf4cc10",
+  "file_size_bytes": 45696,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "inline",
+  "start_time": 37.7,
+  "transcript": [],
+  "updated_at": 20260130213620,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d24544dc9576e8cf4cc20"
+  },
+  "audio_description": {
+    "$oid": "697d24544dc9576e8cf4cc10"
+  },
+  "created_at": 20260130213620,
+  "description_type": "Visual",
+  "description_text": "With the paper as a square, fold the top right corner diagonally toward the bottom left corner to begin forming a triangle, stop at the vertical center crease, then flatten the small triangle on the right while guiding the top corner down toward the bottom right, forming an open tent shape. Bring the top flap towards the center and crease firmly",
+  "duration": 15.94,
+  "end_time": 62.64,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6baa7183-dc43-4ad9-ab56-40eb10443bf1.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d24544dc9576e8cf4cc10",
+  "file_size_bytes": 127488,
+  "is_recorded": false,
+  "label": "scene 6",
+  "playback_type": "inline",
+  "start_time": 46.7,
+  "transcript": [],
+  "updated_at": 20260130213620,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d24544dc9576e8cf4cc21"
+  },
+  "audio_description": {
+    "$oid": "697d24544dc9576e8cf4cc10"
+  },
+  "created_at": 20260130213620,
+  "description_type": "Visual",
+  "description_text": "Repeat the same steps on the other side as a mirror image. The paper now is a triangle and has two layers.\"",
+  "duration": 5.57,
+  "end_time": 68.67,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-316ad7b2-8ee7-4464-b032-8bbe50702b97.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d24544dc9576e8cf4cc10",
+  "file_size_bytes": 44544,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 63.1,
+  "transcript": [],
+  "updated_at": 20260130213620,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d24544dc9576e8cf4cc22"
+  },
+  "audio_description": {
+    "$oid": "697d24544dc9576e8cf4cc10"
+  },
+  "created_at": 20260130213620,
+  "description_type": "Visual",
+  "description_text": "Fold the bottom right corner along a 60-degree angle so that it crosses over to the other side of the center line.\nMirror this step with the bottom left corner.",
+  "duration": 7.92,
+  "end_time": 77.32,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-1ca89200-b834-4d69-a56c-510fbe192112.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d24544dc9576e8cf4cc10",
+  "file_size_bytes": 63360,
+  "is_recorded": false,
+  "label": "scene 8",
+  "playback_type": "inline",
+  "start_time": 69.4,
+  "transcript": [],
+  "updated_at": 20260130213620,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d24544dc9576e8cf4cc23"
+  },
+  "audio_description": {
+    "$oid": "697d24544dc9576e8cf4cc10"
+  },
+  "created_at": 20260130213620,
+  "description_type": "Visual",
+  "description_text": "Flip the origami over. The triangular paper now resembles a fish shape with a smaller triangle as the tail. Use a pen to draw a small circle on the paper, near the pointed end. The circle is filled in to create the appearance of an eye on the fish. The fish shape is complete, with a distinct eye drawn on the pink paper.",
+  "duration": 15.82,
+  "end_time": 110.32,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-62596158-763b-465c-9e12-13af85ae4c36.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d24544dc9576e8cf4cc10",
+  "file_size_bytes": 126528,
+  "is_recorded": false,
+  "label": "scene 9",
+  "playback_type": "inline",
+  "start_time": 94.5,
+  "transcript": [],
+  "updated_at": 20260130213620,
+  "user": {
+    "$oid": "697cfbc44dc9576e8cf1058a"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+}]

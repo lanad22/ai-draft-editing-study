@@ -1,0 +1,180 @@
+[{
+  "_id": {
+    "$oid": "697d164f4dc9576e8cf39e6e"
+  },
+  "audio_description": {
+    "$oid": "697d15eb4dc9576e8cf39212"
+  },
+  "created_at": 20260130203631,
+  "description_type": "Visual",
+  "description_text": "Crispy cabbage and carrot fritters are served with a pan of  tomato jam.",
+  "duration": 3.55,
+  "end_time": 3.59,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-9086cf95-1962-4ac1-b0e4-b4a5231ec181.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d15eb4dc9576e8cf39212",
+  "file_size_bytes": 28416,
+  "is_recorded": false,
+  "label": "Intro",
+  "playback_type": "extended",
+  "start_time": 0.04,
+  "transcript": [],
+  "updated_at": 20260130203631,
+  "user": {
+    "$oid": "697cfcf14dc9576e8cf11134"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d170e4dc9576e8cf3b29e"
+  },
+  "audio_description": {
+    "$oid": "697d15eb4dc9576e8cf39212"
+  },
+  "created_at": 20260130203942,
+  "description_type": "Visual",
+  "description_text": "One carrot is shown. Use a knife to remove the top of the red carrot, and speel its surface.",
+  "duration": 4.46,
+  "end_time": 9.53,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-4e85d45b-22ae-49c8-9ca4-d32e52fa1b6d.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d15eb4dc9576e8cf39212",
+  "file_size_bytes": 35712,
+  "is_recorded": false,
+  "label": "step1",
+  "playback_type": "extended",
+  "start_time": 5.07,
+  "transcript": [],
+  "updated_at": 20260130203942,
+  "user": {
+    "$oid": "697cfcf14dc9576e8cf11134"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d17b04dc9576e8cf3c8e8"
+  },
+  "audio_description": {
+    "$oid": "697d15eb4dc9576e8cf39212"
+  },
+  "created_at": 20260130204224,
+  "description_type": "Visual",
+  "description_text": "One hand is grasping the carrot, another one use the knife, cut a piece of carrot and the cut it into strips.",
+  "duration": 5.16,
+  "end_time": 21.23,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-305fb367-575a-4c0c-97fc-32c072e49527.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d15eb4dc9576e8cf39212",
+  "file_size_bytes": 41280,
+  "is_recorded": false,
+  "label": "step2",
+  "playback_type": "inline",
+  "start_time": 16.07,
+  "transcript": [],
+  "updated_at": 20260130204224,
+  "user": {
+    "$oid": "697cfcf14dc9576e8cf11134"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18b44dc9576e8cf3dc0b"
+  },
+  "audio_description": {
+    "$oid": "697d15eb4dc9576e8cf39212"
+  },
+  "created_at": 20260130204644,
+  "description_type": "Visual",
+  "description_text": "Then the carrot strips are moved into a bown. The hand grasp a cabagge and cut it in half, and then cut the half one from its side into strips.",
+  "duration": 6.41,
+  "end_time": 34.42,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8e757cd5-2824-42e1-8db4-7f79398c9347.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d15eb4dc9576e8cf39212",
+  "file_size_bytes": 51264,
+  "is_recorded": false,
+  "label": "Cabbage",
+  "playback_type": "inline",
+  "start_time": 28.01,
+  "transcript": [],
+  "updated_at": 20260130204644,
+  "user": {
+    "$oid": "697cfcf14dc9576e8cf11134"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1ae04dc9576e8cf40d25"
+  },
+  "audio_description": {
+    "$oid": "697d15eb4dc9576e8cf39212"
+  },
+  "created_at": 20260130205600,
+  "description_type": "Visual",
+  "description_text": "The recipt is writen \"3 quaters cup of flour, a half teaspoon baking powder, one teaspoon salt, one egg\". \r\nThe hands put them together, stir it using a chopstick, and add 3 quaters cup of water gradually.",
+  "duration": 10.2,
+  "end_time": 83.24,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d75f4edc-0e51-40c2-a43d-d6d6352a6208.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d15eb4dc9576e8cf39212",
+  "file_size_bytes": 81600,
+  "is_recorded": false,
+  "label": "receipt and process",
+  "playback_type": "extended",
+  "start_time": 73.04,
+  "transcript": [],
+  "updated_at": 20260130205600,
+  "user": {
+    "$oid": "697cfcf14dc9576e8cf11134"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1b454dc9576e8cf418c6"
+  },
+  "audio_description": {
+    "$oid": "697d15eb4dc9576e8cf39212"
+  },
+  "created_at": 20260130205741,
+  "description_type": "Visual",
+  "description_text": "Add a half tbs oil and half of the carrot and cabbage stirps, stir them together.",
+  "duration": 4.1,
+  "end_time": 99.18,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-39a36011-3526-4dac-9c44-fc2e0a95e269.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d15eb4dc9576e8cf39212",
+  "file_size_bytes": 32832,
+  "is_recorded": false,
+  "label": "Cook",
+  "playback_type": "inline",
+  "start_time": 95.08,
+  "transcript": [],
+  "updated_at": 20260130205741,
+  "user": {
+    "$oid": "697cfcf14dc9576e8cf11134"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+}]

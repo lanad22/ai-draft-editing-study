@@ -1,0 +1,240 @@
+[{
+  "_id": {
+    "$oid": "697d151e4dc9576e8cf37e7c"
+  },
+  "audio_description": {
+    "$oid": "697d151e4dc9576e8cf37e5d"
+  },
+  "created_at": 20260130203126,
+  "description_type": "Visual",
+  "description_text": "A pink sheet of paper is folded diagonally into a triangle, unfolded and  then folded again along the opposite diagonal. Forming two crease line across the rectangle.",
+  "duration": 9.24,
+  "end_time": 10.24,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-718da5f9-d054-4b42-b972-31d096be678b.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d151e4dc9576e8cf37e5d",
+  "file_size_bytes": 73920,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "inline",
+  "start_time": 1,
+  "transcript": [],
+  "updated_at": 20260130203126,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d151e4dc9576e8cf37e7e"
+  },
+  "audio_description": {
+    "$oid": "697d151e4dc9576e8cf37e5d"
+  },
+  "created_at": 20260130203126,
+  "description_type": "Visual",
+  "description_text": "Fold a pink paper in half horizontally and vertically along the bimedian of a square, creating two perpendicular crease lines. ",
+  "duration": 6.91,
+  "end_time": 32.21,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-db661761-138c-4bff-a737-aaf397ccb612.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d151e4dc9576e8cf37e5d",
+  "file_size_bytes": 55296,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 25.3,
+  "transcript": [],
+  "updated_at": 20260130203126,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d151e4dc9576e8cf37e81"
+  },
+  "audio_description": {
+    "$oid": "697d151e4dc9576e8cf37e5d"
+  },
+  "created_at": 20260130203126,
+  "description_type": "Visual",
+  "description_text": "The hands fold the paper again, this time diagonally, creating another crease.",
+  "duration": 3.98,
+  "end_time": 44.48,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-69d9b147-264d-4d55-a56b-ce0ed48ab341.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d151e4dc9576e8cf37e5d",
+  "file_size_bytes": 31872,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 40.5,
+  "transcript": [],
+  "updated_at": 20260130203126,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d151e4dc9576e8cf37e88"
+  },
+  "audio_description": {
+    "$oid": "697d151e4dc9576e8cf37e5d"
+  },
+  "created_at": 20260130203126,
+  "description_type": "Visual",
+  "description_text": "Fold the paper into two overlapping triangulars along the crease lines. A flap is created by lifting a section, giving the paper a complex, layered appearance.",
+  "duration": 8.33,
+  "end_time": 70.93,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d70acf6c-b206-4f28-ba5d-10dc52fbc98c.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d151e4dc9576e8cf37e5d",
+  "file_size_bytes": 66624,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 62.6,
+  "transcript": [],
+  "updated_at": 20260130203126,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d151e4dc9576e8cf37e89"
+  },
+  "audio_description": {
+    "$oid": "697d151e4dc9576e8cf37e5d"
+  },
+  "created_at": 20260130203126,
+  "description_type": "Visual",
+  "description_text": "The hands make final adjustments to the folds, smoothing them out.",
+  "duration": 2.76,
+  "end_time": 73.86,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-11f3e8bb-f28e-4cbc-b1b0-1d04f618fe5c.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d151e4dc9576e8cf37e5d",
+  "file_size_bytes": 22080,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 71.1,
+  "transcript": [],
+  "updated_at": 20260130203126,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d19d24dc9576e8cf3f2be"
+  },
+  "audio_description": {
+    "$oid": "697d151e4dc9576e8cf37e5d"
+  },
+  "created_at": 20260130205130,
+  "description_type": "Visual",
+  "description_text": "From the center of paper where all crease lines pass, and along half of the diagonal, flip the paper towards the side of square. ",
+  "duration": 6,
+  "end_time": 57.04,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-772aef4d-6f8f-4ea7-be2d-4dc8ce174437.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d151e4dc9576e8cf37e5d",
+  "file_size_bytes": 48000,
+  "is_recorded": false,
+  "label": "form one triangle",
+  "playback_type": "inline",
+  "start_time": 51.04,
+  "transcript": [],
+  "updated_at": 20260130205130,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1bd74dc9576e8cf42869"
+  },
+  "audio_description": {
+    "$oid": "697d151e4dc9576e8cf37e5d"
+  },
+  "created_at": 20260130210007,
+  "description_type": "Visual",
+  "description_text": "Fold one edge of the triangle towards the center forming a smaller triangle in the center and do that on the other side to make them overlap and forming a small scissor-like shape extending out of the longest shape of the triangle.",
+  "duration": 11.23,
+  "end_time": 86.3,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b5fa3b80-edf0-4ac6-9d3c-e1d447813cde.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d151e4dc9576e8cf37e5d",
+  "file_size_bytes": 89856,
+  "is_recorded": false,
+  "label": "fish tail",
+  "playback_type": "inline",
+  "start_time": 75.07,
+  "transcript": [],
+  "updated_at": 20260130210007,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d1c294dc9576e8cf4330d"
+  },
+  "audio_description": {
+    "$oid": "697d151e4dc9576e8cf37e5d"
+  },
+  "created_at": 20260130210129,
+  "description_type": "Visual",
+  "description_text": "Draw and fill in a small circle for an eye. The paper now resembles a fish with a drawn eye and triangular fins.",
+  "duration": 5.66,
+  "end_time": 104.73,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-bbd24af8-f090-42ab-b082-677d8b0468ac.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d151e4dc9576e8cf37e5d",
+  "file_size_bytes": 45312,
+  "is_recorded": false,
+  "label": "draw eyes",
+  "playback_type": "inline",
+  "start_time": 99.07,
+  "transcript": [],
+  "updated_at": 20260130210129,
+  "user": {
+    "$oid": "697cfbba4dc9576e8cf1056e"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+}]

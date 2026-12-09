@@ -1,0 +1,480 @@
+[{
+  "_id": {
+    "$oid": "697d0d634dc9576e8cf2e013"
+  },
+  "audio_description": {
+    "$oid": "697d0d154dc9576e8cf2d20f"
+  },
+  "created_at": 20260130195827,
+  "description_type": "Visual",
+  "description_text": "Put Potatoes into a pot with boiled water",
+  "duration": 2.3,
+  "end_time": 8.37,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-fb4315dd-5b4c-4505-aea2-25c857a352e5.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d0d154dc9576e8cf2d20f",
+  "file_size_bytes": 18432,
+  "is_recorded": false,
+  "label": "1",
+  "playback_type": "inline",
+  "start_time": 6.07,
+  "transcript": [],
+  "updated_at": 20260130195827,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0dc34dc9576e8cf2ea7a"
+  },
+  "audio_description": {
+    "$oid": "697d0d154dc9576e8cf2d20f"
+  },
+  "created_at": 20260130200003,
+  "description_type": "Visual",
+  "description_text": "After water boiling up, the scene become smoky around",
+  "duration": 2.83,
+  "end_time": 15.89,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d8abe40e-6eb7-49da-a3ab-37f4911749b1.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d0d154dc9576e8cf2d20f",
+  "file_size_bytes": 22656,
+  "is_recorded": false,
+  "label": "2",
+  "playback_type": "inline",
+  "start_time": 13.06,
+  "transcript": [],
+  "updated_at": 20260130200003,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0f504dc9576e8cf30686"
+  },
+  "audio_description": {
+    "$oid": "697d0d154dc9576e8cf2d20f"
+  },
+  "created_at": 20260130200640,
+  "description_type": "Visual",
+  "description_text": "Pour the cooked potatoes into the strainer",
+  "duration": 2.11,
+  "end_time": 22.15,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d95a3b50-9b6a-42d8-9a04-c1b5c749c03c.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d0d154dc9576e8cf2d20f",
+  "file_size_bytes": 16896,
+  "is_recorded": false,
+  "label": "3",
+  "playback_type": "inline",
+  "start_time": 20.04,
+  "transcript": [],
+  "updated_at": 20260130200640,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0fb44dc9576e8cf30d08"
+  },
+  "audio_description": {
+    "$oid": "697d0d154dc9576e8cf2d20f"
+  },
+  "created_at": 20260130200820,
+  "description_type": "Visual",
+  "description_text": "Then chop them into chunk and use Put it in another bowl",
+  "duration": 2.78,
+  "end_time": 30.8,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-97e6b055-4225-4b99-b824-c83ea2ab3818.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d0d154dc9576e8cf2d20f",
+  "file_size_bytes": 22272,
+  "is_recorded": false,
+  "label": "4",
+  "playback_type": "inline",
+  "start_time": 28.02,
+  "transcript": [],
+  "updated_at": 20260130200820,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0fec4dc9576e8cf31141"
+  },
+  "audio_description": {
+    "$oid": "697d0d154dc9576e8cf2d20f"
+  },
+  "created_at": 20260130200916,
+  "description_type": "Visual",
+  "description_text": "Add softed yellow butter , a little salt, and two twists of black pepper into the bowl",
+  "duration": 4.13,
+  "end_time": 35.23,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-74d62231-fb41-41ef-af39-f0818fcbb385.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d0d154dc9576e8cf2d20f",
+  "file_size_bytes": 33024,
+  "is_recorded": false,
+  "label": "5",
+  "playback_type": "inline",
+  "start_time": 31.1,
+  "transcript": [],
+  "updated_at": 20260130200916,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d10b74dc9576e8cf31edd"
+  },
+  "audio_description": {
+    "$oid": "697d0d154dc9576e8cf2d20f"
+  },
+  "created_at": 20260130201239,
+  "description_type": "Visual",
+  "description_text": "Use the fork to Mash and stir these potatoes",
+  "duration": 2.28,
+  "end_time": 46.33,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-5f62311d-045f-4893-bacf-21392fed8abd.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d0d154dc9576e8cf2d20f",
+  "file_size_bytes": 18240,
+  "is_recorded": false,
+  "label": "7",
+  "playback_type": "inline",
+  "start_time": 44.05,
+  "transcript": [],
+  "updated_at": 20260130201239,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d110a4dc9576e8cf32265"
+  },
+  "audio_description": {
+    "$oid": "697d0d154dc9576e8cf2d20f"
+  },
+  "created_at": 20260130201402,
+  "description_type": "Visual",
+  "description_text": "Then, add two egg yolks into the bowl and use folk mixed again into puree",
+  "duration": 3.62,
+  "end_time": 58.68,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f58cb1b4-dfbf-49e7-a828-a1f1dacac785.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d0d154dc9576e8cf2d20f",
+  "file_size_bytes": 28992,
+  "is_recorded": false,
+  "label": "8",
+  "playback_type": "inline",
+  "start_time": 55.06,
+  "transcript": [],
+  "updated_at": 20260130201402,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d119e4dc9576e8cf32c3a"
+  },
+  "audio_description": {
+    "$oid": "697d0d154dc9576e8cf2d20f"
+  },
+  "created_at": 20260130201630,
+  "description_type": "Visual",
+  "description_text": "Cover them with a pot lid to make them cool down",
+  "duration": 2.33,
+  "end_time": 69.39,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-2646f6fc-5966-49a2-a783-60b16115a745.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d0d154dc9576e8cf2d20f",
+  "file_size_bytes": 18624,
+  "is_recorded": false,
+  "label": "9",
+  "playback_type": "inline",
+  "start_time": 67.06,
+  "transcript": [],
+  "updated_at": 20260130201630,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d127b4dc9576e8cf340a9"
+  },
+  "audio_description": {
+    "$oid": "697d0d154dc9576e8cf2d20f"
+  },
+  "created_at": 20260130202011,
+  "description_type": "Visual",
+  "description_text": "Three items sat on the table: a bowl of freshly made mashed potatoes, a plate of flour, and a bowl of egg yolks. First, knead a ball of potato dough with your left hand.",
+  "duration": 7.97,
+  "end_time": 78,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-9675cffd-8f1d-42e5-ae6c-a5cd58299606.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d0d154dc9576e8cf2d20f",
+  "file_size_bytes": 63744,
+  "is_recorded": false,
+  "label": "10",
+  "playback_type": "extended",
+  "start_time": 70.03,
+  "transcript": [],
+  "updated_at": 20260130202011,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d12a64dc9576e8cf345c6"
+  },
+  "audio_description": {
+    "$oid": "697d0d154dc9576e8cf2d20f"
+  },
+  "created_at": 20260130202054,
+  "description_type": "Visual",
+  "description_text": "And use two hand to form its ball shape.",
+  "duration": 1.8,
+  "end_time": 73.88,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-283c2830-b9ff-4722-bfc3-1e438b07bb30.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d0d154dc9576e8cf2d20f",
+  "file_size_bytes": 14400,
+  "is_recorded": false,
+  "label": "11",
+  "playback_type": "extended",
+  "start_time": 72.08,
+  "transcript": [],
+  "updated_at": 20260130202054,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d13064dc9576e8cf34e5d"
+  },
+  "audio_description": {
+    "$oid": "697d0d154dc9576e8cf2d20f"
+  },
+  "created_at": 20260130202230,
+  "description_type": "Visual",
+  "description_text": "Put the ball into flour plate and cover it with all of flour.",
+  "duration": 3.14,
+  "end_time": 83.19,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-47f34e3c-3389-4be6-9493-65d0d8e79bea.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d0d154dc9576e8cf2d20f",
+  "file_size_bytes": 25152,
+  "is_recorded": false,
+  "label": "12",
+  "playback_type": "inline",
+  "start_time": 80.05,
+  "transcript": [],
+  "updated_at": 20260130202230,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d135f4dc9576e8cf3549c"
+  },
+  "audio_description": {
+    "$oid": "697d0d154dc9576e8cf2d20f"
+  },
+  "created_at": 20260130202359,
+  "description_type": "Visual",
+  "description_text": "Transfer the ball to a plate filled with egg yolk and cover it with it.",
+  "duration": 3.22,
+  "end_time": 90.26,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-8a453c85-aa48-46eb-8a71-ede58ee8436c.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d0d154dc9576e8cf2d20f",
+  "file_size_bytes": 25728,
+  "is_recorded": false,
+  "label": "12",
+  "playback_type": "inline",
+  "start_time": 87.04,
+  "transcript": [],
+  "updated_at": 20260130202359,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d13c04dc9576e8cf35b89"
+  },
+  "audio_description": {
+    "$oid": "697d0d154dc9576e8cf2d20f"
+  },
+  "created_at": 20260130202536,
+  "description_type": "Visual",
+  "description_text": "After scooping it out, place it with another plate with full breadcrumbs and coat it thoroughly with breadcrumbs, then let it rest in other plate.",
+  "duration": 6.36,
+  "end_time": 104.43,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-13a12852-670b-42e8-b684-614e5253647e.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d0d154dc9576e8cf2d20f",
+  "file_size_bytes": 50880,
+  "is_recorded": false,
+  "label": "13",
+  "playback_type": "inline",
+  "start_time": 98.07,
+  "transcript": [],
+  "updated_at": 20260130202536,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d145a4dc9576e8cf368b6"
+  },
+  "audio_description": {
+    "$oid": "697d0d154dc9576e8cf2d20f"
+  },
+  "created_at": 20260130202810,
+  "description_type": "Visual",
+  "description_text": "There is a pot with hot boiling oil, and put the prepared ball into the pot to fry.",
+  "duration": 3.96,
+  "end_time": 113.01,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-cc64f14a-6b8d-42a5-90b7-0450b7666fea.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d0d154dc9576e8cf2d20f",
+  "file_size_bytes": 31680,
+  "is_recorded": false,
+  "label": "14",
+  "playback_type": "inline",
+  "start_time": 109.05,
+  "transcript": [],
+  "updated_at": 20260130202810,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d14f24dc9576e8cf37822"
+  },
+  "audio_description": {
+    "$oid": "697d0d154dc9576e8cf2d20f"
+  },
+  "created_at": 20260130203042,
+  "description_type": "Visual",
+  "description_text": "Use a slotted spoon to scoop it out and place it on a plate lined with parchment paper.",
+  "duration": 3.91,
+  "end_time": 125.92,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f14d4abb-57d6-4f6e-8d5e-5f8d72b48936.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d0d154dc9576e8cf2d20f",
+  "file_size_bytes": 31296,
+  "is_recorded": false,
+  "label": "15",
+  "playback_type": "inline",
+  "start_time": 122.01,
+  "transcript": [],
+  "updated_at": 20260130203042,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d15904dc9576e8cf38b14"
+  },
+  "audio_description": {
+    "$oid": "697d0d154dc9576e8cf2d20f"
+  },
+  "created_at": 20260130203320,
+  "description_type": "Visual",
+  "description_text": "There are eight finished portato balls placed on a plate the former two were bitten in half to reveal their inner view. ",
+  "duration": 5.3,
+  "end_time": 137.33,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-10cf787d-6d37-49cb-94b1-062401146fa0.mp3",
+  "file_path": "./audio/nqXz8hhAYGo/697d0d154dc9576e8cf2d20f",
+  "file_size_bytes": 42432,
+  "is_recorded": false,
+  "label": "16",
+  "playback_type": "inline",
+  "start_time": 132.03,
+  "transcript": [],
+  "updated_at": 20260130203320,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "69741421c251025834ab583a"
+  },
+  "__v": 0
+}]

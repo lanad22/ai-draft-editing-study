@@ -1,0 +1,660 @@
+[{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3daa2"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Visual",
+  "description_text": "\"Fritters and chili sauce on a white plate.\"",
+  "duration": 1.92,
+  "end_time": 2.92,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-fee6936e-5cb9-4a84-9ec9-6e11ead1a096.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 15360,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "inline",
+  "start_time": 1,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3daa3"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Visual",
+  "description_text": "A wooden cutting board sits on a kitchen counter, accompanied by a carrot, a cabbage, and two empty glass bowls. First peel the carrot with a peeler, collecting the peels on a white plate. Place carrot horizontally, then slice diagonally into thick pieces, then chopped into thin strips and placed in one bowl.",
+  "duration": 14.57,
+  "end_time": 21.2,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-2893dbd1-613a-44fb-85a3-e323d1305e11.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 116544,
+  "is_recorded": false,
+  "label": "scene 2",
+  "playback_type": "inline",
+  "start_time": 6.63,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3daa4"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Visual",
+  "description_text": "Next, on the wooden board, The cabbage is halved; one half is put back into the glass bowl, and the other half is shredded with the knife, then transferred to the second bowl.",
+  "duration": 7.58,
+  "end_time": 31.21,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-14023d78-1dc4-4c61-96ba-dd6ded77f916.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 60672,
+  "is_recorded": false,
+  "label": "scene 2",
+  "playback_type": "inline",
+  "start_time": 23.63,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3daa5"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Visual",
+  "description_text": "Ingredients are neatly arranged on a table: flour, chopped cabbage, chopped carrots, water, an egg, and a small dish of salt.",
+  "duration": 5.76,
+  "end_time": 48.23,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-4fb8f9cd-409d-4264-a0cc-5235aa481045.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 46080,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "extended",
+  "start_time": 42.47,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3daa6"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Visual",
+  "description_text": "\"In an empty large bowl, 3/4 cup of flour is added.\"",
+  "duration": 3.07,
+  "end_time": 46.23,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-cbee7ffe-4d1a-4cdd-bb48-17ddf44810bf.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 24576,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 43.16,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3daa7"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Text on Screen",
+  "description_text": "1 tsp salt",
+  "duration": 1.08,
+  "end_time": 47.55,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-c1a75cf2-3ac3-4e73-a872-e01cdc276422.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 8640,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 46.47,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3daa8"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Visual",
+  "description_text": "\"Salt added to flour.\"",
+  "duration": 1.32,
+  "end_time": 49.61,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d36dae20-6302-4189-8367-0e0706e53b12.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 10560,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 48.29,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3daa9"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Text on Screen",
+  "description_text": "1 egg",
+  "duration": 0.65,
+  "end_time": 51.12,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-b6fe3ac7-794c-4f5d-bc0c-69bd5ae460ab.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 5184,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 50.47,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3daaa"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Visual",
+  "description_text": "\"Egg cracked into flour.\"",
+  "duration": 1.32,
+  "end_time": 52.82,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-040ecd78-55ca-4b28-a986-2c8ae7404f44.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 10560,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 51.5,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3daab"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Text on Screen",
+  "description_text": "3/4 cup water\nAdd gradually",
+  "duration": 2.14,
+  "end_time": 56.61,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-ca2d04f9-d2af-4ad5-bf6e-adabd4c4b2c1.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 17088,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 54.47,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3daac"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Visual",
+  "description_text": "Water is slowly added while stirring until a smooth dough forms.",
+  "duration": 3.05,
+  "end_time": 60.73,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-cb54cd41-9edd-40ca-b032-73f3da86facd.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 24384,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 57.68,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3daad"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Text on Screen",
+  "description_text": "3/4 cup cabbage",
+  "duration": 1.44,
+  "end_time": 70.49,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-018ea120-7a72-40e4-a4a3-014ee9de6b78.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 11520,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "extended",
+  "start_time": 69.04599999999999,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3daae"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Visual",
+  "description_text": "Cabbage is mixed into the dough.",
+  "duration": 1.68,
+  "end_time": 71.19000000000001,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-aae2daa3-8d63-48be-af01-d1e11324e533.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 13440,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 69.51,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3daaf"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Text on Screen",
+  "description_text": "1/2 cup carrot",
+  "duration": 1.18,
+  "end_time": 74.65,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-582750ac-3847-412d-8778-898aee760975.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 9408,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 73.47,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3dab0"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Visual",
+  "description_text": "Carrots are chopped, added to the dough, and mixed thoroughly.",
+  "duration": 2.71,
+  "end_time": 77.88,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-de4f92bd-232c-4ab7-a3fe-edba8384e08a.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 21696,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 75.17,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3dab1"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Text on Screen",
+  "description_text": "1/2 tbs oil",
+  "duration": 1.32,
+  "end_time": 81.78999999999999,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-648d05fa-6e31-4685-9221-a0fb02077485.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 10560,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 80.47,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3dab2"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Visual",
+  "description_text": "Oil is added to the mixture, continue to mix till fully incoporated.",
+  "duration": 3.96,
+  "end_time": 86.13,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-85880d80-2651-4424-9fe7-fe4a6402274c.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 31680,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 82.17,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3dab4"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Visual",
+  "description_text": "A bowl with cabbage and carrot mixture is beside a pan filled with hot oil on a stovetop.",
+  "duration": 4.39,
+  "end_time": 92.36,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-693d9b64-0c82-41a3-b046-d4f93bd01e67.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 35136,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 87.97,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3dab5"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Visual",
+  "description_text": "Use chopsticks to pick up a portion of the vegetable mixture and place it into hot oil, starting to fry.",
+  "duration": 5.06,
+  "end_time": 99.03,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-637bf485-369a-4a81-b835-dbd2bb0dcd84.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 40512,
+  "is_recorded": false,
+  "label": "scene 4",
+  "playback_type": "inline",
+  "start_time": 93.97,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3dab6"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Visual",
+  "description_text": "\"Fry until golden brown. The fritters are flipped, then lifted out, and set on a paper-lined plate, revealing their crispy texture.\"",
+  "duration": 5.88,
+  "end_time": 105.28,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-074e2047-251b-4c6f-b919-3c573f1abe4d.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 47040,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "inline",
+  "start_time": 99.4,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3dab7"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Visual",
+  "description_text": "\"Golden fritters with chili sauce on a white plate.\"",
+  "duration": 2.23,
+  "end_time": 112.13000000000001,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-24d3a6fa-2fbc-424d-94e8-0a07949bb3e8.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 17856,
+  "is_recorded": false,
+  "label": "scene 6",
+  "playback_type": "inline",
+  "start_time": 109.9,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d18ac4dc9576e8cf3dab8"
+  },
+  "audio_description": {
+    "$oid": "697d18ac4dc9576e8cf3da99"
+  },
+  "created_at": 20260130204636,
+  "description_type": "Text on Screen",
+  "description_text": "Thank you for watching\nPlease subscribe for more videos",
+  "duration": 2.64,
+  "end_time": 118.27,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-ecd04cc1-25ee-4aad-98b8-850e3267f424.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d18ac4dc9576e8cf3da99",
+  "file_size_bytes": 21120,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 115.63,
+  "transcript": [],
+  "updated_at": 20260130204636,
+  "user": {
+    "$oid": "697cfbc64dc9576e8cf105a3"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+}]

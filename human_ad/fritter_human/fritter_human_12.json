@@ -1,0 +1,450 @@
+[{
+  "_id": {
+    "$oid": "697d05a44dc9576e8cf1f2e7"
+  },
+  "audio_description": {
+    "$oid": "697d04424dc9576e8cf1d237"
+  },
+  "created_at": 20260130192524,
+  "description_type": "Visual",
+  "description_text": "Golden fritters lying on a white rectangular plate with a small dish of ketchup.",
+  "duration": 3.82,
+  "end_time": 4.1,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-113b0985-b81b-4e21-a092-c0b672a1f175.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04424dc9576e8cf1d237",
+  "file_size_bytes": 30528,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "inline",
+  "start_time": 0.28,
+  "transcript": [],
+  "updated_at": 20260130192524,
+  "user": {
+    "$oid": "697cfb644dc9576e8cf1027b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d06414dc9576e8cf20850"
+  },
+  "audio_description": {
+    "$oid": "697d04424dc9576e8cf1d237"
+  },
+  "created_at": 20260130192801,
+  "description_type": "Visual",
+  "description_text": "Two hands cut off the top of a carrot on a cutting board, then peel of its skin",
+  "duration": 3.86,
+  "end_time": 11.86,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-4ec0ad66-45af-4a54-8f5e-4eed251055ce.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04424dc9576e8cf1d237",
+  "file_size_bytes": 30912,
+  "is_recorded": false,
+  "label": "Scene 2",
+  "playback_type": "inline",
+  "start_time": 8,
+  "transcript": [],
+  "updated_at": 20260130192801,
+  "user": {
+    "$oid": "697cfb644dc9576e8cf1027b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d07304dc9576e8cf2276f"
+  },
+  "audio_description": {
+    "$oid": "697d04424dc9576e8cf1d237"
+  },
+  "created_at": 20260130193200,
+  "description_type": "Visual",
+  "description_text": "A knife cuts a cabbage into half, then slices small stripes off the edge of the cut, and place them into another bowl",
+  "duration": 5.54,
+  "end_time": 30.55,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b2eb6721-c7da-4038-bb40-2a35a905ec3f.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04424dc9576e8cf1d237",
+  "file_size_bytes": 44352,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 25.01,
+  "transcript": [],
+  "updated_at": 20260130193200,
+  "user": {
+    "$oid": "697cfb644dc9576e8cf1027b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d07f44dc9576e8cf243ab"
+  },
+  "audio_description": {
+    "$oid": "697d04424dc9576e8cf1d237"
+  },
+  "created_at": 20260130193516,
+  "description_type": "Visual",
+  "description_text": "Slice a quarter of the carrot into small stripes and place them in a small bowl",
+  "duration": 3.62,
+  "end_time": 15.63,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e126e017-0d35-4d5b-a592-9c6d0d69b741.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04424dc9576e8cf1d237",
+  "file_size_bytes": 28992,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 12.01,
+  "transcript": [],
+  "updated_at": 20260130193516,
+  "user": {
+    "$oid": "697cfb644dc9576e8cf1027b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d09c14dc9576e8cf2796c"
+  },
+  "audio_description": {
+    "$oid": "697d04424dc9576e8cf1d237"
+  },
+  "created_at": 20260130194257,
+  "description_type": "Visual",
+  "description_text": "Hands pour 3/4 Cup of Flour, then adds 1/2 teaspoon of baking powder, 1 teaspoon of salt from small dishes. Then add one egg. A hand is constantly stirring with a spatula.",
+  "duration": 8.93,
+  "end_time": 52.18,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-4b62d4f3-3ecf-4ca8-9392-cc9c7c27490c.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04424dc9576e8cf1d237",
+  "file_size_bytes": 71424,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "inline",
+  "start_time": 43.25,
+  "transcript": [],
+  "updated_at": 20260130194257,
+  "user": {
+    "$oid": "697cfb644dc9576e8cf1027b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0a1d4dc9576e8cf28244"
+  },
+  "audio_description": {
+    "$oid": "697d04424dc9576e8cf1d237"
+  },
+  "created_at": 20260130194429,
+  "description_type": "Visual",
+  "description_text": "A quarter of the cabbage has been sliced into thin stripes.",
+  "duration": 2.71,
+  "end_time": 39.74,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b17f2cd0-12ce-4553-9ca8-1f60baf6cb4e.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04424dc9576e8cf1d237",
+  "file_size_bytes": 21696,
+  "is_recorded": false,
+  "label": "cabbage",
+  "playback_type": "inline",
+  "start_time": 37.03,
+  "transcript": [],
+  "updated_at": 20260130194429,
+  "user": {
+    "$oid": "697cfb644dc9576e8cf1027b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0af44dc9576e8cf296c2"
+  },
+  "audio_description": {
+    "$oid": "697d04424dc9576e8cf1d237"
+  },
+  "created_at": 20260130194804,
+  "description_type": "Visual",
+  "description_text": "Bowls containing the sliced cabbage and carrot are around a large mixing bowl, with small dishes of ingredients on the side",
+  "duration": 5.69,
+  "end_time": 48.5,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-d23481da-43e1-45a9-bbd8-dc9d7727e564.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04424dc9576e8cf1d237",
+  "file_size_bytes": 45504,
+  "is_recorded": false,
+  "label": "set up",
+  "playback_type": "extended",
+  "start_time": 42.81,
+  "transcript": [],
+  "updated_at": 20260130194804,
+  "user": {
+    "$oid": "697cfb644dc9576e8cf1027b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0c674dc9576e8cf2b612"
+  },
+  "audio_description": {
+    "$oid": "697d04424dc9576e8cf1d237"
+  },
+  "created_at": 20260130195415,
+  "description_type": "Visual",
+  "description_text": "Hands pour 3/4 cup of water in a very small amount into the mixing bowl, then stir the ingredients and add the water again. The ingredients are mixed into a yellow, creamy texture.",
+  "duration": 9.43,
+  "end_time": 64.44,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-7b441c21-204d-401f-87a5-9350d7a48753.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04424dc9576e8cf1d237",
+  "file_size_bytes": 75456,
+  "is_recorded": false,
+  "label": "add water",
+  "playback_type": "inline",
+  "start_time": 55.01,
+  "transcript": [],
+  "updated_at": 20260130195415,
+  "user": {
+    "$oid": "697cfb644dc9576e8cf1027b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0d4c4dc9576e8cf2dd06"
+  },
+  "audio_description": {
+    "$oid": "697d04424dc9576e8cf1d237"
+  },
+  "created_at": 20260130195804,
+  "description_type": "Visual",
+  "description_text": "Add the water again. The mixed ingredient looks creamy and shiny.",
+  "duration": 3.46,
+  "end_time": 70.5,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a99323c7-4a01-4287-b4a7-0ff5e7e500d8.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04424dc9576e8cf1d237",
+  "file_size_bytes": 27648,
+  "is_recorded": false,
+  "label": "cream",
+  "playback_type": "inline",
+  "start_time": 67.04,
+  "transcript": [],
+  "updated_at": 20260130195804,
+  "user": {
+    "$oid": "697cfb644dc9576e8cf1027b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0da54dc9576e8cf2e837"
+  },
+  "audio_description": {
+    "$oid": "697d04424dc9576e8cf1d237"
+  },
+  "created_at": 20260130195933,
+  "description_type": "Visual",
+  "description_text": "3/4 cup of cabbage and 1/2 cup of carrot are added into the mix, being stirred evenly.",
+  "duration": 5.02,
+  "end_time": 76.02,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-083b7ee9-f20c-40c0-9df1-9de0c42e69de.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04424dc9576e8cf1d237",
+  "file_size_bytes": 40128,
+  "is_recorded": false,
+  "label": "add vegetables",
+  "playback_type": "inline",
+  "start_time": 71,
+  "transcript": [],
+  "updated_at": 20260130195933,
+  "user": {
+    "$oid": "697cfb644dc9576e8cf1027b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0e324dc9576e8cf2f41b"
+  },
+  "audio_description": {
+    "$oid": "697d04424dc9576e8cf1d237"
+  },
+  "created_at": 20260130200154,
+  "description_type": "Visual",
+  "description_text": "1/2 teaspoon of oil is added, the hands stirs gently.",
+  "duration": 2.74,
+  "end_time": 81.8,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-25d9460b-b05a-42ea-88b1-649902c780de.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04424dc9576e8cf1d237",
+  "file_size_bytes": 21888,
+  "is_recorded": false,
+  "label": "oil",
+  "playback_type": "inline",
+  "start_time": 79.06,
+  "transcript": [],
+  "updated_at": 20260130200154,
+  "user": {
+    "$oid": "697cfb644dc9576e8cf1027b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0ec64dc9576e8cf2fc21"
+  },
+  "audio_description": {
+    "$oid": "697d04424dc9576e8cf1d237"
+  },
+  "created_at": 20260130200422,
+  "description_type": "Visual",
+  "description_text": "The bowl is placed next to a pot of boiling oil, two scoops of the ingredients are picked up by a ladle and placed in the oil using long chopsticks. The hand uses the chopsticks to stop the ingredients from falling apart. Oil bubbles near the ingredients, and they are flipped several times. Both sides are fried till golden brown.",
+  "duration": 15.22,
+  "end_time": 103.23,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-bb087ba4-f555-44e7-acb1-a10131058cd6.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04424dc9576e8cf1d237",
+  "file_size_bytes": 121728,
+  "is_recorded": false,
+  "label": "oil",
+  "playback_type": "inline",
+  "start_time": 88.01,
+  "transcript": [],
+  "updated_at": 20260130200422,
+  "user": {
+    "$oid": "697cfb644dc9576e8cf1027b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d11254dc9576e8cf32522"
+  },
+  "audio_description": {
+    "$oid": "697d04424dc9576e8cf1d237"
+  },
+  "created_at": 20260130201429,
+  "description_type": "Visual",
+  "description_text": "Chopsticks pick up the fritters and place them on a paper towel covered plate.",
+  "duration": 3.31,
+  "end_time": 108.37,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-c04e4d5b-e89d-4b87-ac7a-2784855e2946.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04424dc9576e8cf1d237",
+  "file_size_bytes": 26496,
+  "is_recorded": false,
+  "label": "finished",
+  "playback_type": "inline",
+  "start_time": 105.06,
+  "transcript": [],
+  "updated_at": 20260130201429,
+  "user": {
+    "$oid": "697cfb644dc9576e8cf1027b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d11b44dc9576e8cf32db8"
+  },
+  "audio_description": {
+    "$oid": "697d04424dc9576e8cf1d237"
+  },
+  "created_at": 20260130201652,
+  "description_type": "Visual",
+  "description_text": "Fritters are placed on a rectangular plate with a side of ketchup. The camera zoom in to show their crispy and golden texture with brown edges.",
+  "duration": 6.84,
+  "end_time": 115.94,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-fc5c4e0e-2130-48fb-a69c-ed2c5f4c0019.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04424dc9576e8cf1d237",
+  "file_size_bytes": 54720,
+  "is_recorded": false,
+  "label": "finished",
+  "playback_type": "inline",
+  "start_time": 109.1,
+  "transcript": [],
+  "updated_at": 20260130201652,
+  "user": {
+    "$oid": "697cfb644dc9576e8cf1027b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d124b4dc9576e8cf33d07"
+  },
+  "audio_description": {
+    "$oid": "697d04424dc9576e8cf1d237"
+  },
+  "created_at": 20260130201923,
+  "description_type": "Visual",
+  "description_text": "Thank you for watching. Please subscribe for more videos.",
+  "duration": 2.54,
+  "end_time": 118.6,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-fd4c6658-255a-4f78-ac8c-d9254f88d88a.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04424dc9576e8cf1d237",
+  "file_size_bytes": 20352,
+  "is_recorded": false,
+  "label": "end title",
+  "playback_type": "inline",
+  "start_time": 116.06,
+  "transcript": [],
+  "updated_at": 20260130201923,
+  "user": {
+    "$oid": "697cfb644dc9576e8cf1027b"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+}]

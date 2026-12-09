@@ -1,0 +1,240 @@
+[{
+  "_id": {
+    "$oid": "697d08c34dc9576e8cf257d4"
+  },
+  "audio_description": {
+    "$oid": "697d08c34dc9576e8cf257cc"
+  },
+  "created_at": 20260130193843,
+  "description_type": "Visual",
+  "description_text": "A pink sheet of paper is folded corner to corner into a triangle, then into a smaller triangle. The edges are creased sharply, and the paper is smoothed to reinforce the folds.",
+  "duration": 8.81,
+  "end_time": 9.81,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-80c164d6-b01d-43bf-9ac2-428601bd3287.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d08c34dc9576e8cf257cc",
+  "file_size_bytes": 70464,
+  "is_recorded": false,
+  "label": "scene 1",
+  "playback_type": "inline",
+  "start_time": 1,
+  "transcript": [],
+  "updated_at": 20260130193843,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d08c34dc9576e8cf257d6"
+  },
+  "audio_description": {
+    "$oid": "697d08c34dc9576e8cf257cc"
+  },
+  "created_at": 20260130193843,
+  "description_type": "Visual",
+  "description_text": "Then, she folds the paper in half and then in half again, creating another cross-shaped crease on the paper",
+  "duration": 5.09,
+  "end_time": 30.39,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-f236b9ce-9724-4786-9337-243e8e2fbcc7.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d08c34dc9576e8cf257cc",
+  "file_size_bytes": 40704,
+  "is_recorded": false,
+  "label": "scene 3",
+  "playback_type": "inline",
+  "start_time": 25.3,
+  "transcript": [],
+  "updated_at": 20260130193843,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d08c34dc9576e8cf257db"
+  },
+  "audio_description": {
+    "$oid": "697d08c34dc9576e8cf257cc"
+  },
+  "created_at": 20260130193843,
+  "description_type": "Visual",
+  "description_text": "Then fold the left corner up a little which will be the tail of the fish. After that fold the right corner up a little which will be the head of the fish.",
+  "duration": 6.84,
+  "end_time": 50.84,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-722e7862-392c-4de2-9555-f4fb77424903.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d08c34dc9576e8cf257cc",
+  "file_size_bytes": 54720,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "inline",
+  "start_time": 44,
+  "transcript": [],
+  "updated_at": 20260130193843,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d08c34dc9576e8cf257dd"
+  },
+  "audio_description": {
+    "$oid": "697d08c34dc9576e8cf257cc"
+  },
+  "created_at": 20260130193843,
+  "description_type": "Visual",
+  "description_text": "The paper is flipped over, showing the back side of the folds and ensuring they are neat and aligned.",
+  "duration": 4.46,
+  "end_time": 56.16,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-83cfac74-4f83-4ea2-9147-0f12ae5c9ec8.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d08c34dc9576e8cf257cc",
+  "file_size_bytes": 35712,
+  "is_recorded": false,
+  "label": "scene 5",
+  "playback_type": "inline",
+  "start_time": 51.7,
+  "transcript": [],
+  "updated_at": 20260130193843,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d08c34dc9576e8cf257e0"
+  },
+  "audio_description": {
+    "$oid": "697d08c34dc9576e8cf257cc"
+  },
+  "created_at": 20260130193843,
+  "description_type": "Visual",
+  "description_text": "Two hands fold a pink paper into a triangular shape, creasing the edges to reinforce the folds.",
+  "duration": 4.99,
+  "end_time": 68.09,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-eefb4049-64f9-43f8-afd4-c4e80698773d.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d08c34dc9576e8cf257cc",
+  "file_size_bytes": 39936,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 63.1,
+  "transcript": [],
+  "updated_at": 20260130193843,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d08c34dc9576e8cf257e1"
+  },
+  "audio_description": {
+    "$oid": "697d08c34dc9576e8cf257cc"
+  },
+  "created_at": 20260130193843,
+  "description_type": "Visual",
+  "description_text": "Now it's time making the fish tail, fold one side of the triangle again to create a sharp corner and repeat the same operation to the other side",
+  "duration": 7.27,
+  "end_time": 82.28,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-7f402177-477a-4792-b493-a789cd7d020c.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d08c34dc9576e8cf257cc",
+  "file_size_bytes": 58176,
+  "is_recorded": false,
+  "label": "scene 7",
+  "playback_type": "inline",
+  "start_time": 75.009,
+  "transcript": [],
+  "updated_at": 20260130193843,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d08c34dc9576e8cf257e2"
+  },
+  "audio_description": {
+    "$oid": "697d08c34dc9576e8cf257cc"
+  },
+  "created_at": 20260130193843,
+  "description_type": "Visual",
+  "description_text": "The paper is folded into a smaller triangle, with precise folds aligning to form a symmetrical shape. ",
+  "duration": 5.33,
+  "end_time": 74.73,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-86df9baf-8ea7-4aba-8f37-3bd8891aeea2.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d08c34dc9576e8cf257cc",
+  "file_size_bytes": 42624,
+  "is_recorded": false,
+  "label": "scene 8",
+  "playback_type": "inline",
+  "start_time": 69.4,
+  "transcript": [],
+  "updated_at": 20260130193843,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d08c34dc9576e8cf257e3"
+  },
+  "audio_description": {
+    "$oid": "697d08c34dc9576e8cf257cc"
+  },
+  "created_at": 20260130193843,
+  "description_type": "Visual",
+  "description_text": "Then use a pen to draw the fish eye. Now an origami fish is finished.",
+  "duration": 3.58,
+  "end_time": 103.63,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-0170da30-020e-4b18-9f31-d25112c7df0a.mp3",
+  "file_path": "./audio/djPgd1m6IMY/697d08c34dc9576e8cf257cc",
+  "file_size_bytes": 28608,
+  "is_recorded": false,
+  "label": "scene 9",
+  "playback_type": "inline",
+  "start_time": 100.05,
+  "transcript": [],
+  "updated_at": 20260130193843,
+  "user": {
+    "$oid": "697cf8224dc9576e8cf0f623"
+  },
+  "video": {
+    "$oid": "66fc8886b373e1002e615101"
+  },
+  "__v": 0
+}]

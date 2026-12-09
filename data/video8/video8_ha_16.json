@@ -1,0 +1,150 @@
+[{
+  "_id": {
+    "$oid": "697d316c4dc9576e8cf51f80"
+  },
+  "audio_description": {
+    "$oid": "697d316c4dc9576e8cf51f71"
+  },
+  "created_at": 20260130223212,
+  "description_type": "Visual",
+  "description_text": "The hand then draws a star-shaped body in bright yellow-green color to represent a single brain cell, also called a nerve cell.The main part of the cell is round, like a small ball, with an orange circle in the center representing the cell's core. From this round body, multiple arms or branches extend outward in all directions, like the branches of a tree. These branches are also yellow-green and vary in length. Some are short and stubby, while others are longer. At the tips of these branches are small gray or purple endings, like tiny buds on tree branches.\nOne branch is particularly special: it's much longer than all the others and extends from the right side of the cell body toward the right edge of the image. This long branch is striped with alternating bands of light blue and yellow-green, creating a segmented appearance like a striped tube.\nAt the far end of this long tube, the branch splits into multiple smaller branches, like fingers spreading out. Each of these end branches has purple tips, similar to the tips on the shorter branches around the main cell body.",
+  "duration": 49.25,
+  "end_time": 72.25,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-67c77c89-6102-43bc-b07f-d02a06adad13.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d316c4dc9576e8cf51f71",
+  "file_size_bytes": 393984,
+  "is_recorded": false,
+  "label": "scene 8",
+  "playback_type": "extended",
+  "start_time": 23,
+  "transcript": [],
+  "updated_at": 20260130223212,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d316c4dc9576e8cf51fb5"
+  },
+  "audio_description": {
+    "$oid": "697d316c4dc9576e8cf51f71"
+  },
+  "created_at": 20260130223212,
+  "description_type": "Visual",
+  "description_text": "A neuron diagram shows dendrites, soma, axon, myelin, and terminals, with a brain illustration on the left.",
+  "duration": 5.38,
+  "end_time": 109.3,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-e0580815-f627-4f62-9009-2ad599ead301.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d316c4dc9576e8cf51f71",
+  "file_size_bytes": 43008,
+  "is_recorded": false,
+  "label": "scene 19",
+  "playback_type": "inline",
+  "start_time": 103.92,
+  "transcript": [],
+  "updated_at": 20260130223212,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d63fd4dc9576e8cf558ae"
+  },
+  "audio_description": {
+    "$oid": "697d316c4dc9576e8cf51f71"
+  },
+  "created_at": 20260131020757,
+  "description_type": "Visual",
+  "description_text": "A hand sketches the outline of our brain. Then it adds details to the inside structure using an illustration contains many wavy, curved lines that look like tangled ribbons or wrinkled fabric. ",
+  "duration": 9.05,
+  "end_time": 20.05,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-ede3ca6c-5279-4840-83e8-2d62d55163cb.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d316c4dc9576e8cf51f71",
+  "file_size_bytes": 72384,
+  "is_recorded": false,
+  "label": "Intro",
+  "playback_type": "extended",
+  "start_time": 11.01,
+  "transcript": [],
+  "updated_at": 20260131020757,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d65df4dc9576e8cf55e38"
+  },
+  "audio_description": {
+    "$oid": "697d316c4dc9576e8cf51f71"
+  },
+  "created_at": 20260131021559,
+  "description_type": "Visual",
+  "description_text": "The hand draws an arrowhead to show that the striped tube is the axon.",
+  "duration": 3.17,
+  "end_time": 75.17,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-37ebd0d0-0a6a-49a6-a3be-f3d346ef925f.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d316c4dc9576e8cf51f71",
+  "file_size_bytes": 25344,
+  "is_recorded": false,
+  "label": "Axon",
+  "playback_type": "extended",
+  "start_time": 72,
+  "transcript": [],
+  "updated_at": 20260131021559,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d66a84dc9576e8cf55ff6"
+  },
+  "audio_description": {
+    "$oid": "697d316c4dc9576e8cf51f71"
+  },
+  "created_at": 20260131021920,
+  "description_type": "Visual",
+  "description_text": "The hand draws a circle over the striped tube to show MYELIN.",
+  "duration": 2.93,
+  "end_time": 84.02,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-fae62499-2dcc-4327-9076-915ce8c4a43c.mp3",
+  "file_path": "./audio/6qS83wD29PY/697d316c4dc9576e8cf51f71",
+  "file_size_bytes": 23424,
+  "is_recorded": false,
+  "label": "MYELIN",
+  "playback_type": "extended",
+  "start_time": 81.09,
+  "transcript": [],
+  "updated_at": 20260131021920,
+  "user": {
+    "$oid": "697cffba4dc9576e8cf14737"
+  },
+  "video": {
+    "$oid": "6976cc6fc251025834ab5fef"
+  },
+  "__v": 0
+}]

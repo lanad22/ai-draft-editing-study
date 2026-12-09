@@ -1,0 +1,540 @@
+[{
+  "_id": {
+    "$oid": "697d05674dc9576e8cf1ed18"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130192423,
+  "description_type": "Visual",
+  "description_text": "A white plate holding golden-brown fried fritters with a small bowl of ketchup. ",
+  "duration": 3.5,
+  "end_time": 3.51,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-62d9117e-e530-4e8d-b618-f5bbba87f043.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 28032,
+  "is_recorded": false,
+  "label": "food intro",
+  "playback_type": "inline",
+  "start_time": 0.01,
+  "transcript": [],
+  "updated_at": 20260130192423,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d05ed4dc9576e8cf1fb65"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130192637,
+  "description_type": "Visual",
+  "description_text": "Cut off the top of a carrot.",
+  "duration": 1.58,
+  "end_time": 7.66,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-6d31a4e8-abf0-443d-877a-a97d12990934.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 12672,
+  "is_recorded": false,
+  "label": "steps",
+  "playback_type": "inline",
+  "start_time": 6.08,
+  "transcript": [],
+  "updated_at": 20260130192637,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d06224dc9576e8cf20479"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130192730,
+  "description_type": "Visual",
+  "description_text": "peel the carrot.",
+  "duration": 0.89,
+  "end_time": 8.92,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3ffee209-1241-480d-b52d-1ccb5fc2bd9c.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 7104,
+  "is_recorded": false,
+  "label": "steps",
+  "playback_type": "inline",
+  "start_time": 8.03,
+  "transcript": [],
+  "updated_at": 20260130192730,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d067e4dc9576e8cf2114d"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130192902,
+  "description_type": "Visual",
+  "description_text": "Cut a small piece off the front of the carrot, julienne it, and place it in a bowl.",
+  "duration": 3.94,
+  "end_time": 15.95,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-345e7141-642c-4dcb-b9c2-35655398ecbc.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 31488,
+  "is_recorded": false,
+  "label": "steps",
+  "playback_type": "inline",
+  "start_time": 12.01,
+  "transcript": [],
+  "updated_at": 20260130192902,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d06c44dc9576e8cf21947"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130193012,
+  "description_type": "Visual",
+  "description_text": "Cut a cabbage into halves and use one half.",
+  "duration": 2.14,
+  "end_time": 27.14,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-463f20ef-b5c7-43cc-82c1-5f670df7678a.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 17088,
+  "is_recorded": false,
+  "label": "steps",
+  "playback_type": "inline",
+  "start_time": 25,
+  "transcript": [],
+  "updated_at": 20260130193012,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d074a4dc9576e8cf22af1"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130193226,
+  "description_type": "Visual",
+  "description_text": "Shred part of this half.",
+  "duration": 1.2,
+  "end_time": 29.23,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-bae19dfa-f58c-4c22-aa25-3e5d748286bb.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 9600,
+  "is_recorded": false,
+  "label": "steps",
+  "playback_type": "inline",
+  "start_time": 28.03,
+  "transcript": [],
+  "updated_at": 20260130193226,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d078b4dc9576e8cf234de"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130193331,
+  "description_type": "Visual",
+  "description_text": "prepare 3/4 cup of flour and pour it into a large bowl.",
+  "duration": 3.31,
+  "end_time": 46.34,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-b5588e8a-a114-4fa2-a2a9-047eae96509f.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 26496,
+  "is_recorded": false,
+  "label": "steps",
+  "playback_type": "inline",
+  "start_time": 43.03,
+  "transcript": [],
+  "updated_at": 20260130193331,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d080a4dc9576e8cf24628"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130193538,
+  "description_type": "Visual",
+  "description_text": "add 1/2 teaspoon of baking powder, 1 teaspoon of salt and an egg, then mix them well.",
+  "duration": 4.18,
+  "end_time": 51.21,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-7ab3fdf0-5a36-48ff-bc2f-b5d8fbbd90fc.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 33408,
+  "is_recorded": false,
+  "label": "steps",
+  "playback_type": "inline",
+  "start_time": 47.03,
+  "transcript": [],
+  "updated_at": 20260130193538,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d08af4dc9576e8cf254d3"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130193823,
+  "description_type": "Visual",
+  "description_text": "add 3/4 cup of water gradually and mix them well.",
+  "duration": 3,
+  "end_time": 58.01,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-3bef7d86-9a61-4650-9072-d4d0248f0d09.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 24000,
+  "is_recorded": false,
+  "label": "steps",
+  "playback_type": "inline",
+  "start_time": 55.01,
+  "transcript": [],
+  "updated_at": 20260130193823,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d095a4dc9576e8cf26bb8"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130194114,
+  "description_type": "Visual",
+  "description_text": "The flour is gradually incorporated.",
+  "duration": 2.3,
+  "end_time": 72.35,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-c4db1431-fb74-4b42-b235-8593d25c8608.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 18432,
+  "is_recorded": false,
+  "label": "steps",
+  "playback_type": "inline",
+  "start_time": 70.05,
+  "transcript": [],
+  "updated_at": 20260130194114,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d09b04dc9576e8cf2784d"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130194240,
+  "description_type": "Visual",
+  "description_text": "Add 3/4 cup of cabbage into the flour mixture",
+  "duration": 2.86,
+  "end_time": 74.91,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a8af1946-4a7f-4b6b-892f-6b2eb1098ab9.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 22848,
+  "is_recorded": false,
+  "label": "steps",
+  "playback_type": "inline",
+  "start_time": 72.05,
+  "transcript": [],
+  "updated_at": 20260130194240,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0a054dc9576e8cf27f9b"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130194405,
+  "description_type": "Visual",
+  "description_text": "then add 1/2 cup of carrot and mix them well.",
+  "duration": 2.28,
+  "end_time": 77.31,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-a11f3536-2a0c-4b43-beef-9832c02c6e74.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 18240,
+  "is_recorded": false,
+  "label": "steps",
+  "playback_type": "inline",
+  "start_time": 75.03,
+  "transcript": [],
+  "updated_at": 20260130194405,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0a504dc9576e8cf2874e"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130194520,
+  "description_type": "Visual",
+  "description_text": "Add 1/2 tablespoon of oil into it.",
+  "duration": 2.06,
+  "end_time": 81.1,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-47cc8bc3-bd2c-4915-a93e-e7536a4b50fa.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 16512,
+  "is_recorded": false,
+  "label": "steps",
+  "playback_type": "inline",
+  "start_time": 79.04,
+  "transcript": [],
+  "updated_at": 20260130194520,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0a6e4dc9576e8cf28a2c"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130194550,
+  "description_type": "Visual",
+  "description_text": "mix them well.",
+  "duration": 0.82,
+  "end_time": 82.9,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-1fdf3d93-3d32-498f-b243-6f8256875fa5.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 6528,
+  "is_recorded": false,
+  "label": "steps",
+  "playback_type": "inline",
+  "start_time": 82.08,
+  "transcript": [],
+  "updated_at": 20260130194550,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0b4d4dc9576e8cf29dbc"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130194933,
+  "description_type": "Visual",
+  "description_text": "Pick up some batter with chopsticks and place it on a large spoon. Fry two at a time, flipping after a short while. Turn repeatedly until both sides are golden brown.",
+  "duration": 7.7,
+  "end_time": 95.72,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-9778e9e3-26fa-4525-bcee-31cfc9608c7f.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 61632,
+  "is_recorded": false,
+  "label": "steps",
+  "playback_type": "inline",
+  "start_time": 88.02,
+  "transcript": [],
+  "updated_at": 20260130194933,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0b964dc9576e8cf2a39b"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130195046,
+  "description_type": "Visual",
+  "description_text": "When it turns golden brown, remove it and place it on parchment paper.",
+  "duration": 3.34,
+  "end_time": 108.41,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-26a028ad-0ee1-469f-8e36-6ee6f908abf9.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 26688,
+  "is_recorded": false,
+  "label": "steps",
+  "playback_type": "inline",
+  "start_time": 105.07,
+  "transcript": [],
+  "updated_at": 20260130195046,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0be74dc9576e8cf2acb8"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130195207,
+  "description_type": "Visual",
+  "description_text": "There you go, a plate of crispy vegetable fritters with ketchup.",
+  "duration": 3.19,
+  "end_time": 114.28,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "nonOCR-5bb60a42-c18f-4321-8569-ff4e4cd5f524.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 25536,
+  "is_recorded": false,
+  "label": "conclusion",
+  "playback_type": "inline",
+  "start_time": 111.09,
+  "transcript": [],
+  "updated_at": 20260130195207,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697d0c104dc9576e8cf2aff5"
+  },
+  "audio_description": {
+    "$oid": "697d04bd4dc9576e8cf1de3d"
+  },
+  "created_at": 20260130195248,
+  "description_type": "Text on Screen",
+  "description_text": "Thank you for watching. Please subscribe for more videos.",
+  "duration": 2.64,
+  "end_time": 118.72,
+  "file_mime_type": "audio/mpeg",
+  "file_name": "OCR-80a3d27f-f0ee-4fa1-8f8f-b1dd163d4f1b.mp3",
+  "file_path": "./audio/cNj3aOTYdQQ/697d04bd4dc9576e8cf1de3d",
+  "file_size_bytes": 21120,
+  "is_recorded": false,
+  "label": "ending",
+  "playback_type": "inline",
+  "start_time": 116.08,
+  "transcript": [],
+  "updated_at": 20260130195248,
+  "user": {
+    "$oid": "697cfc484dc9576e8cf10c4d"
+  },
+  "video": {
+    "$oid": "6974140ac251025834ab5839"
+  },
+  "__v": 0
+}]
