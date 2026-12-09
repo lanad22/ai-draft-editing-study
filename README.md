@@ -28,7 +28,6 @@ Odd-numbered folders are GenAD and even-numbered folders are Baseline.
 | `data/dialogue/` | Timestamped dialogue for the Tangled and Neuroscience videos, used to detect overlap between AD and speech. |
 | `human_ad/` | ADs written from scratch, without an AI draft (Fritters and Potato Ball only). |
 | `time.csv` | One row per session: participant number, participant ID, the draft the session started from, video, condition and completion time in minutes. The first row under the header describes the columns. Input to the contribution score. |
-| `reviewed_labels/` | The final label for every edit, as analysed in the paper: deletion rationale (719), insertion content (118), text revision type (458), playback change (143) and start-time change (174). |
 | `grid_results/best_contribution_merged.csv` | One row per session: participant number, participant ID, video, condition, completion time, and the contribution scores. The edit-log script reads it to select the 112 analysed sessions. |
 
 Participant IDs are pseudonymous identifiers assigned by the study platform.
@@ -77,9 +76,7 @@ responses in `.cache_*/`.
 | `analyze_playback_timing.py` | Why was the playback type or start time changed? | Playback part: nothing. Timing part: API key, videos |
 
 These steps use a language model, so labels can differ slightly between runs.
-The labels reported in the paper were reviewed by hand after classification
-and are provided in `reviewed_labels/`. The scripts write to `edit actions/`,
-so rerunning them does not overwrite the reviewed labels.
+The labels reported in the paper were reviewed by hand after classification.
 
 ## Contribution score
 
